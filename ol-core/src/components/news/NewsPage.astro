@@ -1,0 +1,38 @@
+---
+import '../../styles/pages/news.css';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../lib/url';
+import NewsIcon from './NewsIcon.astro';
+
+interface Props {
+  view: 'desk' | 'archive' | 'issue';
+  title?: string;
+  issueId?: string;
+}
+const { view, title = '세계불교뉴스', issueId } = Astro.props;
+const description = '국가와 권역을 따라 세계의 불교를 만납니다. 한국과 세계 불교계의 소식, 학술연구와 출판, 디지털 불교 자료를 우리말로 소개합니다.';
+---
+<BaseLayout {title} {description} pagefindBody={Boolean(issueId)} pagefindMeta={issueId ? {section: 'NEWS'} : {}}>
+  <main class="news-page">
+    <section class="news-hero" aria-labelledby="news.page-title">
+      <div class="news-wrap news-hero-inner">
+        <div>
+          <p class="news-eyebrow" lang="en">BIWOOM · WORLD BUDDHIST NEWS</p>
+          <h1 id="news.page-title">세계불교뉴스</h1>
+          <p class="news-lead">{description}</p>
+        </div>
+        <div class="news-hero-art" aria-hidden="true">
+          <NewsIcon name="globe" />
+          <div lang="en">WORLD<br />BUDDHIST<br />NEWS<small>WEEKLY EDITION</small></div>
+        </div>
+      </div>
+    </section>
+    <div class="news-wrap">
+      <nav class="news-views" aria-label="뉴스 보기" data-pagefind-ignore>
+        <a href={url('/news/')} aria-current={view === 'desk' ? (issueId ? 'location' : 'page') : undefined}>이번 호</a>
+        <a href={url('/news/archive/')} aria-current={view === 'archive' ? 'page' : view === 'issue' ? 'location' : undefined}>지난 호</a>
+      </nav>
+      <slot />
+    </div>
+  </main>
+</BaseLayout>

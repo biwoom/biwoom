@@ -8,6 +8,7 @@ import { parse as parseHtml } from "parse5";
 import { hasOriginalBlocks } from "./lib/markdown.mjs";
 import { syncMediaGallery, getMediaCategories } from "./lib/media-gallery.mjs";
 import { readHomeArticleIndex, readHomeArticles, readHomeSeries } from "./lib/home-articles.mjs";
+import { readNewsEditions } from "./lib/news.mjs";
 import { readHomeHtmlCards, selectTodayArticles } from "./lib/home-html-cards.mjs";
 import { readBlogCatalog } from "./lib/blog.mjs";
 import { indexStoryTags, storyTagInitial, storyTagInitials, storyTagPath, storyTagsPath, storyTagsPageSize } from "./lib/story-tags.mjs";
@@ -534,6 +535,7 @@ const expectedPrimaryLinks = [
   [sitePath("/articles/"), "카드"],
   [sitePath("/text"), "경론"],
   [sitePath("/story"), "문학"],
+  [sitePath("/news/"), "뉴스"],
 ];
 const primaryLinks = html => Array.from(html.matchAll(/<a href="([^"]+)" class="ol-(?:nav-link|mobile-sheet-link)(?: active)?">([^<]+)<\/a>/g),
   ([, href, label]) => [href, label.trim()]);
@@ -578,11 +580,11 @@ assert.doesNotMatch(preview, /자동 전환 일시정지/);
 assert.match(preview, /\bid="ol-preview-panels"/);
 assert.deepEqual([...preview.matchAll(/href="#ol-preview-(\w+)"[^>]*>\s*<svg\b[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/svg>\s*<span[^>]*>([^<]+)<\/span>\s*<\/a>/g)].map(([, id, label]) => [id, decode(label)]), [
   ["cards", ARTICLE_LABEL], ["text", "불교경론"], ["story", "불전문학"], ["blog", "블로그"],
-  ["media", "미디어&ebook"], ["about", "비움 소개"],
-], "Home preview has six tabs with decorative icons in display order");
+  ["news", "세계불교뉴스"], ["media", "미디어&ebook"], ["about", "비움 소개"],
+], "Home preview has seven tabs with decorative icons in display order");
 const panels = new Map([...preview.matchAll(/<div id="ol-preview-(\w+)"[^>]*data-home-preview-panel[^>]*>([\s\S]*?)(?=<div id="ol-preview-|<\/section>)/g)]
   .map(([, id, panel]) => [id, panel]));
-for (const [id, href] of [["cards", "/articles/"], ["text", "/text/"], ["story", "/story/"], ["blog", "/blog/series/"]]) {
+for (const [id, href] of [["cards", "/articles/"], ["text", "/text/"], ["story", "/story/"], ["blog", "/blog/series/"], ["news", "/news/"]]) {
   const panel = panels.get(id);
   assert.ok(panel?.includes(`href="${sitePath(href)}"`), `${id}: preview CTA opens the collection`);
   assert.match(panel, /<div class="ol-preview-feature\b[\s\S]*?<h3\b[\s\S]*?<ul class="ol-preview-details\b[\s\S]*?<\/div>\s*<img\b/,
@@ -598,6 +600,43 @@ assert.ok(about?.includes(BRAND.tagline) && about.includes('href="/pages/brand/"
 assert.equal(about.match(/<a href="([^"]+)"[^>]*>공개 자료의 이용 조건<\/a>/)?.[1], rulesPagePath,
   "About links to the standalone usage guide");
 assert.doesNotMatch(extraLibraries + about, /<img\b/);
+
+const newsEditions = readNewsEditions();
+const publicNewsCount = newsEditions.reduce((total, edition) => total + edition.items.length, 0);
+assert.match(panels.get("news"), new RegExp(`<strong[^>]*>${publicNewsCount}</strong>건`));
+const latestIssue = newsEditions[0];
+const featuredIds = new Set(latestIssue?.featuredIds);
+const expectedHomeNews = latestIssue?.items.filter(item => featuredIds.has(item.id)).slice(0, 3) ?? [];
+const homeNews = homeHtml.match(/<section[^>]*data-home-featured-news[^>]*>[\s\S]*?<\/section>/)?.[0] ?? "";
+if (expectedHomeNews.length) {
+  assert.ok(homeHtml.indexOf(homeNews) > homeHtml.indexOf('class="ol-row ol-latest-head"'), "Featured news follows recent posts");
+  const links = [...homeNews.matchAll(/<a href="([^"]+)"[^>]*data-home-news-article="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  assert.deepEqual(links.map(([, , id]) => id), expectedHomeNews.map(item => item.id));
+  assert.deepEqual(links.map(([, href]) => href), expectedHomeNews.map(item => `${sitePath("/news/")}#${item.id}`));
+  for (const [index, [, , id, card]] of links.entries()) {
+    const image = expectedHomeNews[index].image;
+    const thumbnail = card.match(/<img src="([^"]+)" alt="([^"]+)"[^>]*>/);
+    if (image) {
+      assert.equal(decode(thumbnail?.[1] ?? ""), image.url, id);
+      assert.equal(decode(thumbnail?.[2] ?? ""), image.altKo, id);
+      assert.match(thumbnail[0], /\bloading="lazy"/, id);
+    } else {
+      assert.equal(thumbnail, null, id);
+    }
+  }
+  assert.ok(
+    [...homeNews.matchAll(/<ul class="([^"]+)"/g)].some(([, value]) => {
+      const listClasses = value.split(/\s+/);
+      return listClasses.includes("ol-grid-3") && listClasses.includes("ol-home-news-list");
+    }),
+    "Home news uses the same three-column grid as recent BLOG updates",
+  );
+  rule(".ol-home-news-list", /grid-template-columns:minmax\(0,1fr\)/);
+  rule(".ol-grid-3", /grid-template-columns:repeat\(3,1fr\)/);
+} else {
+  assert.equal(homeNews, "", "Home omits the featured section when the latest issue has no featured articles");
+}
+assert.match(brandHtml, /href="\/news\/">세계불교뉴스<\/a>/);
 
 const allArticles = readHomeArticles();
 const publishedArticles = allArticles.filter(({ article }) => article.published);

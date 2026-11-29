@@ -6,6 +6,7 @@ import { readMediaInformation } from "./lib/media-information.mjs";
 import { readBlogCatalog } from "./lib/blog.mjs";
 import { readHomeArticles, readHomeSeries } from "./lib/home-articles.mjs";
 import { readHomeHtmlCards } from "./lib/home-html-cards.mjs";
+import { newsIssuePath, readNewsEditions } from "./lib/news.mjs";
 import { prepare } from "./prepare-content.mjs";
 import { indexStoryTags, storyTagPath, storyTagsPath } from "./lib/story-tags.mjs";
 import { walk, normalize, parse, markdownPattern, mediaPattern, isIntroduction, markdownTree, referenceTarget, isPublicSource, categoryFolders } from "./lib/content.mjs";
@@ -64,6 +65,11 @@ export function validate(root = PROJECT_ROOT) {
   try {
     claim(storyTagsPath, "STORY tag directory");
     for (const tag of indexStoryTags(taggedStories)) claim(storyTagPath(tag), `STORY tag ${tag.type}/${tag.label}`);
+  } catch (error) { errors.push(error.message); }
+  try {
+    claim("/news/", "세계불교뉴스");
+    claim("/news/archive/", "세계불교뉴스 지난 호");
+    for (const { issue } of readNewsEditions(root)) claim(newsIssuePath(issue.id), issue.id);
   } catch (error) { errors.push(error.message); }
   for (const route of ["/", "/text/", "/story/", "/blog/", "/media/", "/partners/", "/404/"]) if (urls.has(route)) errors.push(`Content collides with reserved route ${route}`);
   for (const [from,to] of Object.entries(registry.redirects)) {

@@ -1,0 +1,15 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { readNewsEditions } from '../../../scripts/lib/news.mjs';
+import NewsEdition from '../../components/news/NewsEdition.astro';
+import NewsPage from '../../components/news/NewsPage.astro';
+
+export const getStaticPaths = (() => readNewsEditions().map((edition, index) => ({
+  params: { issueId: edition.issue.id }, props: { edition, archive: index > 0 },
+}))) satisfies GetStaticPaths;
+
+const { edition, archive } = Astro.props;
+---
+<NewsPage view={archive ? 'issue' : 'desk'} title={edition.issue.titleKo} issueId={edition.issue.id}>
+  <NewsEdition {edition} {archive} />
+</NewsPage>

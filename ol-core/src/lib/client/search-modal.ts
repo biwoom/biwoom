@@ -126,7 +126,7 @@ export function initSearchModal() {
         if (seen.has(key)) return '';
         seen.add(key);
         const section = result.section ? searchSectionLabels[result.section] : BRAND.name;
-        const context = [result.kind === 'work' && '작품 목차', result.work, result.context]
+        const context = [result.kind === 'work' && (result.section === 'NEWS' ? '발행호' : '작품 목차'), result.work, result.context]
           .filter(Boolean).join(' · ');
         const snippet = excerptMarkup(source === 'catalog' ? bodyDetails.get(key) ?? result : result);
         return `

@@ -1,3 +1,9 @@
+import { NEWS_JSON_DIRECTORY } from './paths.mjs';
+
+export function isNewsContentChange({ relative }) {
+  return relative === 'news' || relative === NEWS_JSON_DIRECTORY || relative?.startsWith(`${NEWS_JSON_DIRECTORY}/`) === true;
+}
+
 // Only existing, ordinary Markdown changes can reuse rendered siblings.
 // Adds/removals, introductions, assets and unknown events retain full invalidation.
 export function isDocumentEdit(change) {
@@ -6,7 +12,7 @@ export function isDocumentEdit(change) {
 }
 
 export function acceptsCollectionChange(name, change) {
-  return !isDocumentEdit(change) || change.relative.split("/")[0] === name;
+  return !isNewsContentChange(change) && (!isDocumentEdit(change) || change.relative.split("/")[0] === name);
 }
 
 // Hash-only registry writes are feedback from preparation, not policy changes.

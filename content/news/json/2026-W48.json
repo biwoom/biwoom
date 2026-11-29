@@ -1,0 +1,5126 @@
+{
+  "schemaVersion": "1.4",
+  "issue": {
+    "id": "2026-W48",
+    "revision": 2,
+    "titleKo": "세계불교뉴스 · 2026년 제48주",
+    "periodStart": "2026-11-23",
+    "periodEnd": "2026-11-29",
+    "checkedThrough": "2026-11-29T16:07:42+09:00",
+    "issuedOn": "2026-11-29",
+    "correction": {
+      "on": "2026-11-29",
+      "reasonKo": "게재 기사 구성, 기사 순서, 호 정보를 정정했습니다."
+    }
+  },
+  "featuredIds": [
+    "c-2297cb2162c3ab78f16a",
+    "c-13be8fe5ac56dbd1526f",
+    "c-a9efa5b0b7dd33b4ec6a"
+  ],
+  "items": [
+    {
+      "id": "c-2297cb2162c3ab78f16a",
+      "kind": "event",
+      "titleKo": "동국대 나란다축제, 국악 경연에 중·고등부 신설",
+      "summaryKo": "제18회 나란다축제의 주요 행사가 11월 28일 동국대 서울캠퍼스에서 열렸습니다. 청소년과 대학생이 참여한 이번 축제에서는 해봉 국악 경연의 참가 범위가 중·고등학생까지 확대됐습니다.",
+      "bodyKo": [
+        "조계종과 학교법인 동국대가 공동 주최하고 불교교육연합회와 상월결사가 주관했습니다. 참가자들은 팔정도광장에서 남산 둘레길로 걸으며 상월결사의 인도 순례를 되새겼습니다.",
+        "캠퍼스에서는 불교 교리 경시대회, 사찰 어린이법회 참가자들이 함께한 불교 퀴즈와 청소년 춤 경연이 열렸습니다. 법학관 진로진학 프로그램에서는 불교학의 세부 전공과 진로를 듣고 질문하는 시간도 마련됐습니다.",
+        "남산홀에서 열린 제10회 해봉전통예술국악경연대회는 올해 중·고등부를 처음 운영했습니다. 중·고등학생은 기악·성악·타악 부문에 참가했습니다."
+      ],
+      "regions": [
+        "한국"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "청소년",
+        "불교문화",
+        "국악",
+        "교육연구",
+        "문화·유산"
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/DONGGUK_UNIVERSITY_%ED%8C%94%EC%A0%95%EB%8F%84_%ED%92%8D%EA%B2%BD.jpg/960px-DONGGUK_UNIVERSITY_%ED%8C%94%EC%A0%95%EB%8F%84_%ED%92%8D%EA%B2%BD.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DONGGUK_UNIVERSITY_%ED%8C%94%EC%A0%95%EB%8F%84_%ED%92%8D%EA%B2%BD.jpg",
+        "altKo": "동국대학교 서울캠퍼스의 팔정도 일대",
+        "captionKo": "자료사진 · 나란다축제 장소인 동국대 팔정도, 2010년",
+        "credit": "DONGGUK UNIVERSITY · Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "event": {
+        "startOn": "2026-11-28",
+        "stage": "reported"
+      },
+      "sources": [
+        {
+          "url": "https://www.beopbo.com/news/articleView.html?idxno=339320",
+          "publisher": "법보신문",
+          "titleOriginal": "‘제18회 나란다축제’…열정으로 동국대 물들인 미래 불교 주인공들",
+          "language": "ko",
+          "role": "reporting",
+          "publishedOn": "2026-11-28",
+          "institution": {
+            "id": "bw-9114d6fc49",
+            "category": "buddhist_media",
+            "categoryKo": "교단·불교계 언론",
+            "baseKo": "대한민국",
+            "affiliationKo": "㈜법보신문사",
+            "activitiesKo": "재가 신행·교계·수행·학술·사찰 현장 취재",
+            "aboutUrl": "https://www.beopbo.com/com/com-1.html"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-13be8fe5ac56dbd1526f",
+      "kind": "event",
+      "titleKo": "도쿄 대반야회, 2027년 1월 20일 개최 예고",
+      "summaryKo": "일본 조동종이 2027년 1월 20일 도쿄 그랜드호텔에서 열리는 제38회 대반야회 일정을 공개했습니다. 호텔이 행사를 주최하고 조동종의 두 본산인 에이헤이지와 소지지가 협찬합니다.",
+      "bodyKo": [
+        "공지는 현지 시각 오전 10시 30분부터 참가자를 접수하고 오전 11시에 법회를 시작한다고 안내했습니다. 대반야경 600권을 전독하는 의례 뒤에 법문과 정진요리 식사가 예정돼 있습니다.",
+        "정진요리를 맡는 전좌는 선원에서 공양을 관장하는 소임입니다. 조동종은 이 소임을 설명하며 도겐의 『전좌교훈』을 함께 소개했습니다.",
+        "행사는 사전 예약으로 진행되며 참가비는 1만 2천 엔입니다. 공지에 따르면 참석자에게는 가정의 평안을 기원하는 부적을 나눠 줄 예정입니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "topics": [
+        "조동종",
+        "법회",
+        "대반야경",
+        "신행",
+        "불교 신행"
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eiheiji_main_gate.jpg/960px-Eiheiji_main_gate.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiheiji_main_gate.jpg",
+        "altKo": "일본 후쿠이현 에이헤이지의 목조 산문",
+        "captionKo": "자료사진 · 협찬 사찰인 일본 에이헤이지 산문, 2017년",
+        "credit": "Z3144228 · Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "event": {
+        "startOn": "2027-01-20",
+        "stage": "announced"
+      },
+      "sources": [
+        {
+          "url": "https://www.sotozen-net.or.jp/gyojiannai/20261127-2",
+          "publisher": "일본 조동종 조동선넷",
+          "titleOriginal": "第38回 開運祈願『大般若会の集い』（東京グランドホテル） | 曹洞宗 曹洞禅ネット SOTOZEN-NET 公式ページ",
+          "language": "ja",
+          "role": "official",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-38c634cfbd",
+            "category": "buddhist_denomination",
+            "categoryKo": "불교 종단",
+            "baseKo": "일본",
+            "affiliationKo": "일본 조동종 종무청",
+            "activitiesKo": "종단 행정·선 수행·재해·사회참여",
+            "aboutUrl": "https://www.sotozen-net.or.jp/category/syumucyo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-a9efa5b0b7dd33b4ec6a",
+      "kind": "event",
+      "titleKo": "시드니 불교센터, ‘마음의 본성’ 주간 모임",
+      "summaryKo": "시드니 불교센터가 10월 21일부터 12월 2일까지 진행하는 수요 모임에서 마음과 의식의 본성을 다룹니다.",
+      "bodyKo": [
+        "센터의 수행에 익숙한 참가자를 대상으로 먼저 함께 명상한 뒤 차를 마시며 쉬고, 불교의 가르침을 일상에 적용하는 방법을 이야기합니다. 이번 연속 강좌에서는 마음의 여러 의미와 공(空) 같은 개념을 살핍니다."
+      ],
+      "regions": [
+        "오세아니아"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Sydney Buddhist Centre",
+          "titleOriginal": "Saṅgha Night at Sydney Buddhist Centre",
+          "language": "en",
+          "role": "official",
+          "url": "https://sydneybuddhistcentre.org.au/classes/sangha-night",
+          "institution": {
+            "id": "bw-cf108e8f18",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "호주",
+            "affiliationKo": "트리라트나 불교공동체 시드니 센터",
+            "activitiesKo": "재가수행·명상교육·수련회",
+            "aboutUrl": "https://sydneybuddhistcentre.org.au/about"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://sydney-buddhist-centre.ap-south-1.linodeobjects.com/classes/sangha-night/view-xs@1x.png?cb=1792374872",
+        "sourceUrl": "https://sydneybuddhistcentre.org.au/classes/sangha-night",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "c-d89b1fb9bb7fb81f6cb0",
+      "kind": "news",
+      "titleKo": "둔황연구원과 우한대, 문화유산 보존 공동연구 협약",
+      "summaryKo": "둔황연구원과 우한대가 11월 25일 둔황연구원에서 전략협력 기본협약을 체결했습니다. 두 기관은 석굴을 비롯한 문화유산의 보존에 과학기술을 적용하고 연구 인력을 함께 키울 계획입니다.",
+      "bodyKo": [
+        "협약에는 우한대 총장 장핑원과 둔황연구원 원장 궈칭린이 각각 서명했습니다. 서명식과 함께 열린 간담회에서 두 기관은 기존 협력 경험을 되돌아보고 앞으로 협력할 분야를 논의했습니다.",
+        "둔황연구원 발표에 따르면 협력 분야에는 과학기술을 통한 유산 보존, 디지털 인문학과 고고학, 연구자 교류와 공동 양성, 주요 연구 과제와 연구 기반 구축이 포함됩니다.",
+        "양측은 문화재 보호 연구 공동위원회를 구성하고 협력 사업을 지속적으로 조율할 계획이라고 밝혔습니다. 발표는 협약 체결과 앞으로의 추진 방향을 소개했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "topics": [
+        "불교문화유산",
+        "문화재 보존",
+        "공동연구",
+        "교육연구",
+        "문화·유산"
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Jiucenglou_of_Mogao_Caves.jpg/960px-Jiucenglou_of_Mogao_Caves.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiucenglou_of_Mogao_Caves.jpg",
+        "altKo": "절벽에 붙은 붉은 목조 누각인 둔황 막고굴 구층루",
+        "captionKo": "자료사진 · 둔황 막고굴 제96굴 앞 구층루, 2015년",
+        "credit": "慕尼黑啤酒 · Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        {
+          "url": "https://www.dha.ac.cn/info/1018/8087.htm",
+          "publisher": "둔황연구원",
+          "titleOriginal": "敦煌研究院与武汉大学签订《战略合作框架协议》-敦煌研究院",
+          "language": "zh-Hans",
+          "role": "official",
+          "publishedOn": "2026-11-25",
+          "institution": {
+            "id": "bw-d41e12f41e",
+            "category": "heritage_research",
+            "categoryKo": "문화유산 보존·연구기관",
+            "baseKo": "중국",
+            "affiliationKo": "중국 간쑤성의 문화유산 보존·연구기관",
+            "activitiesKo": "불교 석굴 보존·벽화 연구·유산 전시",
+            "aboutUrl": "https://www.dha.ac.cn/jggk/jgjj.htm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-d6c6446f7b144806184c",
+      "kind": "event",
+      "titleKo": "브라질 바이아 불교센터, 무아를 주제로 1월 수련 예고",
+      "summaryKo": "브라질 보살불교연구센터(CEBB) 레콘카부가 2027년 1월 15일부터 17일까지 라마 파드마 삼텐과 함께하는 수련을 예고했습니다. 주제는 ‘수행자의 길’이며 무아의 관점에서 행복과 괴로움을 살펴봅니다.",
+      "bodyKo": [
+        "수련은 바이아주의 CEBB 레콘카부에서 열립니다. 주제 설명은 자신을 규정하는 여러 정체성이 어떻게 생기는지, 그러한 정체성에 대한 집착이 행복과 괴로움에 어떤 영향을 주는지 살피는 데 초점을 둡니다.",
+        "현지 일정은 15일 저녁 의례와 질의응답으로 시작하고 17일 오후 1시에 마칠 예정입니다. 중간 일정은 아침 명상과 의례, 가르침을 듣는 시간으로 구성됩니다.",
+        "레콘카부 센터와 아상 파라미타(Ação Paramita)가 행사를 준비합니다. 주최 측은 수련 시간과 프로그램이 달라질 수 있다고 안내했습니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "BR"
+      ],
+      "topics": [
+        "무아",
+        "수련",
+        "브라질 불교",
+        "수행",
+        "불교 신행"
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Chafariz_na_Pra%C3%A7a_da_Purifica%C3%A7%C3%A3o_Santo_Amaro_Bahia_2019-7478.jpg/960px-Chafariz_na_Pra%C3%A7a_da_Purifica%C3%A7%C3%A3o_Santo_Amaro_Bahia_2019-7478.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chafariz_na_Pra%C3%A7a_da_Purifica%C3%A7%C3%A3o_Santo_Amaro_Bahia_2019-7478.jpg",
+        "captionKo": "자료사진 · 브라질 바이아주 산투아마루 시내 분수, 2019년",
+        "altKo": "바이아주 산투아마루 푸리피카상 광장의 청동 분수",
+        "credit": "Paul R. Burley · Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "event": {
+        "startOn": "2027-01-15",
+        "endOn": "2027-01-17",
+        "stage": "announced"
+      },
+      "sources": [
+        {
+          "url": "https://cebb.org.br/retiro-o-caminho-do-praticante-a-nocao-do-nao-eu-para-a-verdadeira-felicidade-com-o-lama-padma-samten/",
+          "publisher": "Centro de Estudos Budistas Bodisatva (CEBB)",
+          "titleOriginal": "Retiro “O Caminho do Praticante: a noção do não-eu para a verdadeira felicidade” com o Lama Padma Samten – Centro de Estudos Budistas Bodisatva",
+          "language": "pt-BR",
+          "role": "official",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-6ebd48c6fb",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "브라질",
+            "affiliationKo": "라마 파드마 삼텐이 이끄는 브라질 CEBB 수행센터 네트워크",
+            "activitiesKo": "전국 수행·불교교육·공동체 행사",
+            "aboutUrl": "https://cebb.org.br/agenda-lama-padma-samten/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-0a32b36c5c3a099240fe",
+      "kind": "event",
+      "titleKo": "아르헨티나 선불교 단체, 2027년 안거 일정 공지",
+      "summaryKo": "아르헨티나의 데시마루 계열 선불교 단체가 2027년 1월 3일부터 2월 6일까지 이어지는 집중 좌선 기간을 안내했습니다.",
+      "bodyKo": [
+        "안거는 좌선과 공동체의 일상 노동인 사무(作務)를 중심으로 운영됩니다. 열흘씩 세 차례 진행하고 각 회차 끝에 집중 수행인 섭심을 둡니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "AR"
+      ],
+      "topics": [
+        "수행",
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Asociación Zen de América Latina",
+          "titleOriginal": "Ango 2027",
+          "language": "es",
+          "role": "official",
+          "url": "https://zen-deshimaru.com.ar/evento/ango_2027/",
+          "institution": {
+            "id": "bw-d49a099728",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "아르헨티나",
+            "affiliationKo": "Kosen Sangha América Latina·데시마루 계보",
+            "activitiesKo": "좌선·안거·남미 선 수행 공동체",
+            "aboutUrl": "https://zen-deshimaru.com.ar/eventos/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://zen-deshimaru.com.ar/wp-content/uploads/2023/05/Nico-904x1024.jpeg",
+        "sourceUrl": "https://zen-deshimaru.com.ar/evento/ango_2027/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2027-01-03"
+      }
+    },
+    {
+      "id": "c-cadc60871ff5686c6afe",
+      "kind": "news",
+      "titleKo": "브라질 사우바도르 불교센터, 파드마 삼텐 라마의 명상 강좌 예고",
+      "summaryKo": "브라질 CEBB가 2027년 1월 12~14일 바이아주 사우바도르에서 파드마 삼텐 라마의 세 차례 강의를 열 예정입니다.",
+      "bodyKo": [
+        "주제는 변화가 큰 때에 마음의 안정과 분명함을 기르는 명상입니다. 일상의 어려움에 적용할 수행 지침을 설명하고, 각 지침에 해당하는 명상을 함께 실습할 계획입니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "BR"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Centro de Estudos Budistas Bodisatva (CEBB)",
+          "titleOriginal": "Lama Padma Samten na Bahia! – Centro de Estudos Budistas Bodisatva",
+          "language": "pt",
+          "role": "official",
+          "url": "https://cebb.org.br/lama-padma-samten-na-bahia-2/",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-6ebd48c6fb",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "브라질",
+            "affiliationKo": "라마 파드마 삼텐이 이끄는 브라질 CEBB 수행센터 네트워크",
+            "activitiesKo": "전국 수행·불교교육·공동체 행사",
+            "aboutUrl": "https://cebb.org.br/agenda-lama-padma-samten/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-fdbd79abdb24817027e2",
+      "kind": "news",
+      "titleKo": "브라질 헤콩카부 불교센터, 카니발 기간 침묵 수련 안내",
+      "summaryKo": "바이아주의 CEBB 헤콩카부가 2027년 2월 6~10일 ‘소란한 세상에서 고요함의 가치’를 주제로 수련회를 엽니다.",
+      "bodyKo": [
+        "센터는 카니발 무렵의 연례 수련에서 일상의 분주함을 잠시 내려놓고 마음을 가라앉히는 연습을 제안합니다. 장소는 산투아마루와 카쇼에이라를 잇는 도로 근처의 헤콩카부 수행처입니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "BR"
+      ],
+      "topics": [
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Centro de Estudos Budistas Bodisatva (CEBB)",
+          "titleOriginal": "Minirretiro de Carnaval – O Valor da Quietude em um Mundo Barulhento – Centro de Estudos Budistas Bodisatva",
+          "language": "pt",
+          "role": "official",
+          "url": "https://cebb.org.br/minirretiro-de-carnaval-o-valor-da-quietude-em-um-mundo-barulhento/",
+          "publishedOn": "2026-11-24",
+          "institution": {
+            "id": "bw-6ebd48c6fb",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "브라질",
+            "affiliationKo": "라마 파드마 삼텐이 이끄는 브라질 CEBB 수행센터 네트워크",
+            "activitiesKo": "전국 수행·불교교육·공동체 행사",
+            "aboutUrl": "https://cebb.org.br/agenda-lama-padma-samten/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cebb.org.br/wp-content/uploads/2025/07/whatsapp.jpg",
+        "sourceUrl": "https://cebb.org.br/minirretiro-de-carnaval-o-valor-da-quietude-em-um-mundo-barulhento/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-126c47dd3375c861b745",
+      "kind": "news",
+      "titleKo": "브라질 CEBB 다르마타, 새해 맞이 명상 수련 공지",
+      "summaryKo": "CEBB 다르마타가 ‘두려움 없이 마음을 열기’를 주제로 2027년 새해맞이 수련을 안내했습니다.",
+      "bodyKo": [
+        "두려움과 불안, 상처를 외면하지 않고 친절하게 알아차리는 시간을 마련합니다. 침묵 명상과 걷기, 진언 독송, 몸을 움직이는 연습, 수행 공동체와의 만남이 프로그램에 포함됩니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "BR"
+      ],
+      "topics": [
+        "수행",
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Centro de Estudos Budistas Bodisatva (CEBB)",
+          "titleOriginal": "Retiro de Ano Novo 2027 no CEBB Darmata | “PARA ABRIR O CORAÇÃO – SEM MEDO” – Centro de Estudos Budistas Bodisatva",
+          "language": "pt",
+          "role": "official",
+          "url": "https://cebb.org.br/ano-novo-2027-darmata/",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-6ebd48c6fb",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "브라질",
+            "affiliationKo": "라마 파드마 삼텐이 이끄는 브라질 CEBB 수행센터 네트워크",
+            "activitiesKo": "전국 수행·불교교육·공동체 행사",
+            "aboutUrl": "https://cebb.org.br/agenda-lama-padma-samten/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cebb.org.br/wp-content/uploads/2021/05/linha-com-no-infinto.png",
+        "sourceUrl": "https://cebb.org.br/ano-novo-2027-darmata/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-e824c3780f264b0ca92f",
+      "kind": "news",
+      "titleKo": "부탄 공동 기도 운동, 주최 측 집계 8억 7,900만 회 넘어",
+      "summaryKo": "부탄방송은 요에자 공동 기도 운동의 누적 횟수가 8억 7,900만 회를 넘었다고 11월 24일 전했습니다.",
+      "bodyKo": [
+        "10월 22일 온라인 집계 창구가 열린 뒤 부탄 안팎에서 기도에 참여했습니다. 주최 사무국은 호주·인도·미국·쿠웨이트·캐나다 등 해외에서 약 7,000만 회가 모였다고 밝혔습니다."
+      ],
+      "regions": [
+        "남아시아",
+        "티베트 불교권"
+      ],
+      "countries": [
+        "BT"
+      ],
+      "topics": [
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "부탄방송 (Bhutan Broadcasting Service, BBS)",
+          "titleOriginal": "Yoeja initiative nears one billion prayers - BBSCL",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.bbs.bt/249083/",
+          "publishedOn": "2026-11-24",
+          "institution": {
+            "id": "bw-af65f09bd2",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "부탄",
+            "affiliationKo": "Bhutan Broadcasting Service Corporation Ltd.",
+            "activitiesKo": "부탄 종교·승가·사회 현지 보도",
+            "aboutUrl": "https://www.bbs.bt/235465/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bbs.bt/wp-content/uploads/2026/11/Untitled-1.jpg",
+        "sourceUrl": "https://www.bbs.bt/249083/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-f89be7b65f5eb4887c04",
+      "kind": "news",
+      "titleKo": "부탄 왕두 포드랑에서 가르지 라캉 봉헌",
+      "summaryKo": "부탄방송에 따르면 부탄의 불교 지도자 제켄포가 왕두 포드랑에 새로 건립된 2층 사원 가르지 테크촉 쿤장링 라캉의 봉헌 의식을 주관했습니다.",
+      "bodyKo": [
+        "지역 주민들은 이곳에 람 드룩파 쿤레와 관련 있다고 전해지는 성물을 보존하고 공동으로 예불할 장소를 원했습니다. 보도는 왕두 승가의 스님 약 50명이 의식에 참석했으며 공사가 약 8년 걸렸다고 전했습니다."
+      ],
+      "regions": [
+        "남아시아",
+        "티베트 불교권"
+      ],
+      "countries": [
+        "BT"
+      ],
+      "topics": [
+        "신행",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "부탄방송 (Bhutan Broadcasting Service, BBS)",
+          "titleOriginal": "Garzhi Thekchog Kunzangling Lhakhang consecrated in Wangdue Phodrang - BBSCL",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.bbs.bt/248695/",
+          "publishedOn": "2026-11-16",
+          "institution": {
+            "id": "bw-af65f09bd2",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "부탄",
+            "affiliationKo": "Bhutan Broadcasting Service Corporation Ltd.",
+            "activitiesKo": "부탄 종교·승가·사회 현지 보도",
+            "aboutUrl": "https://www.bbs.bt/235465/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bbs.bt/wp-content/uploads/2026/11/Salang-Tendrel-of-Druk-Thinleygang-Lhakhang.00_10_33_15.Still081.jpg",
+        "sourceUrl": "https://www.bbs.bt/248695/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-37b71dc046bc312e61fa",
+      "kind": "news",
+      "titleKo": "둔황연구원, 막고굴 보존과 교육 활용의 방향 제시",
+      "summaryKo": "둔황연구원은 막고굴 등 문화유산을 안전하게 보존하면서 전시와 교육에 활용할 방안을 제시했습니다.",
+      "bodyKo": [
+        "연구원은 응급 보존, 예방 관리, 일상 점검을 결합한 체계를 소개했습니다. 둔황석굴·미술·문헌을 함께 연구할 수 있도록 베이징대 등과 협력하고, 전시와 디지털 자료로 대중의 접근성을 넓히는 방향도 설명했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "topics": [
+        "문화·유산",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "둔황연구원 (敦煌研究院)",
+          "titleOriginal": "探索文化遗产保护传承和活化利用的有效路径-敦煌研究院",
+          "language": "zh",
+          "role": "official",
+          "url": "https://www.dha.ac.cn/info/1018/8092.htm",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-d41e12f41e",
+            "category": "heritage_research",
+            "categoryKo": "문화유산 보존·연구기관",
+            "baseKo": "중국",
+            "affiliationKo": "중국 간쑤성의 문화유산 보존·연구기관",
+            "activitiesKo": "불교 석굴 보존·벽화 연구·유산 전시",
+            "aboutUrl": "https://www.dha.ac.cn/jggk/jgjj.htm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-23e2131f21c4c1e1e638",
+      "kind": "news",
+      "titleKo": "샹탄대 문헌학 회의에서 둔황 자료와 디지털 인문학 논의",
+      "summaryKo": "둔황연구원은 11월 21~22일 샹탄대에서 열린 문헌학 학술회의에 40여 기관의 연구자 약 100명이 참여했다고 전했습니다.",
+      "bodyKo": [
+        "회의는 둔황 문헌과 출토·필사 자료, 디지털 인문학을 포함한 여러 분야를 네 분과에서 다뤘습니다. 둔황연구원 문헌연구소가 다음 회의를 맡기로 했다는 소식도 폐막식에서 나왔습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "둔황연구원 (敦煌研究院)",
+          "titleOriginal": "首届“文献学学科自主话语体系的构建”学术研讨会在湘潭大学举办-敦煌研究院",
+          "language": "zh",
+          "role": "official",
+          "url": "https://www.dha.ac.cn/info/1018/8095.htm",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-d41e12f41e",
+            "category": "heritage_research",
+            "categoryKo": "문화유산 보존·연구기관",
+            "baseKo": "중국",
+            "affiliationKo": "중국 간쑤성의 문화유산 보존·연구기관",
+            "activitiesKo": "불교 석굴 보존·벽화 연구·유산 전시",
+            "aboutUrl": "https://www.dha.ac.cn/jggk/jgjj.htm"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.dha.ac.cn/__local/C/D2/27/020A56E6DDC50A541FC86868A48_793B1BEC_45FF41.jpg",
+        "sourceUrl": "https://www.dha.ac.cn/info/1018/8095.htm",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-0c104ffc7dcadade47d0",
+      "kind": "news",
+      "titleKo": "판진스, 베이징대에서 둔황 석굴 연구로 이어진 여정을 회고",
+      "summaryKo": "둔황 연구자 판진스가 《인민일보》에 쓴 글에서 베이징대 고고학 수학과 막고굴 현장 실습을 돌아봤습니다.",
+      "bodyKo": [
+        "1958년 베이징대에 입학한 그는 마지막 학년의 현장 실습지로 막고굴을 택했습니다. 지도교수 쑤바이와 학생들이 대표 동굴을 골라 고고학 기록을 남긴 경험이 둔황과 평생 인연을 맺는 계기가 됐다고 밝혔습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "둔황연구원 (敦煌研究院)",
+          "titleOriginal": "樊锦诗人民日报撰文-敦煌研究院",
+          "language": "zh",
+          "role": "official",
+          "url": "https://www.dha.ac.cn/info/1018/8089.htm",
+          "publishedOn": "2026-11-26",
+          "institution": {
+            "id": "bw-d41e12f41e",
+            "category": "heritage_research",
+            "categoryKo": "문화유산 보존·연구기관",
+            "baseKo": "중국",
+            "affiliationKo": "중국 간쑤성의 문화유산 보존·연구기관",
+            "activitiesKo": "불교 석굴 보존·벽화 연구·유산 전시",
+            "aboutUrl": "https://www.dha.ac.cn/jggk/jgjj.htm"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.dha.ac.cn/__local/D/6E/E4/36C9101DE4D0220ECC42D052751_4FC5CA9F_2734A.jpg",
+        "sourceUrl": "https://www.dha.ac.cn/info/1018/8089.htm",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-6141932a8e2e19705aea",
+      "kind": "news",
+      "titleKo": "콜롬비아 야만타카 센터, 불안을 살피는 명상 글 공개",
+      "summaryKo": "콜롬비아 야만타카 불교명상센터가 불안할 때 되풀이되는 생각을 알아차리고 주의를 돌리는 명상법을 소개했습니다.",
+      "bodyKo": [
+        "글은 잠을 방해하는 생각이 이어질 때 호흡처럼 일정한 대상에 주의를 두는 방법을 설명합니다. 생각이 올라오면 그것을 따라가기보다 다시 호흡으로 돌아오는 연습을 제안합니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "topics": [
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Centro de Meditación Budista Yamantaka",
+          "titleOriginal": "Meditación para la ansiedad: cómo despejar las nubes de la mente | Centro de Meditación Budista Yamantaka",
+          "language": "es",
+          "role": "official",
+          "url": "https://centroyamantaka.org/meditacion-para-la-ansiedad-como-despejar-las-nubes-de-la-mente/",
+          "publishedOn": "2026-11-17",
+          "institution": {
+            "id": "bw-2814485e8c",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "콜롬비아",
+            "affiliationKo": "대승전통보존재단(FPMT) 소속 보고타 센터",
+            "activitiesKo": "명상·불교교육·대승 교학·공동체",
+            "aboutUrl": "https://centroyamantaka.org/conoce-el-centro/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-df30a6bbe8689f88df49",
+      "kind": "event",
+      "titleKo": "스페인 보디치타 협회, 11월 명상과 자기이해 수련",
+      "summaryKo": "스페인 보디치타 협회가 11월 20~22일 진행하는 명상·자기이해 수련을 안내했습니다.",
+      "bodyKo": [
+        "협회는 삶에서 맡은 역할이나 부담을 돌아보고, 자신의 경험을 분명히 알아차리는 것을 수련 주제로 제시했습니다. 명상이나 수련회 경험이 없는 사람도 참여할 수 있다고 안내했습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "ES"
+      ],
+      "topics": [
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Asociación Bodhicitta",
+          "titleOriginal": "Retiro de meditación de noviembre de 2026",
+          "language": "es",
+          "role": "official",
+          "url": "https://asociacionbodhicitta.com/proximo-retiro/",
+          "institution": {
+            "id": "bw-df4905f4b4",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "스페인",
+            "affiliationKo": "보디치타 협회",
+            "activitiesKo": "불교 명상과 수행 모임",
+            "aboutUrl": "https://asociacionbodhicitta.com/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://asociacionbodhicitta.com/wp-content/uploads/2026/09/Cartel-Retiro-Otono-26-ESP2.jpeg",
+        "sourceUrl": "https://asociacionbodhicitta.com/proximo-retiro/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-20"
+      }
+    },
+    {
+      "id": "c-8e3b506845855df43fbc",
+      "kind": "event",
+      "titleKo": "프랑스 불교 방송, 병원에서 실천하는 선승의 일 소개",
+      "summaryKo": "프랑스불교연합의 방송은 직업 활동을 이어가며 환자와 노인을 만나는 선승 뤽 샤를의 삶을 다뤘습니다.",
+      "bodyKo": [
+        "전통 중국 의학을 배우고 지압과 기공을 익힌 샤를이 병원 현장에 어떻게 불교 수행을 가져가는지 살핍니다. 방송일은 11월 29일로 안내됐습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "topics": [
+        "수행",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "프랑스불교연합 (Union Bouddhiste de France, UBF)",
+          "titleOriginal": "La vie professionnelle d’un moine zen",
+          "language": "fr",
+          "role": "official",
+          "url": "https://www.bouddhisme-france.org/sagesses-bouddhistes/revoir-toutes-les-emissions-tv/article/la-vie-professionnelle-d-un-moine-zen",
+          "institution": {
+            "id": "bw-db093e9002",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "프랑스",
+            "affiliationKo": "프랑스 불교단체 연합체",
+            "activitiesKo": "종단 연대·방송·잡지·행사",
+            "aboutUrl": "https://www.bouddhisme-france.org/la-federation/Contacter-l-Union-Bouddhiste-de-France"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bouddhisme-france.org/sites/bouddhisme-france.org/local/cache-vignettes/L600xH600/08e2a75449415689649b1557a901a6-97e0c.png?1795685927",
+        "sourceUrl": "https://www.bouddhisme-france.org/sagesses-bouddhistes/revoir-toutes-les-emissions-tv/article/la-vie-professionnelle-d-un-moine-zen",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "c-4ff8bb580140cc4ab409",
+      "kind": "event",
+      "titleKo": "프랑스 종교 공동방송, 두려움과 신뢰를 주제로 토론",
+      "summaryKo": "프랑스불교연합은 불교를 포함한 여러 종교 프로그램이 사회적 두려움에 대응하는 방법을 함께 질문하는 특별 방송을 소개했습니다.",
+      "bodyKo": [
+        "다비드 밀리아가 진행을 맡고, 프랑스불교연합 공동대표 앙토니 부스마르 등 여러 종교 지도자가 토론에 참여합니다. 두려움을 부정하지 않고 타인과의 신뢰를 회복하는 방법을 다루는 두 부분의 프로그램입니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "topics": [
+        "사회적 기여",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "프랑스불교연합 (Union Bouddhiste de France, UBF)",
+          "titleOriginal": "Avoir peur et après ? - Les religions face à nos peurs.",
+          "language": "fr",
+          "role": "official",
+          "url": "https://www.bouddhisme-france.org/sagesses-bouddhistes/revoir-toutes-les-emissions-tv/article/avoir-peur-et-apres-les-religions-face-a-nos-peurs",
+          "institution": {
+            "id": "bw-db093e9002",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "프랑스",
+            "affiliationKo": "프랑스 불교단체 연합체",
+            "activitiesKo": "종단 연대·방송·잡지·행사",
+            "aboutUrl": "https://www.bouddhisme-france.org/la-federation/Contacter-l-Union-Bouddhiste-de-France"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bouddhisme-france.org/sites/bouddhisme-france.org/local/cache-vignettes/L600xH600/0c280bdb1f9296902a5679859503b0-7a00b.jpg?1795082347",
+        "sourceUrl": "https://www.bouddhisme-france.org/sagesses-bouddhistes/revoir-toutes-les-emissions-tv/article/avoir-peur-et-apres-les-religions-face-a-nos-peurs",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-22"
+      }
+    },
+    {
+      "id": "c-430dbb451cfdcc764826",
+      "kind": "event",
+      "titleKo": "프랑스 소토선 프로그램, 괴로움과 그 원인을 다루는 불교의 길 소개",
+      "summaryKo": "프랑스불교연합은 11월 15일 방송에서 소토선 전통의 에디아 페르자니와 함께 불교가 괴로움을 바라보는 방식을 소개했습니다.",
+      "bodyKo": [
+        "방송은 붓다를 의사에 비유하는 전통적 표현에서 출발합니다. 괴로움의 원인을 살피고 마음을 훈련하는 것이 왜 불교의 기본 가르침인지 설명합니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "프랑스불교연합 (Union Bouddhiste de France, UBF)",
+          "titleOriginal": "La Voie du Bouddha : un chemin de guérison",
+          "language": "fr",
+          "role": "official",
+          "url": "https://www.bouddhisme-france.org/sagesses-bouddhistes/revoir-toutes-les-emissions-tv/article/la-voie-du-bouddha-un-chemin-de-guerison",
+          "institution": {
+            "id": "bw-db093e9002",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "프랑스",
+            "affiliationKo": "프랑스 불교단체 연합체",
+            "activitiesKo": "종단 연대·방송·잡지·행사",
+            "aboutUrl": "https://www.bouddhisme-france.org/la-federation/Contacter-l-Union-Bouddhiste-de-France"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bouddhisme-france.org/sites/bouddhisme-france.org/local/cache-vignettes/L600xH600/51e9821753835514317cf0842ded75-0005e.png?1794223678",
+        "sourceUrl": "https://www.bouddhisme-france.org/sagesses-bouddhistes/revoir-toutes-les-emissions-tv/article/la-voie-du-bouddha-un-chemin-de-guerison",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-15"
+      }
+    },
+    {
+      "id": "c-5c75ad3832ccabadd5b7",
+      "kind": "news",
+      "titleKo": "영국 아마라와띠 사원, 상주 자원봉사자 모집",
+      "summaryKo": "영국 아마라와띠 사원이 2027년 4월부터 정원과 경내를 관리할 상주 자원봉사자를 찾습니다.",
+      "bodyKo": [
+        "선발되는 사람은 승가와 다른 봉사자들과 함께 시설을 돌봅니다. 사원은 2026년 12월부터 이듬해 3월까지 지원을 받고, 거주와 식사 지원 및 첫 3개월의 적응 기간을 안내했습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "GB"
+      ],
+      "topics": [
+        "수행",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "아마라와띠 사원 (Amaravati Buddhist Monastery)",
+          "titleOriginal": "Amaravati Long-Term Resident Opportunity – Groundskeeper - Amaravati Buddhist Monastery",
+          "language": "en",
+          "role": "official",
+          "url": "https://amaravati.org/amaravati-long-term-resident-opportunity-groundskeeper-3/",
+          "publishedOn": "2026-11-25",
+          "institution": {
+            "id": "bw-6faf52dc31",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "영국",
+            "affiliationKo": "태국 아잔 차 계열 산림 전통",
+            "activitiesKo": "카티나·안거·수행 공동체·사원 운영",
+            "aboutUrl": "https://amaravati.org/category/announcements/news/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.amaravati.org/wp-content/uploads/2019/02/03/Poppy-field.jpg",
+        "sourceUrl": "https://amaravati.org/amaravati-long-term-resident-opportunity-groundskeeper-3/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-ecaadd35b19dd70df0f6",
+      "kind": "event",
+      "titleKo": "홍콩 보련선사, 천단대불 기념 수륙법회 일정 공개",
+      "summaryKo": "홍콩불교연합회 공식 일정표는 천단대불 기념 수륙식재법회를 12월 20~27일로 안내합니다.",
+      "bodyKo": [
+        "법회 장소는 란타우섬 옹핑의 보련선사입니다. 연합회가 11월 26일 갱신한 홍법 활동 일정에 이 항목이 실렸습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "HK"
+      ],
+      "topics": [
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "香港佛教聯合會",
+          "titleOriginal": "天壇大佛周年紀念水陸息災法會",
+          "language": "zh",
+          "role": "official",
+          "url": "https://www.hkbuddhist.org/zh/page.php?cid=1&p=activitypreview",
+          "institution": {
+            "id": "bw-4d71c94240",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "홍콩",
+            "affiliationKo": "홍콩불교연합회",
+            "activitiesKo": "홍콩 불교계 행사·법회 공지",
+            "aboutUrl": "https://www.hkbuddhist.org/"
+          }
+        }
+      ],
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-12-20",
+        "endOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "c-2e2d2773679a0c624ce7",
+      "kind": "news",
+      "titleKo": "제17대 카르마파, 마칙 랍드뢴과 쬐 수행의 계보 해설",
+      "summaryKo": "제17대 카르마파의 강설 둘째 날에는 마칙 랍드뢴의 생애와 티베트 불교 쬐 수행의 전승을 다뤘습니다.",
+      "bodyKo": [
+        "강설은 제8대 카르마파 미꾜 도르제의 짧은 수행 지침에서 출발합니다. 카르마파는 파담파 상계의 시제 전승과 마칙 랍드뢴에게 이어진 계보를 설명했습니다."
+      ],
+      "regions": [
+        "남아시아",
+        "티베트 불교권"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "까르마 까규 사무처 (Kagyu Office, Ogyen Trinley Dorje)",
+          "titleOriginal": "The Mystic Life of Machik Labdrön | Karmapa – The Official Website of the 17th Karmapa",
+          "language": "en",
+          "role": "official",
+          "url": "https://kagyuoffice.org/the-mystic-life-of-machik-labdron/",
+          "publishedOn": "2026-11-26",
+          "institution": {
+            "id": "bw-2a7e27c080",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "인도",
+            "affiliationKo": "오겐 틴레 도르제 사무처·추르푸 라브랑",
+            "activitiesKo": "법회·강학·수계·국제 행사",
+            "aboutUrl": "https://kagyuoffice.org/office/contact/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://kagyuoffice.org/wp-content/uploads/2017/05/thekarmapa.png",
+        "sourceUrl": "https://kagyuoffice.org/the-mystic-life-of-machik-labdron/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-f456f38e5e545b5ad97e",
+      "kind": "news",
+      "titleKo": "인도 나갈로카, 학생 대상 집단 상담 진행",
+      "summaryKo": "인도 나그푸르의 나가르주나 훈련원이 11월 20일 학생들이 생각과 감정의 반복을 살피는 집단 상담을 열었습니다.",
+      "bodyKo": [
+        "상담은 두려움과 지나친 비교가 자기 인식과 학업에 대한 자신감에 영향을 줄 수 있다는 점을 다뤘습니다. 학생들은 자신의 감정과 대처 방식을 돌아보는 단계별 활동에 참여했습니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "나가르주나 훈련원 (Nagaloka / NTI)",
+          "titleOriginal": "My Personal Mental Cage: A Group Counselling Session for Students - Nagarjuna Training Institute",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.nagarjunatraininginstitute.org/reports/2026/11/20/my-personal-mental-cage-a-group-counselling-session-for-students/",
+          "publishedOn": "2026-11-20",
+          "institution": {
+            "id": "bw-25a1aba394",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "인도",
+            "affiliationKo": "나그푸르 Nagaloka와 Nagarjuna Training Institute",
+            "activitiesKo": "암베드카르 불교·시민교육·사회참여",
+            "aboutUrl": "https://www.nagarjunatraininginstitute.org/category/reports/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.nagarjunatraininginstitute.org/wp-content/uploads/2026/11/MentalCage-Ruzail-NTI-Nagaloka-3-scaled.jpg",
+        "sourceUrl": "https://www.nagarjunatraininginstitute.org/reports/2026/11/20/my-personal-mental-cage-a-group-counselling-session-for-students/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-619f38a6c26aaa733405",
+      "kind": "news",
+      "titleKo": "제17대 카르마파, 아리야 케마 강설 첫날 쬐 문헌 소개",
+      "summaryKo": "제17대 카르마파가 제11회 아리야 케마 강설 첫날에 제8대 카르마파 미꾜 도르제가 전한 쬐 수행 지침 두 편을 소개했습니다.",
+      "bodyKo": [
+        "비구니들과 온라인 청중을 대상으로 한 강설에서 벵가르 잠팔 장포의 가르침과 샤마르 쿤촉 옌락의 주석을 함께 살폈습니다. 전승 문헌의 관계와 수행의 역사적 맥락을 설명했습니다."
+      ],
+      "regions": [
+        "남아시아",
+        "티베트 불교권"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "까르마 까규 사무처 (Kagyu Office, Ogyen Trinley Dorje)",
+          "titleOriginal": "11th Arya Kshema: Teaching Instructions on Chö from the Hundred Short Instructions • Day One | Karmapa – The Official Website of the 17th Karmapa",
+          "language": "en",
+          "role": "official",
+          "url": "https://kagyuoffice.org/11th-arya-kshema-teaching-instructions-on-cho-from-the-hundred-short-instructions-day-one/",
+          "publishedOn": "2026-11-18",
+          "institution": {
+            "id": "bw-2a7e27c080",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "인도",
+            "affiliationKo": "오겐 틴레 도르제 사무처·추르푸 라브랑",
+            "activitiesKo": "법회·강학·수계·국제 행사",
+            "aboutUrl": "https://kagyuoffice.org/office/contact/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-d091688108bdc5f886b8",
+      "kind": "event",
+      "titleKo": "이탈리아 밀라노 선센터, 11월 ‘한 잔의 선’ 명상 공지",
+      "summaryKo": "이탈리아 선 공동체 일 체르키오는 11월 22일 밀라노 L20 센터에서 ‘한 잔의 선’ 프로그램을 안내했습니다.",
+      "bodyKo": [
+        "법사 텐류와 에류가 두 시간 동안 명상과 선 수행을 더 깊이 살피는 시간을 맡았습니다. 주최 측은 사전 예약이 필요하다고 공지했습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "IT"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Il Cerchio · monastero Zen",
+          "titleOriginal": "Una Tazza di Zen - Milano - Domenica 22 Novembre 2026 - Il Cerchio",
+          "language": "it",
+          "role": "official",
+          "url": "https://www.monasterozen.it/eventi/una-tazza-di-zen-milano-domenica-22-novembre-2026/",
+          "institution": {
+            "id": "bw-2c54728109",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "이탈리아",
+            "affiliationKo": "일 체르키오 선불교 공동체",
+            "activitiesKo": "선 명상과 수행 교육",
+            "aboutUrl": "https://www.monasterozen.it/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.monasterozen.it/wp-content/uploads/2026/11/tazza-di-zen-22-nov-26.jpg",
+        "sourceUrl": "https://www.monasterozen.it/eventi/una-tazza-di-zen-milano-domenica-22-novembre-2026/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-22"
+      }
+    },
+    {
+      "id": "c-c5e1a08f320faaf9be71",
+      "kind": "news",
+      "titleKo": "토리노 강연 연속회, 과학과 불교로 ‘자연의 권리’ 탐구",
+      "summaryKo": "토리노의 이탈리아불교연합 소속 센터들이 생태 위기와 생물다양성 보호를 주제로 11월 말부터 2027년 4월까지 다섯 차례 무료 행사를 마련했습니다.",
+      "bodyKo": [
+        "연구자와 불교 관계자가 빙하, 이탄습지, 알프스의 조류와 무척추동물 등을 사례로 인간과 자연의 상호의존을 살핍니다. 산악박물관 등 도시 안의 여러 장소에서 진행하는 기획입니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "IT"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "MyGreenMagazine",
+          "titleOriginal": "\"I diritti della natura\": a Torino scienza e buddhismo si incontrano per ripensare il rapporto con l'ambiente - MyGreenMagazine",
+          "language": "it",
+          "role": "reporting",
+          "url": "https://www.mygreenmagazine.it/i-diritti-della-natura-a-torino-scienza-e-buddhismo-si-incontrano-per-ripensare-il-rapporto-con-lambiente/",
+          "publishedOn": "2026-11-24",
+          "institution": {
+            "id": "bw-3723a6e386",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "이탈리아",
+            "affiliationKo": "MyGreenMagazine",
+            "activitiesKo": "환경·사회 분야 보도",
+            "aboutUrl": "https://www.mygreenmagazine.it/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.mygreenmagazine.it/wp-content/uploads/2026/11/i-diritti-della-natura-torino-cassie-matias-VSGEH7tKiUg-unsplash.jpg",
+        "sourceUrl": "https://www.mygreenmagazine.it/i-diritti-della-natura-a-torino-scienza-e-buddhismo-si-incontrano-per-ripensare-il-rapporto-con-lambiente/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-013d6245c2726c0ec2fd",
+      "kind": "news",
+      "titleKo": "일본 도호쿠가쿠인대 학생들, 샨티 번역 그림책 제작",
+      "summaryKo": "샨티국제자원봉사회는 일본 도호쿠가쿠인대 자원봉사 운영팀 학생 12명이 번역 그림책 제작에 참가했다고 밝혔습니다.",
+      "bodyKo": [
+        "쇼겐지 측이 신청한 그림책 약 12권을 학생들이 만들었습니다. 대학 자원봉사센터가 장소와 참여 안내를 맡았고, 샨티는 도서관 지원 사업과 그림책 제작 방식을 소개했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "topics": [
+        "자선기부",
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "샨티국제자원봉사회 (シャンティ国際ボランティア会) · 그림책 보내기",
+          "titleOriginal": "【翻訳絵本づくりワークショップ開催報告】東北学院大学 | あなたにできること | 公益社団法人 シャンティ国際ボランティア会(SVA)",
+          "language": "ja",
+          "role": "official",
+          "url": "https://sva.or.jp/youcando/ehon20261125/",
+          "publishedOn": "2026-11-25",
+          "institution": {
+            "id": "bw-3350c77df5",
+            "category": "buddhist_charity",
+            "categoryKo": "불교계 자선·구호단체",
+            "baseKo": "일본",
+            "affiliationKo": "일본 조동종 동남아 난민 구호 활동에서 출발한 공익사단법인",
+            "activitiesKo": "난민·교육·도서관·긴급구호",
+            "aboutUrl": "https://sva.or.jp/wordpress/wp-content/uploads/2023/06/230607ver_factbook_SVA.pdf"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://sva.or.jp/wordpress/wp-content/uploads/2026/11/IMG_5778-750x500.jpg",
+        "sourceUrl": "https://sva.or.jp/youcando/ehon20261125/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-f2802e65a92dc2f4eb19",
+      "kind": "news",
+      "titleKo": "일본 도쿄 고교생, 샨티와 라오스어 그림책 12권 제작",
+      "summaryKo": "샨티국제자원봉사회는 11월 9일 도쿄 아카바네키타사쿠라 고교에서 번역 그림책 제작 수업을 열었다고 밝혔습니다.",
+      "bodyKo": [
+        "보육·영양 과정을 공부하는 2학년 학생 10명과 교사가 참여했습니다. 샨티의 라오스 출신 인턴과 라오스에 대해 배우고 일본 그림책을 라오스어로 제작했습니다."
+      ],
+      "regions": [
+        "동아시아",
+        "동남아시아"
+      ],
+      "countries": [
+        "JP",
+        "LA"
+      ],
+      "topics": [
+        "자선기부",
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "샨티국제자원봉사회 (シャンティ国際ボランティア会) · 그림책 보내기",
+          "titleOriginal": "【翻訳絵本づくりワークショップ開催報告】東京都立赤羽北桜高等学校 | あなたにできること | 公益社団法人 シャンティ国際ボランティア会(SVA)",
+          "language": "ja",
+          "role": "official",
+          "url": "https://sva.or.jp/youcando/ehon20261124/",
+          "publishedOn": "2026-11-24",
+          "institution": {
+            "id": "bw-3350c77df5",
+            "category": "buddhist_charity",
+            "categoryKo": "불교계 자선·구호단체",
+            "baseKo": "일본",
+            "affiliationKo": "일본 조동종 동남아 난민 구호 활동에서 출발한 공익사단법인",
+            "activitiesKo": "난민·교육·도서관·긴급구호",
+            "aboutUrl": "https://sva.or.jp/wordpress/wp-content/uploads/2023/06/230607ver_factbook_SVA.pdf"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://sva.or.jp/wordpress/wp-content/uploads/2026/11/%E7%94%BB%E5%83%8F202611094-750x500.jpg",
+        "sourceUrl": "https://sva.or.jp/youcando/ehon20261124/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-9ccf34313145b8da2ceb",
+      "kind": "news",
+      "titleKo": "일본 조동종, ‘마음 풍요롭게 나이 들기’ 법화 공개",
+      "summaryKo": "일본 조동종이 11월 24일 나가노현 조겐지의 지노 게이분 스님이 맡은 법화 ‘마음 풍요롭게 나이 들기’를 공개했습니다.",
+      "bodyKo": [
+        "조동종은 전화 음성과 팟캐스트를 통해 불교 이야기를 매주 전합니다. 이번 회차는 노년을 맞이하는 마음을 주제로 삼았습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "topics": [
+        "신행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "조동종 공식 조동선넷 (曹洞禅ネット)",
+          "titleOriginal": "心の電話（テレホン法話）11/24 公開 『心豊かに老いる』 | 曹洞宗 曹洞禅ネット SOTOZEN-NET 公式ページ",
+          "language": "ja",
+          "role": "official",
+          "url": "https://www.sotozen-net.or.jp/column/20261124_1.html",
+          "publishedOn": "2026-11-24",
+          "institution": {
+            "id": "bw-38c634cfbd",
+            "category": "buddhist_denomination",
+            "categoryKo": "불교 종단",
+            "baseKo": "일본",
+            "affiliationKo": "일본 조동종 종무청",
+            "activitiesKo": "종단 행정·선 수행·재해·사회참여",
+            "aboutUrl": "https://www.sotozen-net.or.jp/category/syumucyo"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.sotozen-net.or.jp/wpnew/wp-content/uploads/2017/03/kokoro.jpg",
+        "sourceUrl": "https://www.sotozen-net.or.jp/column/20261124_1.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-77899f4758a32c85a0e3",
+      "kind": "book",
+      "titleKo": "일본 법장관, 신장판 《정토론주》 2권 출간",
+      "summaryKo": "일본 법장관이 11월 25일 정토교의 주요 문헌을 풀이한 신장판 《정토론주》 2권을 출간했습니다.",
+      "bodyKo": [
+        "책은 저자가 40년 넘게 연구한 《정토론주》의 내용을 신란의 관점에서 풉니다. 전 3권 가운데 이번 권은 상권을 바탕으로 정토 국토의 장엄이 어떻게 설명되는지 살핍니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "법장관(法藏館) 신간",
+          "titleOriginal": "新装版 浄土論註 2",
+          "language": "ja",
+          "role": "bibliography",
+          "url": "https://pub.hozokan.co.jp/book/b680641.html",
+          "institution": {
+            "id": "bw-03d30f12a2",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "일본",
+            "affiliationKo": "京都・法藏館",
+            "activitiesKo": "불교전문 출판·학술서·주석·정토진종",
+            "aboutUrl": "https://pub.hozokan.co.jp/book/b681007.html"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://pub.hozokan.co.jp/images/book/680641.jpg",
+        "sourceUrl": "https://pub.hozokan.co.jp/book/b680641.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "美濃部 薫一"
+        ],
+        "publisher": "法藏館",
+        "isbn": "9784831867100",
+        "releasedOn": "2026-11-25",
+        "editionKo": "신장판 · 제2권"
+      }
+    },
+    {
+      "id": "c-047e264c608981307c50",
+      "kind": "book",
+      "titleKo": "일본 법장관, 진종 장례와 묘제 연구서 출간",
+      "summaryKo": "일본 법장관이 진종이 죽은 이와 조상을 대하는 방식을 다룬 연구서를 11월 25일 펴냈습니다.",
+      "bodyKo": [
+        "책은 신란의 유골과 석탑, 제자들의 태자 신앙, 진종의 장례와 묘를 검토합니다. 《교행신증》 속 귀신 신앙과 조상 제사의 의미도 함께 살핍니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "법장관(法藏館) 신간",
+          "titleOriginal": "真宗の葬墓制と死者儀礼 - 法藏館 おすすめ仏教書専門出版と書店（東本願寺前）－仏教の風410年",
+          "language": "ja",
+          "role": "bibliography",
+          "url": "https://pub.hozokan.co.jp/book/b681007.html",
+          "institution": {
+            "id": "bw-03d30f12a2",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "일본",
+            "affiliationKo": "京都・法藏館",
+            "activitiesKo": "불교전문 출판·학술서·주석·정토진종",
+            "aboutUrl": "https://pub.hozokan.co.jp/book/b681007.html"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://pub.hozokan.co.jp/images/book/681007.jpg",
+        "sourceUrl": "https://pub.hozokan.co.jp/book/b681007.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "蒲池 勢至"
+        ],
+        "publisher": "法藏館",
+        "isbn": "9784831879431",
+        "releasedOn": "2026-11-25"
+      }
+    },
+    {
+      "id": "c-3830b2d15d4fe0c4eb81",
+      "kind": "book",
+      "titleKo": "일본 법장관, 고전과 불교에 나타난 꿈 신앙 연구서 출간",
+      "summaryKo": "일본 법장관이 고전 문헌을 통해 일본의 꿈 신앙을 살핀 《일본의 꿈 신앙》 상권을 11월 15일 펴냈습니다.",
+      "bodyKo": [
+        "책은 《고사기》와 《일본서기》, 《만엽집》에서 《겐지 이야기》와 《사라시나 일기》에 이르기까지 꿈이 등장하는 기록을 따라갑니다. 불교와 고전 서사에서 사람들이 꿈에 어떤 의미를 부여했는지 살핍니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "topics": [
+        "문화·유산",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "법장관(法藏館) 신간",
+          "titleOriginal": "日本の夢信仰【法蔵館文庫】 上",
+          "language": "ja",
+          "role": "bibliography",
+          "url": "https://pub.hozokan.co.jp/book/b680300.html",
+          "institution": {
+            "id": "bw-03d30f12a2",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "일본",
+            "affiliationKo": "京都・法藏館",
+            "activitiesKo": "불교전문 출판·학술서·주석·정토진종",
+            "aboutUrl": "https://pub.hozokan.co.jp/book/b681007.html"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://pub.hozokan.co.jp/images/book/680300.jpg",
+        "sourceUrl": "https://pub.hozokan.co.jp/book/b680300.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "河東 仁"
+        ],
+        "publisher": "法藏館",
+        "isbn": "9784831827418",
+        "releasedOn": "2026-11-15",
+        "editionKo": "법장관 문고판 · 상권"
+      }
+    },
+    {
+      "id": "c-72562086d0f90697342e",
+      "kind": "news",
+      "titleKo": "로터스월드 캄보디아 아동센터 20년의 교육·자립 지원",
+      "summaryKo": "《불교신문》은 로터스월드가 캄보디아 시엠립에서 아동 보육과 학업 지원을 시작한 지 20년을 맞아 사업 성과를 정리했습니다.",
+      "bodyKo": [
+        "센터는 2006년에 아동 24명과 시작했습니다. 원문은 누적 보육 아동이 약 100명 이상이라고 전했고, 2011년 문을 연 직업교육 미용센터가 졸업생 160명을 배출했다고 보도했습니다."
+      ],
+      "regions": [
+        "동아시아",
+        "동남아시아"
+      ],
+      "countries": [
+        "KR",
+        "KH"
+      ],
+      "topics": [
+        "구호·복지",
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "불교신문",
+          "titleOriginal": "“40만 명에 책 선물, 3151명에게 새 빛”…수치로 증명한 로터스월드 자비행 - 불교신문",
+          "language": "ko",
+          "role": "reporting",
+          "url": "http://www.ibulgyo.com/news/articleView.html?idxno=444599",
+          "publishedOn": "2026-11-29",
+          "institution": {
+            "id": "bw-45e87b8eb9",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "대한민국",
+            "affiliationKo": "불교신문사 / 대한불교조계종 기관지",
+            "activitiesKo": "불교 종합 보도·조계종·교구본사·수행·청년",
+            "aboutUrl": "https://www.buddhism.or.kr/board/view.php?board_contents_idx=212536&tn=news_01_03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-7b85f16dec180fc57a79",
+      "kind": "news",
+      "titleKo": "조계종 진우스님, 불교총지종 록경정사 조문",
+      "summaryKo": "조계종 총무원장 진우스님이 11월 29일 서울아산병원에 마련된 불교총지종 통리원장 록경정사의 빈소를 찾았습니다.",
+      "bodyKo": [
+        "한국불교종단협의회 회원 종단 관계자들이 함께했습니다. 진우스님은 헌향과 헌화한 뒤 참석자들과 묵념하고 반야심경을 봉독했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "불교신문",
+          "titleOriginal": "조계종 총무원장 진우스님, 불교총지종 통리원장 록경정사 조문 - 불교신문",
+          "language": "ko",
+          "role": "reporting",
+          "url": "http://www.ibulgyo.com/news/articleView.html?idxno=444603",
+          "publishedOn": "2026-11-29",
+          "institution": {
+            "id": "bw-45e87b8eb9",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "대한민국",
+            "affiliationKo": "불교신문사 / 대한불교조계종 기관지",
+            "activitiesKo": "불교 종합 보도·조계종·교구본사·수행·청년",
+            "aboutUrl": "https://www.buddhism.or.kr/board/view.php?board_contents_idx=212536&tn=news_01_03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-9fbd502e863602c02026",
+      "kind": "news",
+      "titleKo": "봉선사 간화선 선학대학, 재가불자 40여 명과 동안거 입재",
+      "summaryKo": "경기 봉선사는 11월 27일 재가불자를 위한 동안거 간화선 과정의 입재식을 열었습니다.",
+      "bodyKo": [
+        "수강생 약 40명은 3개월 동안 간화선 이론을 배우고 참선을 실습합니다. 봉선사 주지 호산스님과 수좌 의정스님, 강주 정원스님 등이 입재식에 참석했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "법보신문",
+          "titleOriginal": "재가불자 40여 명, 선(禪) 정수 접하는 3개월 여정 시작",
+          "language": "ko",
+          "role": "reporting",
+          "url": "https://www.beopbo.com/news/articleView.html?idxno=339323",
+          "publishedOn": "2026-11-28",
+          "institution": {
+            "id": "bw-9114d6fc49",
+            "category": "buddhist_media",
+            "categoryKo": "교단·불교계 언론",
+            "baseKo": "대한민국",
+            "affiliationKo": "㈜법보신문사",
+            "activitiesKo": "재가 신행·교계·수행·학술·사찰 현장 취재",
+            "aboutUrl": "https://www.beopbo.com/com/com-1.html"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.beopbo.com/news/thumbnail/202611/339323_167743_2340_v150.jpg",
+        "sourceUrl": "https://www.beopbo.com/news/articleView.html?idxno=339323",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-12c521aa5f285b65b058",
+      "kind": "paper",
+      "titleKo": "《마하승기율》의 거갈마와 승가 갈등 조정 연구",
+      "summaryKo": "《불교학연구》 논문은 승려의 공동생활 자격을 제한하는 거갈마의 절차와 갈등 완화 방식을 율장별로 비교했습니다.",
+      "bodyKo": [
+        "팔리 율장에는 화합 포살로 분열을 해소한 사례가 나오고, 《마하승기율》에는 중립적 중재와 소속 공동체를 달리하는 별거가 나옵니다. 논문은 서로 다른 규정에서 질서 회복과 복귀를 도모하는 공통점을 찾습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "불교학연구회 · 불교학연구",
+          "titleOriginal": "거갈마 대상자 처리 규정과 승가의 갈등 조정 방식 －『마하승기율』을 중심으로－",
+          "language": "ko",
+          "role": "bibliography",
+          "url": "https://journal.kabs.re.kr/articles/article/Lrj5/",
+          "publishedOn": "2026-09-30",
+          "institution": {
+            "id": "bw-fecd4b6c62",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "대한민국",
+            "affiliationKo": "불교학연구회",
+            "activitiesKo": "학회지 · 불교학 전반·서평",
+            "aboutUrl": "https://www.kabs.re.kr/staticdata/static/journal/journal-intro/"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "이자랑"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Korean Journal of Buddhist Studies",
+        "doi": "10.21482/jbs.88..202609.1",
+        "issueOn": "2026-09-30"
+      }
+    },
+    {
+      "id": "c-b24cc196f48683293843",
+      "kind": "paper",
+      "titleKo": "원효의 화쟁을 통해 한국 사회 갈등을 다시 읽다",
+      "summaryKo": "《불교학연구》 논문은 원효의 화쟁을 서로 다른 관점이 성립하는 조건을 살피는 논법으로 읽고, 오늘날 한국 사회 갈등에 적용했습니다.",
+      "bodyKo": [
+        "논문은 견해의 조건부 타당성, 언어의 상대성, 일심을 바탕으로 달라진 뜻을 연결하는 세 가지 원리를 제시합니다. 이 원리로 이념 양극화, 지역 소멸, 개발과 보전의 갈등 등을 다시 기술했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "불교학연구회 · 불교학연구",
+          "titleOriginal": "차이를 지우지 않는 화해 －원효 화쟁 논법과 한국사회 갈등의 재기술－",
+          "language": "ko",
+          "role": "bibliography",
+          "url": "https://journal.kabs.re.kr/articles/article/zxkM/",
+          "publishedOn": "2026-09-30",
+          "institution": {
+            "id": "bw-fecd4b6c62",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "대한민국",
+            "affiliationKo": "불교학연구회",
+            "activitiesKo": "학회지 · 불교학 전반·서평",
+            "aboutUrl": "https://www.kabs.re.kr/staticdata/static/journal/journal-intro/"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "김태수"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Korean Journal of Buddhist Studies",
+        "doi": "10.21482/jbs.88..202609.57",
+        "issueOn": "2026-09-30"
+      }
+    },
+    {
+      "id": "c-ab9fc3b94adf75012fad",
+      "kind": "paper",
+      "titleKo": "환경 불평등과 지속가능성 위기를 다룬 불교경제학 연구",
+      "summaryKo": "《불교학연구》 논문은 환경 피해와 불평등을 함께 살피며 연기와 중도를 바탕으로 한 불교경제학의 가능성을 검토했습니다.",
+      "bodyKo": [
+        "저자는 성장 경쟁이 과잉 소비를 부추기고 개인의 실천을 어렵게 만든다고 봅니다. 불교계의 출가자와 재가자, 지역 공동체, 시민단체가 협력하는 집단적 대안을 제안합니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "불교학연구회 · 불교학연구",
+          "titleOriginal": "한국사회의 불평등 문제와 불교경제학적 대안 －지속가능성의 위기를 중심으로－",
+          "language": "ko",
+          "role": "bibliography",
+          "url": "https://journal.kabs.re.kr/articles/article/YbGj/",
+          "publishedOn": "2026-09-30",
+          "institution": {
+            "id": "bw-fecd4b6c62",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "대한민국",
+            "affiliationKo": "불교학연구회",
+            "activitiesKo": "학회지 · 불교학 전반·서평",
+            "aboutUrl": "https://www.kabs.re.kr/staticdata/static/journal/journal-intro/"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "이상호",
+          "김성옥"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Korean Journal of Buddhist Studies",
+        "doi": "10.21482/jbs.88..202609.29",
+        "issueOn": "2026-09-30"
+      }
+    },
+    {
+      "id": "c-6a5d174b50671a6000bf",
+      "kind": "book",
+      "titleKo": "담앤북스, 한글역 《화엄경》 사경본 제72권 출간",
+      "summaryKo": "담앤북스가 10월 24일 《대방광불화엄경》의 한글역 사경본 제72권을 출간했습니다.",
+      "bodyKo": [
+        "이 권에는 마지막 품인 입법계품의 열세 번째 부분이 실렸습니다. 선재동자가 서른여덟 번째 선지식인 개부일체수화 야신에게 보살행과 지혜에 관해 묻는 대목입니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "문화·유산",
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "담앤북스 · 분야별 도서",
+          "titleOriginal": "사경본 한글역 대방광불화엄경 제72권",
+          "language": "ko",
+          "role": "bibliography",
+          "url": "https://dhamenbooks.com/bbs/board.php?bo_table=books1&wr_id=502",
+          "institution": {
+            "id": "bw-6f2830678a",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "대한민국",
+            "affiliationKo": "담앤북스",
+            "activitiesKo": "출판사 · 불교 경전·수행·교양서",
+            "aboutUrl": "https://dhamenbooks.com/ko/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://dhamenbooks.com/ko/asset/img/sns_img.png",
+        "sourceUrl": "https://dhamenbooks.com/bbs/board.php?bo_table=books1&wr_id=502",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "해주"
+        ],
+        "publisher": "담앤북스",
+        "releasedOn": "2026-10-24",
+        "editionKo": "사경본 · 제72권"
+      }
+    },
+    {
+      "id": "c-120b2b0e2b06573541fb",
+      "kind": "book",
+      "titleKo": "불광출판사, 조성택의 《왜 다시 붓다인가》 출간",
+      "summaryKo": "불광출판사는 10월 12일 조성택의 《왜 다시 붓다인가》를 펴냈습니다. 책은 불교의 가르침을 아는 일과 일상에서 실천하는 일 사이의 간극을 다룹니다.",
+      "bodyKo": [
+        "저자는 사성제, 팔정도, 연기와 무아를 일상에서 되풀이되는 괴로움과 연결합니다. 괴로움이 생겨나는 조건을 살피고 그 조건을 바꾸는 데서 변화의 가능성을 찾습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "불광출판사 · 불광의 새책",
+          "titleOriginal": "왜 다시 붓다인가",
+          "language": "ko",
+          "role": "bibliography",
+          "url": "https://www.bulkwang.co.kr/news/articleView.html?idxno=40717",
+          "institution": {
+            "id": "bw-1e3ec246f4",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "대한민국",
+            "affiliationKo": "㈜불광미디어의 출판 브랜드",
+            "activitiesKo": "출판사 · 불교 교양서·연구서·번역서",
+            "aboutUrl": "https://www.bulkwang.co.kr/com/book.html"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bulkwang.co.kr/news/photo/202610/40717_33093_168.jpg",
+        "sourceUrl": "https://www.bulkwang.co.kr/news/articleView.html?idxno=40717",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "조성택"
+        ],
+        "publisher": "불광출판사",
+        "isbn": "9791172613099",
+        "releasedOn": "2026-10-12"
+      }
+    },
+    {
+      "id": "c-b0148924fecab4b02df4",
+      "kind": "event",
+      "titleKo": "스리랑카에서 세계불교승가회의 창립 60주년 행사 개막",
+      "summaryKo": "스리랑카 매체 《더 모닝》은 세계불교승가회의 창립 60주년 행사와 집행위원회 회의가 11월 28일 시작됐다고 보도했습니다.",
+      "bodyKo": [
+        "행사는 나가난다 국제불교학연구원을 중심으로 12월 2일까지 이어질 예정입니다. 보도는 여러 불교 전통이 참여할 예정이라고 전했고, 아누라다푸라와 캔디의 성지에서 별도 법회도 안내됐습니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "LK"
+      ],
+      "topics": [
+        "신행",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "The Morning",
+          "titleOriginal": "World Buddhist Sangha Council’s 60th anniversary celebrations begin in Sri Lanka",
+          "language": "en",
+          "role": "reporting",
+          "url": "https://www.themorning.lk/articles/F9c9JLO8A4lolQk6BT6s",
+          "publishedOn": "2026-11-28",
+          "institution": {
+            "id": "bw-ad814e7427",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "스리랑카",
+            "affiliationKo": "The Morning",
+            "activitiesKo": "스리랑카 시사·사회 보도",
+            "aboutUrl": "https://www.themorning.lk/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/the-morning-39270.appspot.com/o/articles%2FF9c9JLO8A4lolQk6BT6s?alt=media&token=5ba38fa2-b22d-4a01-a7c8-6480934eec7f",
+        "sourceUrl": "https://www.themorning.lk/articles/F9c9JLO8A4lolQk6BT6s",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "reported",
+        "startOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "c-89163016775390f7f084",
+      "kind": "news",
+      "titleKo": "미얀마 샨주불교대학, 2027~2028학년도 입학 모집",
+      "summaryKo": "미얀마 따웅지의 샨주불교대학이 2027~2028학년도 입학 지원을 받기 시작했다고 밝혔습니다.",
+      "bodyKo": [
+        "대학은 미얀마와 해외 학생을 대상으로 팔리어와 불교학 분야를 안내했습니다. 영어로 진행하는 과정 가운데 팔리어·불교학 석사 과정의 수업 기간은 2년입니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "MM"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Shan State Buddhist University (SSBU)",
+          "titleOriginal": "APPLICATIONS NOW OPEN FOR THE 2027–2028 ACADEMIC YEAR - SSBU News",
+          "language": "en",
+          "role": "official",
+          "url": "https://ssbu.edu.mm/news/applications-now-open-for-the-20272028-academic-year",
+          "publishedOn": "2026-11-23",
+          "institution": {
+            "id": "bw-e5abf4fcd1",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미얀마",
+            "affiliationKo": "샨주 불교대학(따웅지)",
+            "activitiesKo": "샨주 승가교육·학술·수행·지역 행사",
+            "aboutUrl": "https://ssbu.edu.mm/news/2026-rainy-retreat-observance-ceremony"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.ssbu.edu.mm/ssbu-cms/53a44953-0942-4975-9211-b21f8c0ee22e.jpg",
+        "sourceUrl": "https://ssbu.edu.mm/news/applications-now-open-for-the-20272028-academic-year",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-a06e66727ec5fd61b3a0",
+      "kind": "news",
+      "titleKo": "미얀마 샨주불교대학 명상센터 기공식",
+      "summaryKo": "미얀마 샨주불교대학이 설립자 캄마이 담마사미 스님의 62세 생일을 기념해 교내 명상센터 기공식을 열었다고 발표했습니다.",
+      "bodyKo": [
+        "대학은 새 센터를 명상과 학습을 위한 전용 공간으로 계획했습니다. 학생과 수행자, 지역 공동체가 상좌부 불교 명상을 접할 기회를 마련하겠다는 취지입니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "MM"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Shan State Buddhist University (SSBU)",
+          "titleOriginal": "Foundation-Laying Ceremony for the SSBU Meditation Centre in Honour of the 62nd Birthday of the Most Venerable Rector - SSBU News",
+          "language": "en",
+          "role": "official",
+          "url": "https://ssbu.edu.mm/news/foundation-laying-ceremony-for-the-ssbu-meditation-centre-in-honour-of-the-62nd-birthday-of-the-most-venerable-rector",
+          "publishedOn": "2026-11-22",
+          "institution": {
+            "id": "bw-e5abf4fcd1",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미얀마",
+            "affiliationKo": "샨주 불교대학(따웅지)",
+            "activitiesKo": "샨주 승가교육·학술·수행·지역 행사",
+            "aboutUrl": "https://ssbu.edu.mm/news/2026-rainy-retreat-observance-ceremony"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.ssbu.edu.mm/ssbu-cms/b6c3facf-162c-4b06-bc51-b7d8cf70ee41.jpg",
+        "sourceUrl": "https://ssbu.edu.mm/news/foundation-laying-ceremony-for-the-ssbu-meditation-centre-in-honour-of-the-62nd-birthday-of-the-most-venerable-rector",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-7627c3fad67879da9b55",
+      "kind": "news",
+      "titleKo": "미얀마 샨주불교대학, 까티나 가사 공양식 개최",
+      "summaryKo": "미얀마 따웅지의 샨주불교대학이 까티나 가사 공양식과 총장 캄마이 담마사미 스님의 62세 생일 행사를 함께 열었습니다.",
+      "bodyKo": [
+        "대학은 승가와 교직원, 학생, 신도 등이 가사를 올리고 예경에 참여했다고 밝혔습니다. 까티나 공양은 상좌부 불교에서 승가에 가사를 보시하는 의식입니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "MM"
+      ],
+      "topics": [
+        "신행",
+        "자선기부"
+      ],
+      "sources": [
+        {
+          "publisher": "Shan State Buddhist University (SSBU)",
+          "titleOriginal": "Kathina Robe Offering Ceremony and Celebration of the 62nd Birthday of the Most Venerable Rector, Prof. Dr. Khammai Dhammasami - SSBU News",
+          "language": "en",
+          "role": "official",
+          "url": "https://ssbu.edu.mm/news/kathina-robe-offering-ceremony-and-celebration-of-the-62nd-birthday-of-the-most-venerable-rector-prof-dr-khammai-dhammasami",
+          "publishedOn": "2026-11-21",
+          "institution": {
+            "id": "bw-e5abf4fcd1",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미얀마",
+            "affiliationKo": "샨주 불교대학(따웅지)",
+            "activitiesKo": "샨주 승가교육·학술·수행·지역 행사",
+            "aboutUrl": "https://ssbu.edu.mm/news/2026-rainy-retreat-observance-ceremony"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.ssbu.edu.mm/ssbu-cms/c054783f-a251-4e5a-ba2d-d0e61116d6e9.jpg",
+        "sourceUrl": "https://ssbu.edu.mm/news/kathina-robe-offering-ceremony-and-celebration-of-the-62nd-birthday-of-the-most-venerable-rector-prof-dr-khammai-dhammasami",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-89f584013330c688f8cd",
+      "kind": "news",
+      "titleKo": "미얀마 따웅지 국제 팔리어 학술대회 특별 강연",
+      "summaryKo": "미얀마 샨주불교대학은 국제 팔리어 학술대회의 특별 강연이 11월 19일 따웅지에서 열렸다고 전했습니다.",
+      "bodyKo": [
+        "발표는 팔리어 연구, 불교 경영론, 애착 이론과 아동기 트라우마, 연구의 사회적 역할을 다뤘습니다. 저녁에는 붓다의 생애를 다룬 공연과 파릿따 독송도 진행됐습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "MM"
+      ],
+      "topics": [
+        "교육연구",
+        "신행",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "Shan State Buddhist University (SSBU)",
+          "titleOriginal": "Special Lecture Programme & International Pāli Conference 2026 to mark 62nd Birthday of the Most Venerable Rector Sayadaw - SSBU News",
+          "language": "en",
+          "role": "official",
+          "url": "https://ssbu.edu.mm/news/special-lecture-programme-international-pli-conference-2026-to-mark-62nd-birthday-of-the-most-venerable-rector-sayadaw",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-e5abf4fcd1",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미얀마",
+            "affiliationKo": "샨주 불교대학(따웅지)",
+            "activitiesKo": "샨주 승가교육·학술·수행·지역 행사",
+            "aboutUrl": "https://ssbu.edu.mm/news/2026-rainy-retreat-observance-ceremony"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.ssbu.edu.mm/ssbu-cms/551015fe-28ba-4bc5-b131-9390efa591b8.jpg",
+        "sourceUrl": "https://ssbu.edu.mm/news/special-lecture-programme-international-pli-conference-2026-to-mark-62nd-birthday-of-the-most-venerable-rector-sayadaw",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-e43cf1d10267edec3367",
+      "kind": "event",
+      "titleKo": "몽골 간단 사원, 자야 반디다 제8대 환생자 발표",
+      "summaryKo": "몽골 매체 진다에 따르면 몽골 불교계 중심 기관인 간단테그친렌 사원이 자야 반디다 제8대 환생자를 발표했습니다.",
+      "bodyKo": [
+        "발표문에는 11월 19일 날짜가 적혀 있습니다. 사원은 간단테그친렌의 부속 강원에서 이 사실을 알렸으며, 새로 지목한 인물의 법 활동을 기원했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "MN"
+      ],
+      "topics": [
+        "신행",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "Zindaa",
+          "titleOriginal": "Зая бандида гэгээний VIII дүрийн хувилгаан тодорчээ",
+          "language": "mn",
+          "role": "reporting",
+          "url": "https://news.zindaa.mn/5e03",
+          "publishedOn": "2026-11-20",
+          "institution": {
+            "id": "bw-328fb1befe",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "몽골",
+            "affiliationKo": "Zindaa",
+            "activitiesKo": "몽골 시사·사회 보도",
+            "aboutUrl": "https://news.zindaa.mn/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.zindaa.mn/img/25/f56e4ba36fdaadc47933430aa5c8b05f.jpg",
+        "sourceUrl": "https://news.zindaa.mn/5e03",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "reported",
+        "startOn": "2026-11-19"
+      }
+    },
+    {
+      "id": "c-5f10e9d4c66e96315104",
+      "kind": "event",
+      "titleKo": "몽골 데첸갈라바 강원 220주년, 칼라차크라 학술회의 예고",
+      "summaryKo": "몽골 현지 보도는 데첸갈라바 강원 창립 220주년을 맞아 11월 22일 칼라차크라 전통을 주제로 국제 학술회의가 열린다고 전했습니다.",
+      "bodyKo": [
+        "장소는 울란바토르의 간단테그친렌 사원입니다. 국내 연구자와 사원의 승려를 비롯해 러시아·미국·인도·헝가리 등에서 연구자가 참여할 예정이라고 보도했습니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "MN"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "Zogii",
+          "titleOriginal": "ДЭЧЭНГАЛАБА ДАЦАНГИЙН 220 ЖИЛИЙН ОЙН ОЛОН УЛСЫН ЭРДЭМ ШИНЖИЛГЭЭНИЙ ХУРАЛ БОЛНО",
+          "language": "en",
+          "role": "reporting",
+          "url": "https://zogii.mn/newsm/8/2/217521",
+          "publishedOn": "2026-11-21",
+          "institution": {
+            "id": "bw-4450090ec1",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "몽골",
+            "affiliationKo": "Zogii",
+            "activitiesKo": "몽골 시사·사회 보도",
+            "aboutUrl": "https://zogii.mn/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://zogii.mn/assets/images/post/2026111/96e11566de47cefcc590c8867d48ed3f.jpg",
+        "sourceUrl": "https://zogii.mn/newsm/8/2/217521",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-22"
+      }
+    },
+    {
+      "id": "c-fd2bea76f92f689a08ff",
+      "kind": "news",
+      "titleKo": "자제재단, 말라위 홍수 피해 가구 1만 곳에 구호품 전달",
+      "summaryKo": "불교계 자선단체 자제재단은 말라위 남부 치콰와와 은산제의 홍수 피해 지역에서 6~7월에 약 1만 가구에 식량과 생활용품을 전달했다고 밝혔습니다.",
+      "bodyKo": [
+        "말라위에서는 2026년 1~3월 폭우와 홍수로 주택과 농경지, 도로와 교량이 피해를 입었습니다. 재단의 11월 보고는 생활 필수품 지원과 함께 피해 지역 주민의 상호 돌봄과 복구 과정을 다뤘습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "MW"
+      ],
+      "topics": [
+        "구호·복지",
+        "자선기부",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "Tzu Chi Charity Foundation",
+          "titleOriginal": "Community resilience shines during Malawi flood recovery | Tzu Chi Charity Foundation",
+          "language": "en",
+          "role": "official",
+          "url": "https://global.tzuchi.org/community-resilience-shines-during-malawi-flood-recovery",
+          "publishedOn": "2026-11-16",
+          "institution": {
+            "id": "bw-d5227de7d2",
+            "category": "buddhist_charity",
+            "categoryKo": "불교계 자선·구호단체",
+            "baseKo": "대만",
+            "affiliationKo": "국제 자제재단",
+            "activitiesKo": "불교계 재난 구호·지역 복지·자원봉사",
+            "aboutUrl": "https://global.tzuchi.org/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://tzuchi-en-backend.storage.googleapis.com/content/images/2026/11/--6-1.jpg",
+        "sourceUrl": "https://global.tzuchi.org/community-resilience-shines-during-malawi-flood-recovery",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-87bfe5bdd1ed9f749904",
+      "kind": "news",
+      "titleKo": "멕시코 라마 토니 카람, 죽음과 무상을 주제로 공개 강의",
+      "summaryKo": "라마 토니 카람은 티베트 불교의 일곱 가지 마음훈련을 바탕으로 죽음과 무상을 관찰하는 무료 강의를 안내했습니다. 삶의 유한함을 자각할 때 현재의 선택과 그 결과를 돌아볼 수 있다고 설명했습니다.",
+      "bodyKo": [
+        "강의 소개는 체카와 예셰 도르제의 저술로 전해지는 마음훈련 문헌을 바탕으로 합니다. 죽음을 두려움의 대상으로만 두기보다 무엇이 중요한지 살피고 행동의 결과에 책임을 갖는 수행으로 다룹니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "topics": [
+        "수행",
+        "교육연구",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Casa Tibet México",
+          "titleOriginal": "La muerte y la impermanencia: una reflexión para aprender a vivir",
+          "language": "es",
+          "role": "official",
+          "url": "https://www.casatibet.org.mx/97076-2/",
+          "publishedOn": "2026-11-26",
+          "institution": {
+            "id": "bw-eb021c7ad1",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "멕시코",
+            "affiliationKo": "카사 티베트 멕시코",
+            "activitiesKo": "티베트 불교 강의와 명상",
+            "aboutUrl": "https://www.casatibet.org.mx/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.casatibet.org.mx/wp-content/uploads/2026/11/1396dcca-ebb0-4174-ac8a-136c78556eae.jpg",
+        "sourceUrl": "https://www.casatibet.org.mx/97076-2/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-053f12921247ac6df101",
+      "kind": "news",
+      "titleKo": "모잠비크 자제재단, 마톨라 아동시설 화재 뒤 추가 지원",
+      "summaryKo": "마톨라의 5월 1일 아동시설에 9월 26일 발생한 화재로 침대와 유아용 침대 등 비품이 소실되자 자제재단이 긴급 구호품을 전달하고 추가 지원에 나섰습니다.",
+      "bodyKo": [
+        "재단에 따르면 이 시설에는 아동과 청소년 60여 명이 지냈습니다. 첫 지원으로 쌀 1.5톤, 담요 100장, 침대 25개, 영양식 20꾸러미를 전달했고 이후 후원자들과 필요한 물품을 더 마련했습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "MZ"
+      ],
+      "topics": [
+        "구호·복지",
+        "자선기부",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "모잠비크 자제재단 · Fundação Tzu Chi Moçambique",
+          "titleOriginal": "Quando ajudar uma vez não é suficiente, o amor encontra novos caminhos – Tzu Chi Mozambique",
+          "language": "pt",
+          "role": "official",
+          "url": "https://tzuchimoz.org/2026/11/21/tzu-chi-entrega-uma-tonelada-de-arroz-e-mobiliario-em-novo-apoio-ao-infantario-1-o-de-maio-2/",
+          "publishedOn": "2026-11-21",
+          "institution": {
+            "id": "bw-32479ee824",
+            "category": "buddhist_charity",
+            "categoryKo": "불교계 자선·구호단체",
+            "baseKo": "모잠비크",
+            "affiliationKo": "증엄 스님이 창립한 대만 불교 자제재단의 모잠비크 조직",
+            "activitiesKo": "재해구호·교육·보건·사회참여",
+            "aboutUrl": "https://tzuchimoz.org/2026/07/24/com-amor-e-solidariedade-da-mestre-cheng-yen-tzu-chi-continua-a-devolver-a-esperanca-a-milhares-de-familias-em-nampula/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://tzuchimoz.org/wp-content/uploads/2026/11/IMG_2625-1536x862.jpg",
+        "sourceUrl": "https://tzuchimoz.org/2026/11/21/tzu-chi-entrega-uma-tonelada-de-arroz-e-mobiliario-em-novo-apoio-ao-infantario-1-o-de-maio-2/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-3f437c122f28c159161d",
+      "kind": "news",
+      "titleKo": "자제재단 창립 60주년, 타이베이에서 무량의경 무대 공연",
+      "summaryKo": "모잠비크 자제재단은 11월 15일 대만 타이베이돔에서 폐막한 자제재단 60주년 《무량의경》 무대 공연을 보도했습니다.",
+      "bodyKo": [
+        "재단은 창립 기념 공연이 사흘간 이어졌고 마지막 날 12개국 참가자와 관객 약 4만 명이 모였다고 전했습니다. 자제재단의 자비와 연대 활동을 불교 경전의 무대 각색과 연결해 소개한 행사입니다."
+      ],
+      "regions": [
+        "아프리카",
+        "동아시아"
+      ],
+      "countries": [
+        "MZ",
+        "TW"
+      ],
+      "topics": [
+        "문화·유산",
+        "신행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "모잠비크 자제재단 · Fundação Tzu Chi Moçambique",
+          "titleOriginal": "60 Anos da Tzu Chi: Quarenta mil Bodhisattvas, um só sutra, no último dia da celebração de seis décadas de abnegada solidariedade – Tzu Chi Mozambique",
+          "language": "pt",
+          "role": "official",
+          "url": "https://tzuchimoz.org/2026/11/15/60-anos-da-tzu-chi-quarenta-mil-bodhisattvas-um-so-sutra-no-ultimo-dia-da-celebracao-de-seis-decadas-de-abnegada-solidariedade-2/",
+          "publishedOn": "2026-11-15",
+          "institution": {
+            "id": "bw-32479ee824",
+            "category": "buddhist_charity",
+            "categoryKo": "불교계 자선·구호단체",
+            "baseKo": "모잠비크",
+            "affiliationKo": "증엄 스님이 창립한 대만 불교 자제재단의 모잠비크 조직",
+            "activitiesKo": "재해구호·교육·보건·사회참여",
+            "aboutUrl": "https://tzuchimoz.org/2026/07/24/com-amor-e-solidariedade-da-mestre-cheng-yen-tzu-chi-continua-a-devolver-a-esperanca-a-milhares-de-familias-em-nampula/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://tzuchimoz.org/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-15-at-15.19.52-1536x864.jpeg",
+        "sourceUrl": "https://tzuchimoz.org/2026/11/15/60-anos-da-tzu-chi-quarenta-mil-bodhisattvas-um-so-sutra-no-ultimo-dia-da-celebracao-de-seis-decadas-de-abnegada-solidariedade-2/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-944105233d220b1e7b46",
+      "kind": "news",
+      "titleKo": "네덜란드 불교 매체, 무문관 제34칙의 ‘이해는 도가 아니다’ 해설",
+      "summaryKo": "네덜란드 불교 매체 불교일보가 남전의 ‘마음은 부처가 아니며 이해는 도가 아니다’라는 말이 담긴 《무문관》 제34칙을 대화 형식으로 풀었습니다.",
+      "bodyKo": [
+        "글은 스승과 수행자의 문답을 현대적 말투로 바꿔 옮겼습니다. 공안의 핵심 문장을 관념으로 설명하려는 시도와 실제로 대면하는 방식의 차이를 독자가 살피도록 이끕니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "NL"
+      ],
+      "topics": [
+        "수행",
+        "문화·유산",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "불교 일간지 Boeddhistisch Dagblad",
+          "titleOriginal": "De Poortloze Poort voor nitwits, koan 34 – Begrijpen is niet de weg - Boeddhistisch Dagblad",
+          "language": "nl",
+          "role": "reporting",
+          "url": "https://boeddhistischdagblad.nl/hans-van-dam/970910-poortloze-poort-voor-nitwits-koan-34/",
+          "publishedOn": "2026-11-29",
+          "institution": {
+            "id": "bw-d58c35a317",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "네덜란드",
+            "affiliationKo": "Boeddhistisch Dagblad 편집부",
+            "activitiesKo": "불교 언론·해설·수행·공동체",
+            "aboutUrl": "https://boeddhistischdagblad.nl/over-ons/redactieformule-van-het-boeddhistisch-dagblad/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://plaatjes.boeddhistischdagblad.nl/wp-content/uploads/2026/03/31132939/02-cover-uitgelicht.webp",
+        "sourceUrl": "https://boeddhistischdagblad.nl/hans-van-dam/970910-poortloze-poort-voor-nitwits-koan-34/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-8e4d0f9a4a22f7c5e9be",
+      "kind": "paper",
+      "titleKo": "대만 티베트 불교의 언어 적응과 의례 변화 연구",
+      "summaryKo": "돌마 체링과 우테 발렌뵈크는 중국어가 주로 쓰이는 대만에서 티베트 불교가 정착하면서 의례와 전달 언어를 어떻게 조정했는지 분석했습니다.",
+      "bodyKo": [
+        "논문은 티베트 불교가 전래되고 현지에 자리 잡은 과정을 추적하며, 전통을 지키는 선택과 현지 언어 환경에 맞추는 변화가 동시에 나타난다고 봅니다. 의례 담론과 문화적 협상을 주요 분석 대상으로 삼았습니다."
+      ],
+      "regions": [
+        "유럽",
+        "동아시아"
+      ],
+      "countries": [
+        "NL",
+        "TW"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "John Benjamins Publishing Company",
+          "titleOriginal": "Hybridity and linguistic adaptability of Tibetan Buddhism in Taiwan",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.benjamins.com/catalog/rcl.00273.tse",
+          "publishedOn": "2026-11-10",
+          "institution": {
+            "id": "bw-adcbe1277b",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "네덜란드",
+            "affiliationKo": "John Benjamins Publishing Company",
+            "activitiesKo": "인문·사회과학 학술 출판",
+            "aboutUrl": "https://www.benjamins.com/"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "Tsering, Dolma",
+          "Wallenböck, Ute"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Review of Cognitive Linguistics",
+        "doi": "10.1075/rcl.00273.tse",
+        "onlineOn": "2026-11-10"
+      }
+    },
+    {
+      "id": "c-88b1af3db3411246155b",
+      "kind": "news",
+      "titleKo": "룸비니불교대, 현대 사회의 과제를 다룰 학술 세미나 발표 원고 모집",
+      "summaryKo": "네팔 룸비니불교대 불교학부는 ‘현대의 과제와 불교적 관점’을 주제로 이틀간 열리는 학술 세미나에 교원과 학생의 참여를 요청했습니다.",
+      "bodyKo": [
+        "세미나는 각 캠퍼스의 교원과 학생이 현대 사회의 문제를 불교 관점에서 분석하고 실천 가능한 방안을 논의하는 자리로 기획됐습니다. 대학은 비판적 사고와 학술 교류를 행사 취지로 제시했습니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "NP"
+      ],
+      "topics": [
+        "교육연구",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "Lumbini Buddhist University · Faculty of Buddhist Studies",
+          "titleOriginal": "CALL FOR PAPERS: TEACHERS AND STUDENTS’ SEMINAR, 2083- Lumbini Buddhist University",
+          "language": "en",
+          "role": "official",
+          "url": "https://lbu.edu.np/call-for-papers-teachers-and-students-seminar-2083/",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-62ff063ca9",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "네팔",
+            "affiliationKo": "Lumbini Buddhist University / Faculty of Buddhist Studies·Research Center 등",
+            "activitiesKo": "불교 대학출판·단행본·기관 간행물·연구서",
+            "aboutUrl": "https://lbu.edu.np/publications/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://i0.wp.com/lbu.edu.np/wp-content/uploads/DefaultImage_lbu.edu_.np_.jpeg?fit=1200%2C630&ssl=1",
+        "sourceUrl": "https://lbu.edu.np/call-for-papers-teachers-and-students-seminar-2083/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-7835d5907d164ac90541",
+      "kind": "news",
+      "titleKo": "태국 왓 파 나나찻, 사미 출가와 비구 구족계 의식 봉행",
+      "summaryKo": "태국 왓 파 나나찻 승가는 11월 15일 포살당에서 사미 출가와 비구 구족계 의식을 열었습니다. 아잔 케왈리가 계사를 맡았다고 사찰이 밝혔습니다.",
+      "bodyKo": [
+        "프랑스 출신 아나가리카 루이는 사미 삿짜와디가 됐으며, 사찰은 이스라엘과 방글라데시 출신 수행자의 수계도 소개했습니다. 사찰은 승가 생활이 마음챙김과 지혜를 닦는 계기가 되기를 기원했습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "TH"
+      ],
+      "topics": [
+        "신행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Wat Pah Nanachat (왓 빠 나나찻)",
+          "titleOriginal": "Bhikkhu Upasampada Samanera Pabbajja — Wat Pah Nanachat",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.watpahnanachat.org/news/2026/11/15/bhikkhu-upasampada-samanera-pabbajja",
+          "publishedOn": "2026-11-15",
+          "institution": {
+            "id": "bw-c77cc06a57",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "태국",
+            "affiliationKo": "아잔 차 전통의 왓 빠 나나찻 승원",
+            "activitiesKo": "국제 산림승원·수계·수행회",
+            "aboutUrl": "https://www.watpahnanachat.org/news/2026/11/15/bhikkhu-upasampada-samanera-pabbajja"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://images.squarespace-cdn.com/content/v1/5abe566ac3c16a912b110dbe/1794753143883-2NP9IUE8YYKXP73CHIVG/LAE15380.JPG",
+        "sourceUrl": "https://www.watpahnanachat.org/news/2026/11/15/bhikkhu-upasampada-samanera-pabbajja",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-3fc47838a0977695316d",
+      "kind": "news",
+      "titleKo": "태국 국제불교학대학, 《불교문명연구》 창간호와 후속호 논문 모집",
+      "summaryKo": "태국 마하출라롱꼰라차위타얄라이대 국제불교학대학이 발행하는 《Journal of Buddhist Civilizations》가 2026년 10~12월 창간호와 후속호를 위한 연구 원고를 모집했습니다.",
+      "bodyKo": [
+        "학술지는 국제 동료 심사와 오픈액세스 출판을 표방합니다. 불교 전통과 역사, 지역 문화와 현대 사회의 불교를 폭넓게 다루며 독창적인 연구 및 학술 논문을 받는다고 안내했습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "TH"
+      ],
+      "topics": [
+        "교육연구",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Buddhist Civilizations · Mahachulalongkornrajavidyalaya University",
+          "titleOriginal": "Call for Papers — Inaugural Issue and Subsequent Issues | Journal of Buddhist Civilizations",
+          "language": "en",
+          "role": "official",
+          "url": "https://so20.tci-thaijo.org/index.php/JBC/announcement/view/22",
+          "publishedOn": "2026-11-06",
+          "institution": {
+            "id": "bw-4d4e34bbb3",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "태국",
+            "affiliationKo": "마하출라롱꼰라차위타얄라이대 국제불교학대학",
+            "activitiesKo": "불교문명 학술지 발행",
+            "aboutUrl": "https://so20.tci-thaijo.org/index.php/JBC/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-4b721aacb758f88e18d6",
+      "kind": "digital",
+      "titleKo": "대만 전자불전재단 CBETA, 공식 웹사이트 영문판 개설",
+      "summaryKo": "대만 전자불전재단(CBETA)이 중국어에 익숙하지 않은 이용자의 불교 문헌 자료 접근을 돕기 위해 공식 웹사이트 영문판을 열었습니다.",
+      "bodyKo": [
+        "재단은 앞으로 주요 공지를 영문 사이트에도 함께 게시하겠다고 안내했습니다. 11월 20일자 공식 공지에서 확인한 내용입니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "TW"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "CBETA 불교전자불전기금회 (佛教電子佛典基金會)",
+          "titleOriginal": "公告 | CBETA 官網英文版正式上線 - CBETA 電子佛典基金會",
+          "language": "zh",
+          "role": "official",
+          "url": "https://cbeta.org/post/31982",
+          "publishedOn": "2026-11-20",
+          "institution": {
+            "id": "bw-c47c29b787",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "대만",
+            "affiliationKo": "재단법인 불교전자불전기금회",
+            "activitiesKo": "전자대장경·디지털 불교학·출판",
+            "aboutUrl": "https://cbeta.org/news"
+          }
+        }
+      ],
+      "digital": {
+        "provider": "CBETA 電子佛典基金會",
+        "resourceTypeKo": "공식 웹사이트 영문판",
+        "releasedOn": "2026-11-20"
+      }
+    },
+    {
+      "id": "c-74b15d1a02b055148994",
+      "kind": "news",
+      "titleKo": "배리불교학센터, 향후 운영 우선순위에 소규모 교육과 교사 지원 검토",
+      "summaryKo": "미국 배리불교학센터는 이사회가 10월에 교사, 수행자, 참가자, 직원의 의견을 검토하고 향후 몇 년간의 운영 방향을 논의했다고 밝혔습니다.",
+      "bodyKo": [
+        "센터장은 온라인 프로그램의 소그룹과 숙박형 교육 공간에서 느낄 수 있는 친밀함, 교사의 역량과 안녕을 살피는 지원이 의견 수렴에서 자주 언급됐다고 전했습니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "교육연구",
+        "수행",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "배리 불교연구센터 (Barre Center for Buddhist Studies)",
+          "titleOriginal": "From the Executive Director — November 2026 - Barre Center for Buddhist Studies",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.buddhistinquiry.org/blog/from-the-executive-director-november-2026/",
+          "publishedOn": "2026-11-16",
+          "institution": {
+            "id": "bw-1939da239f",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "Barre Center for Buddhist Studies",
+            "activitiesKo": "초기불교·수행과 연구·출판·센터 소식",
+            "aboutUrl": "https://www.buddhistinquiry.org/blog/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.buddhistinquiry.org/wp-content/uploads/2026/07/Melissa-Gopnik-6.20.26-New.png",
+        "sourceUrl": "https://www.buddhistinquiry.org/blog/from-the-executive-director-november-2026/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-3c30ac70ddc150494061",
+      "kind": "event",
+      "titleKo": "UC 버클리, 제시카 주에게 2026 누마타 불교도서상 수여 예정",
+      "summaryKo": "캘리포니아대 버클리 누마타불교학센터는 현대 중국의 유식 사회철학을 연구한 제시카 주의 《Just Awakening》을 2026년 도서상 수상작으로 선정했습니다.",
+      "bodyKo": [
+        "시상식은 12월 4일 미국 버클리 정토진종센터에서 예정돼 있습니다. 주 교수의 유식과 지식 생태에 관한 기조 강연과 세 연구자의 심포지엄 발표가 이어질 예정입니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "동아시아"
+      ],
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "topics": [
+        "교육연구",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "UC Berkeley · Numata Center for Buddhist Studies",
+          "titleOriginal": "2026 Toshihide Numata Book Award Presentation and Symposium",
+          "language": "en",
+          "role": "official",
+          "url": "https://events.berkeley.edu/bs/event/333612-2026-toshihide-numata-book-award-presentation-and-sym",
+          "institution": {
+            "id": "bw-383fc1019e",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "University of California, Berkeley",
+            "activitiesKo": "학술상·강연·심포지엄",
+            "aboutUrl": "https://events.berkeley.edu/bs/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://events.berkeley.edu/live/image/gid/38/width/1260/height/630/crop/1/15784_ToshiImage2.jpg",
+        "sourceUrl": "https://events.berkeley.edu/bs/event/333612-2026-toshihide-numata-book-award-presentation-and-sym",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "c-97b6b88144e727045e21",
+      "kind": "paper",
+      "titleKo": "불교학 탈식민화의 과제를 양가성과 멜랑콜리로 다시 읽은 연구",
+      "summaryKo": "논문은 1995년 《Curators of the Buddha》에서 반복되는 양가성과 멜랑콜리를 탈식민 정신분석의 개념으로 검토하며 불교학의 오리엔탈리즘을 다시 살핍니다.",
+      "bodyKo": [
+        "저자는 호미 바바와 멜라니 클라인, 프로이트의 설명을 검토하고 카를 융과 주세페 투치 사례에 적용합니다. 자신이 속한 학문 전통을 비판적으로 성찰하는 일을 탈식민화의 윤리적 과제로 제시합니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Pacific World · Institute of Buddhist Studies",
+          "titleOriginal": "Ambivalence, Critical Agency, and the Upside of Melancholia: Revisiting Curators of the Buddha",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://pwj.shin-ibs.edu/2026/7322",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-1b7c6caa05",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "미국 불교학연구소",
+            "activitiesKo": "불교학 학술지 Pacific World 발행",
+            "aboutUrl": "https://pwj.shin-ibs.edu/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://s0.wp.com/i/blank.jpg",
+        "sourceUrl": "https://pwj.shin-ibs.edu/2026/7322",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "Blaine Patrick Werner, Jr."
+        ],
+        "publicationType": "journal-article",
+        "journal": "Pacific World"
+      }
+    },
+    {
+      "id": "c-fcd087da3feb81abf08f",
+      "kind": "paper",
+      "titleKo": "일본 불교학 형성사로 살핀 탈식민 연구의 가능성",
+      "summaryKo": "논문은 불교학의 탈식민화가 오리엔탈리즘의 유산을 비판하는 데서 더 나아가 학문의 지식 기반을 다시 검토해야 한다고 주장합니다.",
+      "bodyKo": [
+        "저자는 유럽 동양학자와 일본 지식인이 불교학의 범주 형성에 함께 관여했고 그 과정이 일본의 제국적 구상과도 맞물렸다고 분석합니다. 불교의 지식 전통 자체를 이론을 만드는 자원으로 삼는 접근을 제안합니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "동아시아"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Pacific World · Institute of Buddhist Studies",
+          "titleOriginal": "Beyond Postcolonial Buddhist Studies: Imperial Entanglements and Decolonial Possibilities",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://pwj.shin-ibs.edu/2026/7328",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-1b7c6caa05",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "미국 불교학연구소",
+            "activitiesKo": "불교학 학술지 Pacific World 발행",
+            "aboutUrl": "https://pwj.shin-ibs.edu/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://s0.wp.com/i/blank.jpg",
+        "sourceUrl": "https://pwj.shin-ibs.edu/2026/7328",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "Jason Ānanda Josephson Storm"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Pacific World"
+      }
+    },
+    {
+      "id": "c-811c976885f426e4697e",
+      "kind": "paper",
+      "titleKo": "미얀마의 불교 왕권을 제국의 관점에서 읽은 연구",
+      "summaryKo": "논문은 미얀마 사례를 중심으로 불교적 주권을 제국의 관점에서 보면 정치 권력과 불교의 가르침·제도가 서로 영향을 준 방식을 살필 수 있다고 제안합니다.",
+      "bodyKo": [
+        "연구는 동아시아와 남아시아, 유럽과 북미의 제국·종교 연구를 참조합니다. 불교학의 탈식민주의와 오리엔탈리즘 비평을 다룬 특집의 한 편입니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "동남아시아"
+      ],
+      "countries": [
+        "US",
+        "MM"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "Pacific World · Institute of Buddhist Studies",
+          "titleOriginal": "Buddhist Imperialism? A Case for “Empire” from Burma",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://pwj.shin-ibs.edu/2026/7326",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-1b7c6caa05",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "미국 불교학연구소",
+            "activitiesKo": "불교학 학술지 Pacific World 발행",
+            "aboutUrl": "https://pwj.shin-ibs.edu/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://s0.wp.com/i/blank.jpg",
+        "sourceUrl": "https://pwj.shin-ibs.edu/2026/7326",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "Alexandra Kaloyanides"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Pacific World"
+      }
+    },
+    {
+      "id": "c-8fdf52bd9f78743d8c96",
+      "kind": "paper",
+      "titleKo": "미국 서부 위파사나 운동이 종교적 권위를 세운 방식에 관한 연구",
+      "summaryKo": "논문은 1970년대 중반부터 1990년대 말까지 미국 서부 위파사나 운동이 아시아 불교에 관한 관념을 활용해 종교적 권위를 세운 과정을 분석합니다.",
+      "bodyKo": [
+        "저자는 고대 동양의 지혜를 강조하는 서술과 일부 아시아 불교 전통을 교정의 대상으로 보는 서술이 함께 나타났다고 설명합니다. 두 관점이 전통과의 연속성을 강조하고 결별을 정당화하는 데 각각 쓰였다고 봅니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Pacific World · Institute of Buddhist Studies",
+          "titleOriginal": "Curators of Vipassanā: Romantic and Reparative Orientalism in an American Insight Group",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://pwj.shin-ibs.edu/2026/7324",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-1b7c6caa05",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "미국 불교학연구소",
+            "activitiesKo": "불교학 학술지 Pacific World 발행",
+            "aboutUrl": "https://pwj.shin-ibs.edu/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://s0.wp.com/i/blank.jpg",
+        "sourceUrl": "https://pwj.shin-ibs.edu/2026/7324",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "Natalie Fisk Quli"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Pacific World"
+      }
+    },
+    {
+      "id": "c-bce80ac6eb65781634db",
+      "kind": "paper",
+      "titleKo": "테라와다 아비담마에서 본 인공지능과 의도의 윤리",
+      "summaryKo": "인드라지트 P. 카루나나야카는 인공지능에 불교 윤리에서 말하는 의도인 체따나를 부여하기는 어렵지만, 시스템이 사용자의 선택과 도덕 판단에 영향을 줄 수 있다고 분석했습니다.",
+      "bodyKo": [
+        "논문은 사용자가 챗봇의 말을 의도 있는 발화로 받아들이는 인식의 왜곡과 장기적으로 형성되는 습관을 다룹니다. 율장의 준비 행위 개념을 빌려 설계자가 사용자의 선택에 미칠 영향에도 윤리적 책임이 있다고 주장합니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Buddhist Ethics",
+          "titleOriginal": "Artificial Intelligence as a Condition for Kamma",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://blogs.dickinson.edu/buddhistethics/2026/09/13/artificial-intelligence-as-a-condition-for-kamma/",
+          "publishedOn": "2026-09-13",
+          "institution": {
+            "id": "bw-f45f8c53c0",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "미국",
+            "affiliationKo": "JBE 편집위원회 · Dickinson College 사이트",
+            "activitiesKo": "학술지·불교윤리·계율·서평",
+            "aboutUrl": "https://blogs.dickinson.edu/buddhistethics/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://i0.wp.com/blogs.dickinson.edu/buddhistethics/files/2023/07/cropped-2019-09-16-07.30.14-1-e1728134438335.jpg?fit=512%2C512&ssl=1",
+        "sourceUrl": "https://blogs.dickinson.edu/buddhistethics/2026/09/13/artificial-intelligence-as-a-condition-for-kamma/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "Indrajith P. Karunanayaka"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Journal of Buddhist Ethics"
+      }
+    },
+    {
+      "id": "c-3d1a6d58a5952385b2b8",
+      "kind": "book",
+      "titleKo": "분노 없이도 정의를 추구할 수 있는가, 아모드 렐레의 불교 철학 신간",
+      "summaryKo": "아모드 산디야 렐레의 《After Anger》는 부정의에 맞서는 데 분노가 필요하다는 생각을 불교의 마음챙김과 서양 철학을 바탕으로 검토합니다.",
+      "bodyKo": [
+        "출판사 소개에 따르면 책은 고전 불교 명상, 스토아 철학과 심리학 연구를 함께 참조합니다. 마음의 평정이 개인의 안녕과 사회적 실천에 함께 기여할 수 있는 조건을 논의합니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Shambhala Publications",
+          "titleOriginal": "After Anger: What Buddhism Can Teach Us About Our Culture of Rage",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.shambhala.com/products/after-anger-what-buddhism-can-teach-us-about-our-culture-of-rage",
+          "institution": {
+            "id": "bw-72eedab9bd",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "미국",
+            "affiliationKo": "Shambhala Publications",
+            "activitiesKo": "전문출판·불교 수행서·번역·현대 불교문화",
+            "aboutUrl": "https://www.shambhala.com/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.shambhala.com/cdn/shop/files/9781645475224.jpg?v=1793405244",
+        "sourceUrl": "https://www.shambhala.com/products/after-anger-what-buddhism-can-teach-us-about-our-culture-of-rage",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "Amod Sandhya Lele"
+        ],
+        "publisher": "Shambhala Publications",
+        "isbn": "9781645475224",
+        "releasedOn": "2026-11-24",
+        "editionKo": "종이책"
+      }
+    },
+    {
+      "id": "c-4e89b987f502a451fd9c",
+      "kind": "book",
+      "titleKo": "현대 중국 불교 여성 장루자오의 시와 산문 영어로 출간",
+      "summaryKo": "《In the Shade of the Green Willow》는 훗날 천태종 번쿵 스님이 된 중국의 불교 문인 장루자오가 시골에서 수행하며 쓴 시와 산문을 베아타 그랜트가 영어로 옮긴 책입니다.",
+      "bodyKo": [
+        "출판사는 산문과 짧은 네 줄 시를 교차해 쓰는 형식이 중국 문인의 은거 전통을 잇는다고 설명했습니다. 근현대 중국의 격변 속에서 여성이 자신의 수행과 삶을 기록한 관점을 담았습니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "동아시아"
+      ],
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "Shambhala Publications",
+          "titleOriginal": "In the Shade of the Green Willow: Poems and Reflections of a Buddhist Woman in Modern China",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.shambhala.com/products/in-the-shade-of-the-green-willow-poems-and-reflections-of-a-buddhist-woman-in-modern-china",
+          "institution": {
+            "id": "bw-72eedab9bd",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "미국",
+            "affiliationKo": "Shambhala Publications",
+            "activitiesKo": "전문출판·불교 수행서·번역·현대 불교문화",
+            "aboutUrl": "https://www.shambhala.com/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.shambhala.com/cdn/shop/files/9781645474807.jpg?v=1793405282",
+        "sourceUrl": "https://www.shambhala.com/products/in-the-shade-of-the-green-willow-poems-and-reflections-of-a-buddhist-woman-in-modern-china",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "Zhang Ruzhao"
+        ],
+        "publisher": "Shambhala Publications",
+        "isbn": "9781645474807",
+        "releasedOn": "2026-11-10",
+        "translators": [
+          "Beata Grant"
+        ],
+        "editionKo": "종이책"
+      }
+    },
+    {
+      "id": "c-e3d2804bd4b1a09a59e4",
+      "kind": "book",
+      "titleKo": "티베트 자료 50여 종을 참고한 제14대 달라이 라마 전기",
+      "summaryKo": "《Dreams of a White Snow Lion》은 제14대 달라이 라마 텐진 갸초의 생애를 티베트 전통 자료 50여 종을 참고해 재구성한 전기입니다.",
+      "bodyKo": [
+        "출판사는 책이 어린 시절의 환생자 인정부터 자비와 비폭력을 알린 국제적 활동까지 살핀다고 소개했습니다. 티베트의 불교 계보와 역사, 종교적 지도력과 정치적 역할을 함께 다룹니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "동아시아",
+        "남아시아"
+      ],
+      "countries": [
+        "US",
+        "CN",
+        "IN"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "Shambhala Publications",
+          "titleOriginal": "Dreams of a White Snow Lion: The Remarkable Life, Vision, and Deeds of the Dalai Lama",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.shambhala.com/products/dreams-of-a-white-snow-lion-the-remarkable-life-vision-and-deeds-of-the-dalai-lama",
+          "institution": {
+            "id": "bw-72eedab9bd",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "미국",
+            "affiliationKo": "Shambhala Publications",
+            "activitiesKo": "전문출판·불교 수행서·번역·현대 불교문화",
+            "aboutUrl": "https://www.shambhala.com/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.shambhala.com/cdn/shop/files/9781645475415.jpg?v=1787678751",
+        "sourceUrl": "https://www.shambhala.com/products/dreams-of-a-white-snow-lion-the-remarkable-life-vision-and-deeds-of-the-dalai-lama",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "Mariateresa Bianca",
+          "Sherab Dhargye"
+        ],
+        "publisher": "Shambhala Publications",
+        "isbn": "9781645475415",
+        "releasedOn": "2026-09-15"
+      }
+    },
+    {
+      "id": "c-caa615cf9140b1cf5245",
+      "kind": "event",
+      "titleKo": "우루과이 몬테비데오에서 불확실성에 응답하는 자비 강연 안내",
+      "summaryKo": "우루과이의 불교 공동체는 급격한 변화와 갈등 속에서 자비를 기르는 방법을 다룰 공개 강연을 안내했습니다.",
+      "bodyKo": [
+        "안내문은 보살도를 어려운 때에도 상대를 돌보는 힘을 훈련하는 길로 소개합니다. 행사 장소는 몬테비데오 크리스털 팰리스 호텔로 안내됐습니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "UY"
+      ],
+      "topics": [
+        "교육연구",
+        "수행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Chagdud Gonpa Uruguay",
+          "titleOriginal": "Cultivar un corazón heroico y compasivo en tiempos de incertidumbre",
+          "language": "es",
+          "role": "official",
+          "url": "https://budismo.com.uy/retiros-y-eventos/",
+          "institution": {
+            "id": "bw-fc95987441",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "우루과이",
+            "affiliationKo": "차그두 뚤꾸 린포체의 차그두 곰파 네트워크",
+            "activitiesKo": "금강승·수행·사찰 운영 공지",
+            "aboutUrl": "https://budismo.com.uy/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://budismo.com.uy/wp-content/uploads/2022/03/Templo-Budista-Chagdud-Gonpa-Sengue-Dzong-Uruguay-2016-24.jpg",
+        "sourceUrl": "https://budismo.com.uy/retiros-y-eventos/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-27"
+      }
+    },
+    {
+      "id": "c-fee80cf69bb143915412",
+      "kind": "news",
+      "titleKo": "베트남불교회, 제8차 개정 헌장 시행 공문 발표",
+      "summaryKo": "베트남불교회가 승려·재가자·사찰과 지역 조직에 제8차 개정 헌장의 시행을 알렸습니다. 12장 70조의 새 헌장은 11월 27일 발효됐다고 공문은 밝혔습니다.",
+      "bodyKo": [
+        "새 헌장은 11월 7일 전국불교대표대회에서 통과됐습니다. 중앙 조직과 지역 운영위원회에는 헌장 내용을 알리고 조직·인사 체계 및 내부 규정을 점검하라는 지침이 내려졌습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "VN"
+      ],
+      "topics": [
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Giác Ngộ Online",
+          "titleOriginal": "Trung ương Giáo hội ban hành Thông bạch về việc triển khai thi hành Hiến chương GHPGVN sửa đổi lần thứ VIII",
+          "language": "vi",
+          "role": "reporting",
+          "url": "https://giacngo.vn/trung-uong-giao-hoi-ban-hanh-thong-bach-ve-viec-trien-khai-thi-hanh-hien-chuong-ghpgvn-sua-doi-lan-thu-viii-post81742.html",
+          "publishedOn": "2026-11-27",
+          "institution": {
+            "id": "bw-59b088ccb3",
+            "category": "buddhist_media",
+            "categoryKo": "교단·불교계 언론",
+            "baseKo": "베트남",
+            "affiliationKo": "호찌민시 베트남불교교회 기관지 Giác Ngộ",
+            "activitiesKo": "베트남 불교 영상취재·법회·생중계",
+            "aboutUrl": "https://giacngo.vn/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://image.giacngo.vn/1200x630/Uploaded/2026/xpcwvolc/2026_11_27/gn-121-7340-9144.jpg.webp",
+        "sourceUrl": "https://giacngo.vn/trung-uong-giao-hoi-ban-hanh-thong-bach-ve-viec-trien-khai-thi-hanh-hien-chuong-ghpgvn-sua-doi-lan-thu-viii-post81742.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-735ccd2d523b58ca3976",
+      "kind": "news",
+      "titleKo": "베트남불교회 중앙 대표단, 호찌민시 민자악 스님 조문",
+      "summaryKo": "베트남불교회 중앙 대표단이 호찌민시 지역 운영위원회 고문으로 활동한 민자악 스님의 빈소를 찾아 추모했습니다.",
+      "bodyKo": [
+        "틱 티엔 년 스님이 대표단을 이끌고, 틱 후에 통 스님의 집례로 분향했습니다. 베트남불교회의 중앙 비구·비구니와 각 부서 관계자가 조문에 함께했습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "VN"
+      ],
+      "topics": [
+        "신행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Giác Ngộ Online",
+          "titleOriginal": "Trung ương GHPGVN viếng tang Hòa thượng Minh Giác - Cố vấn Ban Trị sự GHPGVN TP.HCM tân viên tịch",
+          "language": "vi",
+          "role": "reporting",
+          "url": "https://m.giacngo.vn/trung-uong-ghpgvn-vieng-tang-hoa-thuong-minh-giac-co-van-ban-tri-su-ghpgvn-tphcm-tan-vien-tich-post81691.html",
+          "publishedOn": "2026-11-22",
+          "institution": {
+            "id": "bw-59b088ccb3",
+            "category": "buddhist_media",
+            "categoryKo": "교단·불교계 언론",
+            "baseKo": "베트남",
+            "affiliationKo": "호찌민시 베트남불교교회 기관지 Giác Ngộ",
+            "activitiesKo": "베트남 불교 영상취재·법회·생중계",
+            "aboutUrl": "https://giacngo.vn/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://image.giacngo.vn/1200x630/Uploaded/2026/wpdhnwcjr/2026_11_22/145a9526-6191-677.jpg.webp",
+        "sourceUrl": "https://m.giacngo.vn/trung-uong-ghpgvn-vieng-tang-hoa-thuong-minh-giac-co-van-ban-tri-su-ghpgvn-tphcm-tan-vien-tich-post81691.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-e30f280631f91a44dfe0",
+      "kind": "news",
+      "titleKo": "남아공 익소포 불교수행센터, 운영 현황 알리고 공동체 지원 요청",
+      "summaryKo": "남아공 익소포 불교수행센터는 12월 소식지에서 겨울철 수행 참가자가 줄어 운영 수입이 감소했다며 공동체에 지원을 요청했습니다.",
+      "bodyKo": [
+        "센터는 약 47년 동안 명상과 침묵 수행의 장소를 운영해 왔다고 소개했습니다. 비용을 줄이며 수행 프로그램을 유지하기 위해 노력하고 있다고 밝혔습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "ZA"
+      ],
+      "topics": [
+        "수행",
+        "자선기부",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "The Buddhist Retreat Centre, Ixopo",
+          "titleOriginal": "BRC Newsletter - December 2026 - Buddhist Retreat Centre, Ixopo, South Africa - Buddhist Retreat Centre, Ixopo, South Africa",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.brcixopo.co.za/newsletters/view/1/306-brc-newsletter-december-2026.html?tmpl=component",
+          "publishedOn": "2026-11-19",
+          "institution": {
+            "id": "bw-a7f64b8356",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "남아프리카공화국",
+            "affiliationKo": "남아공 Buddhist Retreat Centre · Buddhist Institute of South Africa",
+            "activitiesKo": "명상·불교교육·지역 공동체",
+            "aboutUrl": "https://www.brcixopo.co.za/news-events/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.brcixopo.co.za/images/newsletter/nov-dec2026/buddharupa-hydrangeas0569.jpg",
+        "sourceUrl": "https://www.brcixopo.co.za/newsletters/view/1/306-brc-newsletter-december-2026.html?tmpl=component",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-55d5108acf4255eaf7cb",
+      "kind": "event",
+      "titleKo": "짐바브웨 하라레불교센터, 라마 장포의 입문 수행 주말 안내",
+      "summaryKo": "짐바브웨 하라레불교센터는 12월 5~6일 라마 장포가 이끄는 입문 명상 프로그램을 안내했습니다. 명상과 수행의 동기, 마음을 주제로 삼습니다.",
+      "bodyKo": [
+        "센터는 윤리적 행동이 해로운 행위로 인한 마음의 동요를 가라앉힌다는 설명과 함께 입문자가 살펴볼 불교 수행의 기초를 소개했습니다. 프로그램은 하라레불교센터에서 열릴 예정입니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "ZW"
+      ],
+      "topics": [
+        "수행",
+        "교육연구",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "하라레 불교센터 · Harare Buddhist Centre",
+          "titleOriginal": "''Beginning the Path'' - Weekend Teachings with Lama Zangpo (5-6 December, 2026) | HarareBuddhistCentre",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.hararebuddhistcentre.com/event-details-registration/beginning-the-path-weekend-teachings-with-lama-zangpo-5-6-december-2026",
+          "institution": {
+            "id": "bw-6f044c3db1",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "짐바브웨",
+            "affiliationKo": "Kagyu Samye Ling Zimbabwe, 까르마 까규 계열",
+            "activitiesKo": "티베트불교 법회·방문 지도자·수행 일정",
+            "aboutUrl": "https://www.hararebuddhistcentre.com/event-details-registration/making-friends-with-my-mind-weekend-teachings-with-lama-rinchen-26-27-september-2026"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://static.wixstatic.com/media/31222a_ce2e2da2c54e4fdda4a76177c380d580~mv2.jpg/v1/fill/w_1080,h_1080,al_c,q_85/31222a_ce2e2da2c54e4fdda4a76177c380d580~mv2.jpg",
+        "sourceUrl": "https://www.hararebuddhistcentre.com/event-details-registration/beginning-the-path-weekend-teachings-with-lama-zangpo-5-6-december-2026",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-12-05",
+        "endOn": "2026-12-06"
+      }
+    },
+    {
+      "id": "c-55ae11d70578ec9acced",
+      "kind": "event",
+      "titleKo": "짐바브웨 냥가에서 라마 장포의 나흘 밤 명상 집중수행 예정",
+      "summaryKo": "하라레불교센터는 11월 30일부터 12월 4일까지 냥가 수수룸바 수행센터에서 라마 장포가 나흘 밤 집중수행을 이끈다고 안내했습니다.",
+      "bodyKo": [
+        "프로그램은 티베트 불교의 ‘마음을 돌이키는 네 가지 사유’를 중심으로 일상의 분주함과 반복되는 욕구를 살피고, 삶에서 무엇이 중요한지 돌아보도록 구성됐습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "ZW"
+      ],
+      "topics": [
+        "수행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "하라레 불교센터 · Harare Buddhist Centre",
+          "titleOriginal": "''Beyond the Busyness'' - 4-night Retreat with Lama Zangpo (30 November - 4 December, 2026) | HarareBuddhistCentre",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.hararebuddhistcentre.com/event-details-registration/beyond-the-busyness-4-night-retreat-with-lama-zangpo-30-november-4-december-2026",
+          "institution": {
+            "id": "bw-6f044c3db1",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "짐바브웨",
+            "affiliationKo": "Kagyu Samye Ling Zimbabwe, 까르마 까규 계열",
+            "activitiesKo": "티베트불교 법회·방문 지도자·수행 일정",
+            "aboutUrl": "https://www.hararebuddhistcentre.com/event-details-registration/making-friends-with-my-mind-weekend-teachings-with-lama-rinchen-26-27-september-2026"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://static.wixstatic.com/media/31222a_5b1aa8c9567e470b8441575c6f7bb1f6~mv2.jpg/v1/fill/w_1080,h_1080,al_c,q_85/31222a_5b1aa8c9567e470b8441575c6f7bb1f6~mv2.jpg",
+        "sourceUrl": "https://www.hararebuddhistcentre.com/event-details-registration/beyond-the-busyness-4-night-retreat-with-lama-zangpo-30-november-4-december-2026",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-30",
+        "endOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "c-a4763251b6937fd2c96a",
+      "kind": "news",
+      "titleKo": "호주 난티엔 인스티튜트, 새 학사 책임자와 연구 출판 소식 공개",
+      "summaryKo": "호주 난티엔 인스티튜트가 8월 소식지에서 새 학사 책임자를 소개하고 명상 수련과 교원 출판 소식을 알렸습니다.",
+      "bodyKo": [
+        "기관의 공지는 마음챙김 명상 수련 안내와 교원의 출판 활동을 함께 다룹니다. 소개 페이지에는 책임자의 이름이나 간행물 제목이 기재되어 있지 않아 자세한 내용은 기관 소식지에서 확인해야 합니다."
+      ],
+      "regions": [
+        "오세아니아"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "topics": [
+        "교육연구",
+        "수행",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "난티엔 인스티튜트 (Nan Tien Institute)",
+          "titleOriginal": "NTI August Newsletter | Nan Tien Institute",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.nantien.edu.au/nti-august-newsletter/",
+          "publishedOn": "2026-08-24",
+          "institution": {
+            "id": "bw-91dac280f3",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "호주",
+            "affiliationKo": "불광산 인연의 호주 불교 고등교육기관, 울런공",
+            "activitiesKo": "불교 고등교육·학술·인간불교",
+            "aboutUrl": "https://www.nantien.edu.au/nti-august-newsletter/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.nantien.edu.au/wp-content/uploads/2026/05/newsletter-head.jpg",
+        "sourceUrl": "https://www.nantien.edu.au/nti-august-newsletter/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-8bcf8ea8a458ae03cf52",
+      "kind": "news",
+      "titleKo": "사캬디타 프랑스, 여성 불교인의 가시성 주제로 온라인 회의",
+      "summaryKo": "유럽불교연합은 사캬디타 프랑스가 창립 20주년을 맞아 11월 8일 오늘날 불교에서 여성의 역할과 가시성을 논의하는 온라인 회의를 연다고 안내했습니다.",
+      "bodyKo": [
+        "발표자로는 텐진 팔모 스님, 마르틴 배철러, 카르마 렉셰 촘모 등이 이름을 올렸습니다. 회의는 유럽불교연합과 ALDA가 함께 진행하는 ‘자비의 목소리’ 온라인 세미나의 하나입니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "BE",
+        "FR"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "유럽불교연합 (European Buddhist Union)",
+          "titleOriginal": "Online Conference: Greater Visibility – Women in Buddhism Today, 8 November 2026 – European Buddhist Union",
+          "language": "en",
+          "role": "official",
+          "url": "https://europeanbuddhistunion.com/online-conference-greater-visibility-women-in-buddhism-today-8-november-2026/",
+          "publishedOn": "2026-11-07",
+          "institution": {
+            "id": "bw-335a55b109",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "벨기에",
+            "affiliationKo": "브뤼셀 소재 유럽 불교단체·각국 불교연합의 연합체",
+            "activitiesKo": "범유럽 정책·종교 간 협력·연대·회원 소식",
+            "aboutUrl": "https://europeanbuddhistunion.com/news/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://europeanbuddhistunion.com/wp-content/uploads/2026/10/voc-conference-8-november-2026-3x2-1-1024x683.avif",
+        "sourceUrl": "https://europeanbuddhistunion.com/online-conference-greater-visibility-women-in-buddhism-today-8-november-2026/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-2039dd79135b521accb0",
+      "kind": "news",
+      "titleKo": "유럽불교연합, 교사를 위한 ‘평화의 원’ 연수 소개",
+      "summaryKo": "유럽불교연합이 교실에서 경청과 평화로운 갈등 조정을 가르치는 온라인 교사 연수를 소개했습니다.",
+      "bodyKo": [
+        "강사 앤디 컬은 원을 이루어 둘러앉아 돌아가며 발언하는 방식을 실습하고, 발언권을 전달하는 물건을 사용해 모두가 듣고 말하도록 돕는 방법을 안내합니다. 행사 공지에 적힌 개최일은 11월 3일입니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "BE"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "유럽불교연합 (European Buddhist Union)",
+          "titleOriginal": "Circle of Peace: Online Workshop for Teachers with Teach Peace – 3 November 2026 – European Buddhist Union",
+          "language": "en",
+          "role": "official",
+          "url": "https://europeanbuddhistunion.com/circle-of-peace-online-workshop-for-teachers-3-november-2026/",
+          "publishedOn": "2026-10-08",
+          "institution": {
+            "id": "bw-335a55b109",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "벨기에",
+            "affiliationKo": "브뤼셀 소재 유럽 불교단체·각국 불교연합의 연합체",
+            "activitiesKo": "범유럽 정책·종교 간 협력·연대·회원 소식",
+            "aboutUrl": "https://europeanbuddhistunion.com/news/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://europeanbuddhistunion.com/wp-content/uploads/2026/10/circle-of-peace-3-november-2026-3x2-1-1024x683.avif",
+        "sourceUrl": "https://europeanbuddhistunion.com/circle-of-peace-online-workshop-for-teachers-3-november-2026/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-e0c0f56d7c135530a932",
+      "kind": "paper",
+      "titleKo": "부랴트 승려 갈산 곰보예프와 19세기 러시아 동양학 연구",
+      "summaryKo": "《세계불교학저널》에 실린 논문은 갈산 곰보예프가 불교 지식과 러시아 동양학을 연결한 과정을 분석합니다.",
+      "bodyKo": [
+        "저자는 유럽식 정규 교육을 받지 않은 곰보예프가 번역가·저술가·문화 중개자로 활동한 이력을 살폈습니다. 탈식민 이론으로 그가 몽골학에 기여한 방식과 당대 유럽 중심 지식 체계에 제기한 질문을 설명합니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "CH",
+        "RU"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Global Buddhism",
+          "titleOriginal": "Between Indigenous Knowledge and Imperial Scholarship: Buryat Lama Galsan Gomboev as a Russian Orientologist | Journal of Global Buddhism",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.globalbuddhism.org/article/view/8543",
+          "publishedOn": "2026-07-03",
+          "institution": {
+            "id": "bw-de653a42e1",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "스위스",
+            "affiliationKo": "Society for the Study of Global Buddhism",
+            "activitiesKo": "학술지·세계불교·이주·사회학",
+            "aboutUrl": "https://www.globalbuddhism.org/about"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "Nikolay Tsyrempilov"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Journal of Global Buddhism",
+        "doi": "10.26034/lu.jgb.2026.8543"
+      }
+    },
+    {
+      "id": "c-d1062cdbbfba725297dc",
+      "kind": "paper",
+      "titleKo": "태국 불교의 여성 재가 지도력과 종교적 권위 연구",
+      "summaryKo": "《세계불교학저널》의 논문이 불교단체 KBO를 세운 아차라와디 웡사콘의 활동을 통해 태국 불교의 재가 여성 지도력을 살폈습니다.",
+      "bodyKo": [
+        "연구진은 단체 간행물과 잡지, 2014~2025년 온라인 자료에서 그가 명상 지도자로 자리 잡고 매체를 활용해 재가 네트워크를 조직한 과정을 분석했습니다. 저자는 이를 재가자의 수행 성취와 종교적 권위가 공적으로 인정되는 문제와 연결했습니다."
+      ],
+      "regions": [
+        "유럽",
+        "동남아시아"
+      ],
+      "countries": [
+        "CH",
+        "TH"
+      ],
+      "topics": [
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Global Buddhism",
+          "titleOriginal": "Female Leadership and Lay Moral Agency in Thai Buddhism: The Knowing Buddha Organization and Soteriological Inclusivity | Journal of Global Buddhism",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.globalbuddhism.org/article/view/8964",
+          "publishedOn": "2026-07-03",
+          "institution": {
+            "id": "bw-de653a42e1",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "스위스",
+            "affiliationKo": "Society for the Study of Global Buddhism",
+            "activitiesKo": "학술지·세계불교·이주·사회학",
+            "aboutUrl": "https://www.globalbuddhism.org/about"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "Pattaradhorn Sanpinit",
+          "Natchapol Sirisawad"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Journal of Global Buddhism",
+        "doi": "10.26034/lu.jgb.2026.8964"
+      }
+    },
+    {
+      "id": "c-20d2daac28293d58c3cf",
+      "kind": "paper",
+      "titleKo": "일본 정토종계 돌봄 모임의 코로나19 지원망 연구",
+      "summaryKo": "《세계불교학저널》에 실린 논문은 일본의 히토사지노카이가 코로나19 시기에 먹거리 등 물질적 지원과 관계 돌봄을 함께 이어간 과정을 살폈습니다.",
+      "bodyKo": [
+        "연구자는 현지 조사에서 인연에 기반한 상호 도움과 기존 지역 관계망이 빠른 대응을 가능하게 했다고 분석합니다. 한편 기존 활동이 중단되고, 일본에 발이 묶인 베트남 출신 자원봉사자 일부가 지원을 받는 입장으로 바뀌기도 했습니다."
+      ],
+      "regions": [
+        "유럽",
+        "동아시아"
+      ],
+      "countries": [
+        "CH",
+        "JP"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Global Buddhism",
+          "titleOriginal": "“Being with”: Support Networks during the COVID-19 Pandemic | Journal of Global Buddhism",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.globalbuddhism.org/article/view/8461",
+          "publishedOn": "2026-07-03",
+          "institution": {
+            "id": "bw-de653a42e1",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "스위스",
+            "affiliationKo": "Society for the Study of Global Buddhism",
+            "activitiesKo": "학술지·세계불교·이주·사회학",
+            "aboutUrl": "https://www.globalbuddhism.org/about"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "Erica Baffelli"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Journal of Global Buddhism",
+        "doi": "10.26034/lu.jgb.2026.8461"
+      }
+    },
+    {
+      "id": "c-b29c969b50bb908a56b0",
+      "kind": "news",
+      "titleKo": "코트디부아르 아비장에 소카가카이 평화센터 개관",
+      "summaryKo": "소카가카이 본부는 코트디부아르 아비장에서 10월 3일 새 평화센터가 문을 열었다고 밝혔습니다.",
+      "bodyKo": [
+        "개관식에는 베냉·카메룬·가나·토고 등을 포함한 아프리카 12개국 회원들이 참석했습니다. 피에르 베 코트디부아르 측 대표는 대화를 통해 이웃과 우정을 쌓자고 제안했습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "CI"
+      ],
+      "topics": [
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "Soka Gakkai",
+          "titleOriginal": "New Soka Gakkai Center Opens in Côte d'Ivoire",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.sokaglobal.org/in-society/news/new-soka-gakkai-center-cote-divoire.html",
+          "publishedOn": "2026-10-30",
+          "institution": {
+            "id": "bw-17b4438527",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "일본",
+            "affiliationKo": "창가학회 국제 홍보",
+            "activitiesKo": "평화·교육·불교시민활동",
+            "aboutUrl": "https://www.sokaglobal.org/wp-content/uploads/pdf/soka-gakkai-offical-platforms.pdf"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.sokaglobal.org/wp-content/uploads/2026/10/new-soka-gakkai-peace-center-opens-in-cote-divoire.jpg",
+        "sourceUrl": "https://www.sokaglobal.org/in-society/news/new-soka-gakkai-center-cote-divoire.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-c848a2a82727e62c73fb",
+      "kind": "news",
+      "titleKo": "코트디부아르 소카가카이, 창립 기념식에서 종교 간 대화 강조",
+      "summaryKo": "코트디부아르 현지 매체 《프라테르니테 마탱》은 코트디부아르 소카가카이가 1월 26일 아비장에서 국제 조직의 51주년을 기념했다고 보도했습니다.",
+      "bodyKo": [
+        "행사는 코트디부아르 전국 종교단체 포럼의 신년 인사와 함께 열렸습니다. 여러 종교의 지도자와 정부 관계자, 신도들이 모여 생명 존중과 종교 간 대화의 필요성을 논의했습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "CI"
+      ],
+      "topics": [
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "프라테르니테 마탱 · Fraternité Matin",
+          "titleOriginal": "Religion/ 51ᵉ anniversaire de la Soka Gakkai Internationale: Les bouddhistes ivoiriens réaffirment leur engagement pour le dialogue inter-religieux",
+          "language": "fr",
+          "role": "official",
+          "url": "https://www.fratmat.info/article/2639641/societe/religion-51-anniversaire-de-la-soka-gakkai-internationale-les-bouddhistes-ivoiriens-reaffirment-leur-engagement-pour-le-dialogue-inter-religieux",
+          "publishedOn": "2026-01-27",
+          "institution": {
+            "id": "bw-662fb11cc6",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "코트디부아르",
+            "affiliationKo": "Fraternité Matin / SNPECI",
+            "activitiesKo": "종합지 사회·종교 간 대화·창가학회 현장 취재",
+            "aboutUrl": "https://www.fratmat.info/article/2639641/societe/religion-51-anniversaire-de-la-soka-gakkai-internationale-les-bouddhistes-ivoiriens-reaffirment-leur-engagement-pour-le-dialogue-inter-religieux"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.fratmat.info/uploads/images/2026/01/28/268194.jpg",
+        "sourceUrl": "https://www.fratmat.info/article/2639641/societe/religion-51-anniversaire-de-la-soka-gakkai-internationale-les-bouddhistes-ivoiriens-reaffirment-leur-engagement-pour-le-dialogue-inter-religieux",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-9038642069ca9e647754",
+      "kind": "news",
+      "titleKo": "칠레 소카가카이, 청소년 문화축제 일정을 10월 24일로 변경",
+      "summaryKo": "칠레 소카가카이는 청소년 문화축제 ‘평화의 계승자들’을 9월 26일에서 10월 24일로 옮긴다고 공지했습니다.",
+      "bodyKo": [
+        "야외 프로그램의 비중이 큰 데다 산티아고에 비가 예보되자 주최 측이 안전을 고려해 일정을 조정했습니다. 새 일정에 맞춰 문화센터에서 청소년 500명 참여를 목표로 준비한다고 밝혔습니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "CL"
+      ],
+      "topics": [
+        "문화·유산",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "Soka Gakkai Internacional de Chile",
+          "titleOriginal": "Herederos de la Paz 2026: una nueva fecha para ampliar un movimiento de esperanza",
+          "language": "es",
+          "role": "official",
+          "url": "https://sgich.org/noticias/001.html",
+          "publishedOn": "2026-10-01",
+          "institution": {
+            "id": "bw-61706506cf",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "칠레",
+            "affiliationKo": "니치렌 불교·창가학회 칠레",
+            "activitiesKo": "재가불교·평화·청년 문화행사",
+            "aboutUrl": "https://sgich.org/noticias/index.html"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://sgich.org/assets/img/noticias/herederos-2026-afiche-24-octubre.jpeg",
+        "sourceUrl": "https://sgich.org/noticias/001.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-90889e64a58081b15ccd",
+      "kind": "news",
+      "titleKo": "콜롬비아 보고타 야만타카 불교센터, 첫 방문 안내",
+      "summaryKo": "보고타의 야만타카 불교명상센터가 처음 찾아오는 사람이 활동에 참여하는 방법을 소개했습니다.",
+      "bodyKo": [
+        "센터는 참가자가 불교 신자이거나 명상 경험이 있을 필요는 없다고 설명합니다. 글은 복장과 예절, 집중이 잘되지 않을 때처럼 처음 방문하는 사람들이 자주 갖는 질문을 다룹니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "topics": [
+        "수행",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Centro de Meditación Budista Yamantaka",
+          "titleOriginal": "Meditación en Bogotá: así es la primera visita al Centro de Meditación Budista Yamantaka | Centro de Meditación Budista Yamantaka",
+          "language": "es",
+          "role": "official",
+          "url": "https://centroyamantaka.org/meditacion-en-bogota-primera-vez/",
+          "publishedOn": "2026-10-25",
+          "institution": {
+            "id": "bw-2814485e8c",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "콜롬비아",
+            "affiliationKo": "대승전통보존재단(FPMT) 소속 보고타 센터",
+            "activitiesKo": "명상·불교교육·대승 교학·공동체",
+            "aboutUrl": "https://centroyamantaka.org/conoce-el-centro/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-10326a07345d7660205a",
+      "kind": "event",
+      "titleKo": "체코 브르노 불교센터, 영화와 명상으로 여는 공개의 날",
+      "summaryKo": "체코 브르노의 다이아몬드웨이 불교센터가 11월 3일 센터 공개 행사를 안내했습니다.",
+      "bodyKo": [
+        "영화 《해나: 알려지지 않은 불교의 여정》 상영 뒤 체코어 불교 입문 강연과 질의응답을 마련했습니다. 초심자가 16대 카르마파를 대상으로 하는 짧은 명상을 체험할 시간도 공지했습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "CZ"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Diamond Way Buddhism Center Brno",
+          "titleOriginal": "Open House Day - Diamond Way Buddhism - Buddhism Brno",
+          "language": "en",
+          "role": "official",
+          "url": "https://brno.bdc.cz/en/den-otevrenych-dveri-s-filmem-a-prednaskou-2-2-2/",
+          "publishedOn": "2026-10-11",
+          "institution": {
+            "id": "bw-08d89f08bd",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "체코 브르노",
+            "affiliationKo": "다이아몬드 웨이 불교센터 브르노",
+            "activitiesKo": "명상과 불교 입문 프로그램",
+            "aboutUrl": "https://brno.bdc.cz/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://brno.bdc.cz/wp-content/uploads/2022/05/centrum_2022-05-18.jpeg",
+        "sourceUrl": "https://brno.bdc.cz/en/den-otevrenych-dveri-s-filmem-a-prednaskou-2-2-2/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-11-03"
+      }
+    },
+    {
+      "id": "c-6e6353c27771af023c54",
+      "kind": "news",
+      "titleKo": "독일불교연합, 아우크스부르크 종교 간 평화 행사 참여",
+      "summaryKo": "독일불교연합은 여러 종교 공동체가 10월 28일 아우크스부르크에서 만나 사회 평화에 기여할 방안을 논의했다고 밝혔습니다.",
+      "bodyKo": [
+        "독일의 종교 원탁회의가 강연과 토론을 주최했습니다. 불교연합 측 참석자는 성 모리츠 교회에서 열린 평화 기도에 참여했다고 전했습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "DE"
+      ],
+      "topics": [
+        "사회적 기여",
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "독일불교연합 (Deutsche Buddhistische Union, DBU)",
+          "titleOriginal": "Die DBU beim Tag der Religionen",
+          "language": "de",
+          "role": "reporting",
+          "url": "https://buddhismus-deutschland.de/die-dbu-beim-tag-der-religionen/",
+          "publishedOn": "2026-11-14",
+          "institution": {
+            "id": "bw-1c7e6784f4",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "독일",
+            "affiliationKo": "Deutsche Buddhistische Union e.V.",
+            "activitiesKo": "독일 불교단체·총회·공동성명·종교 간 활동",
+            "aboutUrl": "https://buddhismus-deutschland.de/category/dbu/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://buddhismus-deutschland.de/wp-content/uploads/2026/11/TDR_2026_800x300.jpg",
+        "sourceUrl": "https://buddhismus-deutschland.de/die-dbu-beim-tag-der-religionen/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-9b6c46f69f4de501803c",
+      "kind": "news",
+      "titleKo": "독일불교연합, 네팔·티베트 홍수 피해에 애도 성명",
+      "summaryKo": "독일불교연합은 9월 2일 네팔과 티베트의 홍수로 피해를 입은 사람들과 가족에게 위로를 전했습니다.",
+      "bodyKo": [
+        "연합 이사회와 협의회 명의의 성명은 두 지역이 여러 불교 공동체와 전통의 터전이라고 밝혔습니다. 붓다의 탄생지 룸비니와 독일 불교인들의 인연도 언급했습니다."
+      ],
+      "regions": [
+        "유럽",
+        "남아시아",
+        "동아시아"
+      ],
+      "countries": [
+        "DE",
+        "NP",
+        "CN"
+      ],
+      "topics": [
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "독일불교연합 (Deutsche Buddhistische Union, DBU)",
+          "titleOriginal": "Anteilnahme angesichts der Flutkatastrophe im Himalaya",
+          "language": "de",
+          "role": "reporting",
+          "url": "https://buddhismus-deutschland.de/anteilnahme-flutkatastrophe-nepal-tibet-2026/",
+          "publishedOn": "2026-09-02",
+          "institution": {
+            "id": "bw-1c7e6784f4",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "독일",
+            "affiliationKo": "Deutsche Buddhistische Union e.V.",
+            "activitiesKo": "독일 불교단체·총회·공동성명·종교 간 활동",
+            "aboutUrl": "https://buddhismus-deutschland.de/category/dbu/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://buddhismus-deutschland.de/wp-content/uploads/2026/09/Stellungnahme-Flutkatastrophe-Himalaya-2026_800x300_2.jpg",
+        "sourceUrl": "https://buddhismus-deutschland.de/anteilnahme-flutkatastrophe-nepal-tibet-2026/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-59380c42886d94de5b25",
+      "kind": "book",
+      "titleKo": "고후쿠지의 유마회 연구서, 일본 불교 의례와 논변을 살피다",
+      "summaryKo": "미카엘 바우어의 연구서가 일본 고후쿠지의 유마회를 중심으로 전근대 불교 의례의 역할을 살핍니다.",
+      "bodyKo": [
+        "고후쿠지는 후지와라 가문과 궁정의 후원을 받은 주요 사원입니다. 책은 의례에 포함된 교리 논변이 승려의 학문과 지위에 어떻게 연결됐는지도 다룹니다."
+      ],
+      "regions": [
+        "유럽",
+        "동아시아"
+      ],
+      "countries": [
+        "DE",
+        "JP"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "projekt verlag · Hamburg Buddhist Studies",
+          "titleOriginal": "Kōfukuji and the Vimalakīrti Assembly",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.projektverlag.de/K%C5%8Dfukuji-and-the-Vimalak%C4%ABrti-Assembly",
+          "institution": {
+            "id": "bw-af8ba0fbfb",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "독일",
+            "affiliationKo": "Projekt Verlag",
+            "activitiesKo": "함부르크 불교학 시리즈 출판",
+            "aboutUrl": "https://www.projektverlag.de/"
+          }
+        }
+      ],
+      "book": {
+        "authors": [
+          "Mikaël Bauer"
+        ],
+        "publisher": "Projekt Verlag",
+        "isbn": "9783897336421",
+        "releasedOn": "2026"
+      }
+    },
+    {
+      "id": "c-59e6a5007e83d2b68c32",
+      "kind": "news",
+      "titleKo": "영국 아마라와띠, 재가 수행자 두 사람의 팔계 수지 의식 안내",
+      "summaryKo": "영국 아마라와띠 사원은 홀리 마로타와 셀리스 마리아가 11월 18일 팔계를 받고 아나가리카 수행을 시작하는 의식을 안내했습니다.",
+      "bodyKo": [
+        "두 사람은 비구니 공동체의 지도로 1년간 수련하기를 청할 예정입니다. 의식은 사원 법당에서 오전 5시 30분에 진행하는 것으로 공지됐습니다."
+      ],
+      "regions": [
+        "유럽"
+      ],
+      "countries": [
+        "GB"
+      ],
+      "topics": [
+        "신행",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "아마라와띠 사원 (Amaravati Buddhist Monastery)",
+          "titleOriginal": "Anagārikā ‘Going Forth’ ceremony – Wednesday, November 18 - Amaravati Buddhist Monastery",
+          "language": "en",
+          "role": "official",
+          "url": "https://amaravati.org/anagarika-going-forth-ceremony-wednesday-november-18/",
+          "publishedOn": "2026-11-12",
+          "institution": {
+            "id": "bw-6faf52dc31",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "영국",
+            "affiliationKo": "태국 아잔 차 계열 산림 전통",
+            "activitiesKo": "카티나·안거·수행 공동체·사원 운영",
+            "aboutUrl": "https://amaravati.org/category/announcements/news/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cdn.amaravati.org/wp-content/uploads/2025/10/31/pindapat-08-scaled.jpg",
+        "sourceUrl": "https://amaravati.org/anagarika-going-forth-ceremony-wednesday-november-18/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-a231d0e1fae9b1d31fb1",
+      "kind": "event",
+      "titleKo": "인도네시아 불교 종무 당국, 탄트라계 불교 총회에서 협력 요청",
+      "summaryKo": "인도네시아 종교부 불교 담당 수프리야디 국장은 11월 7일 탕그랑에서 열린 탄트라계 불교 단체 총회에서 신도 지원을 위한 협력을 요청했습니다.",
+      "bodyKo": [
+        "총회는 와즈라 부미 누산타라 사원에서 열렸습니다. 국장은 인도네시아 불교단체 협의체인 왈루비와 다른 종교 조직, 정부가 함께 일해 신도 교육과 지원을 강화하자고 제안했습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "topics": [
+        "사회적 기여",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Ditjen Bimas Buddha Kementerian Agama RI",
+          "titleOriginal": "Buka Pasamuan Agung 2026, Dirjen Bimas Buddha Dorong Sinergi dan Penguatan Pelayanan Umat | Ditjen Bimas Buddha Kemenag RI",
+          "language": "en",
+          "role": "official",
+          "url": "https://bimasbuddha.kemenag.go.id/buka-pasamuan-agung-2026-dirjen-bimas-buddha-dorong-sinergi-dan-penguatan-pelayanan-umat-berita-2049.html",
+          "publishedOn": "2026-11-08",
+          "institution": {
+            "id": "bw-ba273f76aa",
+            "category": "public_agency",
+            "categoryKo": "정부·행정",
+            "baseKo": "인도네시아",
+            "affiliationKo": "인도네시아 종교부 불교지도총국",
+            "activitiesKo": "불교 공동체 지원 및 종무 행정",
+            "aboutUrl": "https://bimasbuddha.kemenag.go.id/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://bimasbuddha.kemenag.go.id/admin/public/images/news/thumb/2049.jpg",
+        "sourceUrl": "https://bimasbuddha.kemenag.go.id/buka-pasamuan-agung-2026-dirjen-bimas-buddha-dorong-sinergi-dan-penguatan-pelayanan-umat-berita-2049.html",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "reported",
+        "startOn": "2026-11-07"
+      }
+    },
+    {
+      "id": "c-a409435af5b4fae4c952",
+      "kind": "news",
+      "titleKo": "케냐 나이로비 불교사원, 2026년 베삭 행사 게시",
+      "summaryKo": "나이로비 불교사원이 5월 11일 2026년 베삭 행사 소식을 자체 웹사이트에 게시했습니다.",
+      "bodyKo": [
+        "확보한 원문에는 행사 제목과 글 게시일이 나옵니다. 게시일과 다른 행사 개최일, 프로그램, 참여 인원은 수집한 텍스트로 확인되지 않았습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "KE"
+      ],
+      "topics": [
+        "신행"
+      ],
+      "sources": [
+        {
+          "publisher": "나이로비 불교사원 · Nairobi Buddhist Temple",
+          "titleOriginal": "2026 Vesak Celebration at Nairobi Buddhist Temple | Nairobi Buddhist Temple",
+          "language": "en",
+          "role": "official",
+          "url": "https://nairobibuddhisttemple.org/uncategorized/2026-vesak-celebration-at-nairobi-buddhist-temple/",
+          "publishedOn": "2026-05-11",
+          "institution": {
+            "id": "bw-cfd94c42be",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "케냐",
+            "affiliationKo": "나이로비 테라와다 불교센터, Bhante Wimala 지도",
+            "activitiesKo": "테라와다 사찰·웨삭 행사·법문·복지",
+            "aboutUrl": "https://nairobibuddhisttemple.org/news/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://nairobibuddhisttemple.org/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-02-at-00.38.41-905x675.jpeg",
+        "sourceUrl": "https://nairobibuddhisttemple.org/uncategorized/2026-vesak-celebration-at-nairobi-buddhist-temple/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-e44e72adbcd08fcc82d5",
+      "kind": "paper",
+      "titleKo": "《테라가타》의 자연이 수행자에게 갖는 의미 연구",
+      "summaryKo": "데이비드 E. 쿠퍼는 학술논문에서 초기 불교 장로의 시편 《테라가타》가 자연의 아름다움을 찬미하는 대목을 분석했습니다.",
+      "bodyKo": [
+        "저자는 자연이 수행자에게 번잡한 인간 세계를 벗어나 머무를 곳이 되며, 아름다운 환경에서 느끼는 기쁨은 성찰과 명상을 돕는다고 해석합니다. 이 분석을 불교의 내적 아름다움과 연결합니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "LK"
+      ],
+      "topics": [
+        "교육연구",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Sri Lanka Journal of Buddhist Studies",
+          "titleOriginal": "Buddhism and Natural Beauty in the Therāgathā",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://reference-global.com/article/10.4038/sljbs.v7i1.10",
+          "publishedOn": "2026-08-01",
+          "institution": {
+            "id": "bw-f6b2339713",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "스리랑카",
+            "affiliationKo": "Buddhist and Pali University of Sri Lanka 발행 / Reference Global 서지 제공",
+            "activitiesKo": "학술지·상좌부·불교사상·윤리",
+            "aboutUrl": "https://bpu.ac.lk/sri-lanka-journal-of-buddhist-studies/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://reference-global.com/api/social-preview?type=article&id=10.4038%2Fsljbs.v7i1.10",
+        "sourceUrl": "https://reference-global.com/article/10.4038/sljbs.v7i1.10",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "David E. Cooper"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Sri Lanka Journal of Buddhist Studies",
+        "doi": "10.4038/sljbs.v7i1.10"
+      }
+    },
+    {
+      "id": "c-9ebb48195208e0e582ff",
+      "kind": "paper",
+      "titleKo": "코삼비 분쟁 이야기로 살펴본 불교의 갈등 해결 원리",
+      "summaryKo": "아르빈드 쿠마르 싱은 《법구경》 첫 여섯 게송과 코삼비의 승가 분쟁 주석을 통해 불교 윤리가 화해에 줄 수 있는 시사점을 살폈습니다.",
+      "bodyKo": [
+        "논문은 견해에 대한 집착, 절제의 부족, 무지가 갈등에 관여한다고 분석합니다. 비폭력·자애·자비와 마음챙김, 연기를 화해의 조건을 이해하는 관점으로 제시합니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "LK"
+      ],
+      "topics": [
+        "교육연구",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "Sri Lanka Journal of Buddhist Studies",
+          "titleOriginal": "From Conflict to Reconciliation: Buddhist Ethical Insights...",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://reference-global.com/article/10.4038/sljbs.v7i1.12",
+          "publishedOn": "2026-08-01",
+          "institution": {
+            "id": "bw-f6b2339713",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "스리랑카",
+            "affiliationKo": "Buddhist and Pali University of Sri Lanka 발행 / Reference Global 서지 제공",
+            "activitiesKo": "학술지·상좌부·불교사상·윤리",
+            "aboutUrl": "https://bpu.ac.lk/sri-lanka-journal-of-buddhist-studies/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://reference-global.com/api/social-preview?type=article&id=10.4038%2Fsljbs.v7i1.12",
+        "sourceUrl": "https://reference-global.com/article/10.4038/sljbs.v7i1.12",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "paper": {
+        "authors": [
+          "Arvind Kumar Singh"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Sri Lanka Journal of Buddhist Studies",
+        "doi": "10.4038/sljbs.v7i1.12"
+      }
+    },
+    {
+      "id": "c-7d0b14eb4b1cfe41f443",
+      "kind": "paper",
+      "titleKo": "알샤 할하 몽골인의 불교 신앙 전승 연구",
+      "summaryKo": "초그토 우누르사이항의 논문은 알샤의 할하 몽골인들이 20세기 종교 탄압 속에서 불교 신앙을 이어간 과정을 살폈습니다.",
+      "bodyKo": [
+        "논문 초록은 1920년대 이후 몽골에서 종교 인사들의 재산이 몰수되고 승려들이 박해받자 일부가 국경을 넘어 내몽골 알샤에 정착했다고 설명합니다. 이후 중국 문화대혁명 시기에 이들이 다시 박해받은 과정도 다룹니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "MN"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "몽골국립대학교 · Philosophy and Religious Studies",
+          "titleOriginal": "Buddhist Practices among the Alshaa Khalkhas from the 1920s to the present day | Philosophy and Religious Studies",
+          "language": "mn",
+          "role": "bibliography",
+          "url": "https://journal.num.edu.mn/prs/article/view/10834",
+          "publishedOn": "2025",
+          "institution": {
+            "id": "bw-0de143bcff",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "몽골",
+            "affiliationKo": "몽골국립대학교 철학·종교학과",
+            "activitiesKo": "학술지 · 철학·종교학·몽골불교 역사·신행",
+            "aboutUrl": "https://journal.num.edu.mn/prs/issue/view/703"
+          }
+        }
+      ],
+      "paper": {
+        "authors": [
+          "Tsogto Önörsaikhan"
+        ],
+        "publicationType": "journal-article",
+        "journal": "Философи, шашин судлал",
+        "doi": "10.22353/prs20251.7"
+      }
+    },
+    {
+      "id": "c-2577773ea28f777f30de",
+      "kind": "news",
+      "titleKo": "페루 창가학회, 이케다 첫 방문 60주년에 《신 인간혁명》 제28권 발간",
+      "summaryKo": "페루 창가학회 출판부는 이케다 다이사쿠의 페루 방문 60주년을 맞아 그의 저서 《신 인간혁명》 스페인어판 제28권을 발간했다고 발표했습니다.",
+      "bodyKo": [
+        "학회는 이 권을 네 장으로 구성했다고 밝혔습니다. 원문은 1960년 일본을 떠난 주인공 야마모토 신이치의 여정에서 연작이 출발한다고 설명하고, 학회지의 권별 해설 연재도 소개합니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "PE"
+      ],
+      "topics": [
+        "문화·유산",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "Asociación Peruana de la Soka Gakkai Internacional",
+          "titleOriginal": "Edición en conmemoración por el 60.° aniversario - PSGI",
+          "language": "es",
+          "role": "official",
+          "url": "https://www.sgiperu.org/noticias/edicion-en-conmemoracion-por-el-60-aniversario",
+          "publishedOn": "2026-02-19",
+          "institution": {
+            "id": "bw-e24a8b7644",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "페루",
+            "affiliationKo": "창가학회 페루",
+            "activitiesKo": "재가불교·학습·문화·공동체",
+            "aboutUrl": "https://www.sgiperu.org/noticias/edicion-en-conmemoracion-por-el-60-aniversario"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.sgiperu.org/assets/uploads/58/cover_58_1792693058.webp",
+        "sourceUrl": "https://www.sgiperu.org/noticias/edicion-en-conmemoracion-por-el-60-aniversario",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-25d7b3a2faaf8f6e378b",
+      "kind": "news",
+      "titleKo": "페루 창가학회 지역 모임, 교리 낭독 뒤 생활 경험 나눠",
+      "summaryKo": "페루 창가학회 카야오 지역의 두 소모임은 미페루 지구의 한 회원 가정에서 불교 의례를 진행하고 생활 속 신앙 실천을 이야기했습니다.",
+      "bodyKo": [
+        "모임은 근행과 제목 봉창에 이어 니치렌의 서간에서 발췌한 이달의 구절을 읽었습니다. 카야오 지역 담당자 에두아르도 베가는 그 구절을 바탕으로 어려움에 대응하는 실천을 권했습니다."
+      ],
+      "regions": [
+        "남아메리카"
+      ],
+      "countries": [
+        "PE"
+      ],
+      "topics": [
+        "신행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Asociación Peruana de la Soka Gakkai Internacional",
+          "titleOriginal": "Diálogo que une el corazón de las personas - PSGI",
+          "language": "es",
+          "role": "official",
+          "url": "https://www.sgiperu.org/noticias/dialogo-que-une-el-corazon-de-las-personas",
+          "publishedOn": "2026-02-18",
+          "institution": {
+            "id": "bw-e24a8b7644",
+            "category": "buddhist_organization",
+            "categoryKo": "교단·연합·재가단체",
+            "baseKo": "페루",
+            "affiliationKo": "창가학회 페루",
+            "activitiesKo": "재가불교·학습·문화·공동체",
+            "aboutUrl": "https://www.sgiperu.org/noticias/edicion-en-conmemoracion-por-el-60-aniversario"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.sgiperu.org/assets/uploads/57/1776274223-0003.jpg",
+        "sourceUrl": "https://www.sgiperu.org/noticias/dialogo-que-une-el-corazon-de-las-personas",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-bc24928d0b17d586f0b3",
+      "kind": "event",
+      "titleKo": "태국 왓 파 나나찻, 재가자 특별 수행주간 진행",
+      "summaryKo": "태국 왓 파 나나찻은 11월 11~15일 해외 재가 수행자들과 특별 명상, 독송, 영어 법문과 질의응답을 진행했다고 전했습니다.",
+      "bodyKo": [
+        "미국의 수행 모임 다르마 펑크스 회원도 참가했습니다. 사찰은 특히 11월 14일 저녁 포살당과 주변에서 열린 수행을 소개했습니다."
+      ],
+      "regions": [
+        "동남아시아"
+      ],
+      "countries": [
+        "TH"
+      ],
+      "topics": [
+        "수행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Wat Pah Nanachat (왓 빠 나나찻)",
+          "titleOriginal": "Special Practice Week — Wat Pah Nanachat",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.watpahnanachat.org/news/2026/11/15/practice-week",
+          "publishedOn": "2026-11-14",
+          "institution": {
+            "id": "bw-c77cc06a57",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "태국",
+            "affiliationKo": "아잔 차 전통의 왓 빠 나나찻 승원",
+            "activitiesKo": "국제 산림승원·수계·수행회",
+            "aboutUrl": "https://www.watpahnanachat.org/news/2026/11/15/bhikkhu-upasampada-samanera-pabbajja"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://images.squarespace-cdn.com/content/v1/5abe566ac3c16a912b110dbe/1794759697393-9KCP3BUHO8SSHA3AJP8G/IMG_2624.JPG",
+        "sourceUrl": "https://www.watpahnanachat.org/news/2026/11/15/practice-week",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "reported",
+        "startOn": "2026-11-11",
+        "endOn": "2026-11-15"
+      }
+    },
+    {
+      "id": "c-d1e2bcca8dfc0464db82",
+      "kind": "news",
+      "titleKo": "CBETA, 한역 아함경 주석에서 팔리 경전 대응 찾는 법 소개",
+      "summaryKo": "대만 CBETA는 《대정신수대장경》의 한역 불전 주석에 나오는 기호를 팔리 경전과 다른 한역 문헌을 연결하는 예로 설명했습니다.",
+      "bodyKo": [
+        "사례는 《장아함경》 제18권 〈소연경〉의 주석입니다. 원문의 ‘D. 27’은 팔리 《디가 니까야》 제27경 아간냐 숫따를 가리키며, 함께 표시된 번호는 관련 한역 경전을 찾는 데 쓰입니다."
+      ],
+      "regions": [
+        "동아시아"
+      ],
+      "countries": [
+        "TW"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "CBETA 불교전자불전기금회 (佛教電子佛典基金會)",
+          "titleOriginal": "解碼 CBETA #1｜佛典裡的神祕密碼 - CBETA 電子佛典基金會",
+          "language": "zh",
+          "role": "official",
+          "url": "https://cbeta.org/post/31952",
+          "publishedOn": "2026-11-12",
+          "institution": {
+            "id": "bw-c47c29b787",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "대만",
+            "affiliationKo": "재단법인 불교전자불전기금회",
+            "activitiesKo": "전자대장경·디지털 불교학·출판",
+            "aboutUrl": "https://cbeta.org/news"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://cbeta.org/wp-content/uploads/2026/11/banner-20261112.png",
+        "sourceUrl": "https://cbeta.org/post/31952",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-96544b46155909c74e81",
+      "kind": "news",
+      "titleKo": "우간다 불교센터, 분노에 대응하는 마음챙김 방법 소개",
+      "summaryKo": "우간다 불교센터는 붓다락키타 스님이 사념처 가르침에서 착안해 정리한 M.A.I.N.을 소개했습니다. 분노가 일어나거나 사라지는 순간을 알아차리는 수행입니다.",
+      "bodyKo": [
+        "글은 화가 날 때 열감이나 몸의 긴장을 관찰하고 분노가 있음을 마음으로 표시하는 방법을 예로 듭니다. 분노가 없는 상태 역시 알아차리며 감정에 즉시 반응하는 습관을 살피도록 권합니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "UG"
+      ],
+      "topics": [
+        "수행",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "우간다 불교센터 · Uganda Buddhist Centre",
+          "titleOriginal": "Meeting Anger with Mindfulness and Wisdom: Using the acronym M.A.I.N",
+          "language": "en",
+          "role": "official",
+          "url": "https://ugandabuddhistcenter.org/meeting-anger-with-mindfulness-and-wisdom-using-the-acronym-m-a-i-n/",
+          "publishedOn": "2026-11-13",
+          "institution": {
+            "id": "bw-95f1068987",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "우간다",
+            "affiliationKo": "우간다 불교센터, 붓다락키타 스님 창립",
+            "activitiesKo": "지역 승가·불교교육·평화학교·보건",
+            "aboutUrl": "https://ugandabuddhistcenter.org/newsroom/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://ugandabuddhistcenter.org/wp-content/uploads/2026/11/mindfulness-for-anger-management.avif",
+        "sourceUrl": "https://ugandabuddhistcenter.org/meeting-anger-with-mindfulness-and-wisdom-using-the-acronym-m-a-i-n/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-25945f1d76371aecdd57",
+      "kind": "news",
+      "titleKo": "우간다 불교센터, 명상에서 학교·보건 지원으로 이어진 활동 소개",
+      "summaryKo": "우간다 불교센터는 설립자 붓다락키타 스님의 불교잡지 《트라이사이클》 인터뷰를 소개했습니다. 명상 지도로 시작한 활동이 학교와 의료센터, 식수 지원으로 이어진 과정을 돌아봤습니다.",
+      "bodyKo": [
+        "스님은 2005년 우간다에 돌아왔을 때 뜻을 함께할 벗들의 도움이 센터 설립의 바탕이 됐다고 밝혔습니다. 센터는 수행, 윤리, 도반 관계가 지역 사회 활동에 함께 작용했다고 설명했습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "UG"
+      ],
+      "topics": [
+        "교육연구",
+        "구호·복지",
+        "사회적 기여",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "우간다 불교센터 · Uganda Buddhist Centre",
+          "titleOriginal": "Tricycle Highlights Uganda Buddhist Centre’s Journey of Friendship and Service",
+          "language": "en",
+          "role": "official",
+          "url": "https://ugandabuddhistcenter.org/tricycle-highlights-uganda-buddhist-centres-journey-of-friendship-and-service/",
+          "publishedOn": "2026-09-24",
+          "institution": {
+            "id": "bw-95f1068987",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "우간다",
+            "affiliationKo": "우간다 불교센터, 붓다락키타 스님 창립",
+            "activitiesKo": "지역 승가·불교교육·평화학교·보건",
+            "aboutUrl": "https://ugandabuddhistcenter.org/newsroom/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://ugandabuddhistcenter.org/wp-content/uploads/2026/05/20251213_111353.jpg",
+        "sourceUrl": "https://ugandabuddhistcenter.org/tricycle-highlights-uganda-buddhist-centres-journey-of-friendship-and-service/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-c089cc2505fb4fc96d0b",
+      "kind": "news",
+      "titleKo": "미국 불교 매체, 네팔 돌발 홍수에 대응한 불교계 자원봉사 보도",
+      "summaryKo": "미국 불교잡지 《트라이사이클》이 네팔 랑탕 국립공원 일대 돌발 홍수 이후 불교계가 참여한 구호 활동을 다뤘습니다.",
+      "bodyKo": [
+        "보도는 룸비니의 보디연구소 등과 활동하는 자원봉사자 로키 트리파티를 통해 현장 대응을 전했습니다. 트리파티는 피해 지역에서 초기 대응을 진행하고 있으나 접근이 어렵다고 설명했습니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "남아시아"
+      ],
+      "countries": [
+        "US",
+        "NP"
+      ],
+      "topics": [
+        "구호·복지",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "트라이시클 (Tricycle: The Buddhist Review)",
+          "titleOriginal": "Buddhist Organizations Respond to Nepal’s Flash Floods",
+          "language": "en",
+          "role": "reporting",
+          "url": "https://tricycle.org/article/buddhist-organizations-respond-to-nepals-flash-floods/",
+          "publishedOn": "2026-09-07",
+          "institution": {
+            "id": "bw-b5ed533f80",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "미국",
+            "affiliationKo": "Tricycle Foundation",
+            "activitiesKo": "불교 뉴스·문화·취재",
+            "aboutUrl": "https://tricycle.org/about/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://tricycle.org/wp-content/uploads/2026/09/3FCK0A4.jpg",
+        "sourceUrl": "https://tricycle.org/article/buddhist-organizations-respond-to-nepals-flash-floods/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-67f1b767597fd9cac352",
+      "kind": "news",
+      "titleKo": "뉴욕 하이라인에 바미얀 석불을 기억하는 현대 조각 설치",
+      "summaryKo": "미국 뉴욕 하이라인에 베트남계 미국인 작가 뚜언 앤드루 응우옌의 높이 약 8.2m 사암 불상 작품이 설치됐습니다. 작품은 아프가니스탄 바미얀의 두 석불을 기억하는 의미에서 제작됐습니다.",
+      "bodyKo": [
+        "《트라이사이클》은 작품이 2026년 4월 공개됐다고 전했습니다. 작가는 2001년에 파괴된 바미얀 석불에서 영속적이라고 여기는 것의 불안정함과 무상에 관한 교훈을 얻었다고 설명했습니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "남아시아",
+        "동남아시아"
+      ],
+      "countries": [
+        "US",
+        "AF",
+        "VN"
+      ],
+      "topics": [
+        "문화·유산",
+        "교육연구"
+      ],
+      "sources": [
+        {
+          "publisher": "트라이시클 (Tricycle: The Buddhist Review)",
+          "titleOriginal": "The High Line Buddha",
+          "language": "en",
+          "role": "reporting",
+          "url": "https://tricycle.org/magazine/high-line-buddha/",
+          "publishedOn": "2026-08-08",
+          "institution": {
+            "id": "bw-b5ed533f80",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "미국",
+            "affiliationKo": "Tricycle Foundation",
+            "activitiesKo": "불교 뉴스·문화·취재",
+            "aboutUrl": "https://tricycle.org/about/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://tricycle.org/wp-content/uploads/2026/08/16_the-high-line-buddha.jpg",
+        "sourceUrl": "https://tricycle.org/magazine/high-line-buddha/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-5f84aea1e0728bdff497",
+      "kind": "event",
+      "titleKo": "불교디지털자료센터, 티베트어 문헌 문자 인식 도구 이그진 공개 안내",
+      "summaryKo": "불교디지털자료센터(BDRC)는 티베트어 목판본과 필사본, 현대 출판물의 스캔 이미지에서 문자를 읽는 공개 도구 이그진을 발표했습니다.",
+      "bodyKo": [
+        "센터는 이 도구가 우첸과 우메 서체를 검색·인용할 수 있는 텍스트로 바꾼다고 설명했습니다. 10월 28일로 예고한 온라인 시연에서는 실제 페이지로 인식 기능과 한계를 보여줄 예정이었습니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산",
+        "학술 소식"
+      ],
+      "sources": [
+        {
+          "publisher": "불교디지털자료센터 (Buddhist Digital Resource Center, BDRC)",
+          "titleOriginal": "Webinar: Yigdzin, an open Tibetan OCR model from BDRC - Public Launch - Buddhist Digital Resource Center",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.bdrc.io/blog/2026/10/16/webinar-yigdzin-an-open-tibetan-ocr-model-from-bdrc-public-launch/",
+          "publishedOn": "2026-10-16",
+          "institution": {
+            "id": "bw-ca59e9977f",
+            "category": "education_research_heritage",
+            "categoryKo": "교육·학술·문화기관",
+            "baseKo": "미국",
+            "affiliationKo": "비영리 Buddhist Digital Resource Center",
+            "activitiesKo": "불전 디지털 보존·문헌·OCR·연구도구",
+            "aboutUrl": "https://www.bdrc.io/about-us/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.bdrc.io/wp-content/uploads/2026/10/IMG_0062-scaled-e1792080431594.jpg",
+        "sourceUrl": "https://www.bdrc.io/blog/2026/10/16/webinar-yigdzin-an-open-tibetan-ocr-model-from-bdrc-public-launch/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2026-10-28"
+      }
+    },
+    {
+      "id": "c-e495776f046c18a9bcf5",
+      "kind": "book",
+      "titleKo": "모리모토 고세이, 화엄경 선재동자의 구도 여정을 다시 풀어내다",
+      "summaryKo": "《In Search of the Bodhisattva Way》는 모리모토 고세이가 《화엄경》의 마지막 부분에서 선재동자가 여러 선지식을 찾아가 가르침을 듣는 이야기를 현대 독자에게 다시 들려주는 책입니다.",
+      "bodyKo": [
+        "책은 여러 짧은 장에 선재의 만남을 하나씩 배치하고 12세기 일본 그림 두루마리의 이미지를 함께 소개합니다. 공과 보살행을 여행 이야기로 살펴볼 수 있도록 구성됐습니다."
+      ],
+      "regions": [
+        "북아메리카",
+        "동아시아"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산",
+        "불교 신행"
+      ],
+      "sources": [
+        {
+          "publisher": "Shambhala Publications",
+          "titleOriginal": "In Search of the Bodhisattva Way: The Child Sudhana’s Journey to Enlightenment from the Avatamsaka Sutra",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://www.shambhala.com/products/in-search-of-the-bodhisattva-way-the-child-sudhana-s-journey-to-enlightenment-from-the-avatamsaka-sutra",
+          "institution": {
+            "id": "bw-72eedab9bd",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "미국",
+            "affiliationKo": "Shambhala Publications",
+            "activitiesKo": "전문출판·불교 수행서·번역·현대 불교문화",
+            "aboutUrl": "https://www.shambhala.com/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.shambhala.com/cdn/shop/files/9781645473831.jpg?v=1787678819",
+        "sourceUrl": "https://www.shambhala.com/products/in-search-of-the-bodhisattva-way-the-child-sudhana-s-journey-to-enlightenment-from-the-avatamsaka-sutra",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "Kōsei Morimoto"
+        ],
+        "publisher": "Shambhala Publications",
+        "isbn": "9781645473831",
+        "releasedOn": "2026-08-18",
+        "translators": [
+          "Yoshiro Ogura",
+          "Joseph Britton",
+          "Eri Suzuki Tomita"
+        ]
+      }
+    },
+    {
+      "id": "c-41ab73e9b3d4d5f3759e",
+      "kind": "news",
+      "titleKo": "시드니 불교센터, 2026년 수련 일정 공개",
+      "summaryKo": "시드니 불교센터가 비자얄로카 시설의 보수 계획을 고려해 2026년 수련 일정을 재편했습니다.",
+      "bodyKo": [
+        "이미 센터의 명상법을 익힌 이들을 위해 자애 수행을 심화하는 수련과 호흡 마음챙김 수련을 안내했습니다. 종전의 남녀별 수련은 공동 겨울 수련으로 묶고, 정해진 강의 없이 각자가 수행하는 주말 프로그램도 마련했습니다."
+      ],
+      "regions": [
+        "오세아니아"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "topics": [
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Sydney Buddhist Centre",
+          "titleOriginal": "2026 Retreat Programme Now Available - Sydney Buddhist Centre News",
+          "language": "en",
+          "role": "official",
+          "url": "https://sydneybuddhistcentre.org.au/news/2026-retreat-programme-now-available",
+          "institution": {
+            "id": "bw-cf108e8f18",
+            "category": "temple_practice_education",
+            "categoryKo": "사찰·수행·불교교육 단체",
+            "baseKo": "호주",
+            "affiliationKo": "트리라트나 불교공동체 시드니 센터",
+            "activitiesKo": "재가수행·명상교육·수련회",
+            "aboutUrl": "https://sydneybuddhistcentre.org.au/about"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c-87fe5765771d5d7efee5",
+      "kind": "news",
+      "titleKo": "토론토 가덴 촐링의 11월 티베트 불교 강설 일정",
+      "summaryKo": "캐나다 토론토의 가덴 촐링 센터가 2026년 11월에 열리는 티베트 불교 강설과 관정 일정을 공개했습니다.",
+      "bodyKo": [
+        "센터 현장과 줌에서 참여할 수 있도록 안내했습니다. 마칙 랍드뢴의 쬐 수행 전승, 쫑카파와 관련된 공(空) 강설, 구루 파드마삼바바 관정 등이 예정 프로그램에 포함됩니다."
+      ],
+      "regions": [
+        "북아메리카"
+      ],
+      "countries": [
+        "CA"
+      ],
+      "topics": [
+        "신행",
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Gaden Choling Mahayana Buddhist Meditation Centre",
+          "titleOriginal": "Rinpoche Nov 2026 Overview | Gaden Choling Centre",
+          "language": "en",
+          "role": "official",
+          "url": "https://www.gadencholingtoronto.com/rinpoche-nov-2026-overview",
+          "institution": {
+            "id": "bw-99ed0ec7ee",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "캐나다 토론토",
+            "affiliationKo": "가덴 촐링 대승불교 명상센터",
+            "activitiesKo": "티베트 불교 교육과 명상",
+            "aboutUrl": "https://www.gadencholingtoronto.com/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://static.wixstatic.com/media/72444e_ad32ece9776f4d8195dd815cdec14dbe~mv2.jpg/v1/fill/w_442,h_618,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/machig.jpg",
+        "sourceUrl": "https://www.gadencholingtoronto.com/rinpoche-nov-2026-overview",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-35bf198492cb352bdb21",
+      "kind": "news",
+      "titleKo": "케냐 나이로비 마타레 청년들, 쓰레기 관리 사업에 참여",
+      "summaryKo": "자제재단은 케냐 나이로비 마타레에서 2024년 홍수 구호를 계기로 청년이 참여하는 쓰레기 관리 사업을 추진했다고 밝혔습니다.",
+      "bodyKo": [
+        "카밀리아 수도회와 함께 구호 활동을 하던 재단은 쓰레기 수거 체계의 부족을 확인했다고 설명합니다. 지역 단체 및 관계 기관과 협력해 청년 100명이 참여하는 ‘제로 웨이스트 연대’를 구성했습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "KE"
+      ],
+      "topics": [
+        "구호·복지",
+        "사회적 기여"
+      ],
+      "sources": [
+        {
+          "publisher": "Tzu Chi Charity Foundation",
+          "titleOriginal": "Waste management brings hope to Kenyan slum | Tzu Chi Charity Foundation",
+          "language": "en",
+          "role": "official",
+          "url": "https://global.tzuchi.org/waste-management-brings-hope-to-kenyan-slum-2",
+          "institution": {
+            "id": "bw-d5227de7d2",
+            "category": "buddhist_charity",
+            "categoryKo": "불교계 자선·구호단체",
+            "baseKo": "대만",
+            "affiliationKo": "국제 자제재단",
+            "activitiesKo": "불교계 재난 구호·지역 복지·자원봉사",
+            "aboutUrl": "https://global.tzuchi.org/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://tzuchi-en-backend.storage.googleapis.com/content/images/2025/12/437-1.jpg",
+        "sourceUrl": "https://global.tzuchi.org/waste-management-brings-hope-to-kenyan-slum-2",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-368c57ca7bde6ec72f00",
+      "kind": "book",
+      "titleKo": "스리랑카 불교출판협회, 싱할라어 《청정도론》 소개",
+      "summaryKo": "스리랑카 불교출판협회가 5세기 붓다고사의 수행 논서 《청정도론》의 싱할라어 번역본을 소개합니다.",
+      "bodyKo": [
+        "출판사 설명은 23개 장에서 계율·선정·지혜의 세 가지 훈련과 일곱 청정 과정을 다룬다고 밝힙니다. 도서 페이지에는 ISBN과 분량이 표기돼 있으며 출간일은 확인되지 않았습니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "LK"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "Buddhist Publication Society(BPS) 자사 도서",
+          "titleOriginal": "Sinhala Vishuddhi Margaya",
+          "language": "si",
+          "role": "bibliography",
+          "url": "https://bps.lk/book/sinhala-vishuddhi-margaya",
+          "institution": {
+            "id": "bw-95f0d53e90",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "스리랑카",
+            "affiliationKo": "Buddhist Publication Society Inc., Kandy",
+            "activitiesKo": "상좌부 전문 출판·번역·수행문헌",
+            "aboutUrl": "https://bps.lk/shopping"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://bps.lk/images/books/33/f3cbdafb-d784-4a2e-b0e6-f668cebae366.jpg",
+        "sourceUrl": "https://bps.lk/book/sinhala-vishuddhi-margaya",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "Buddhaghosa"
+        ],
+        "publisher": "Buddhist Publication Society",
+        "isbn": "9789552404382",
+        "translators": [
+          "Matara Sri Dhammavamsa"
+        ],
+        "editionKo": "싱할라어판"
+      }
+    },
+    {
+      "id": "c-3a802bce3348fde888cf",
+      "kind": "event",
+      "titleKo": "모로코 마라케시 위빠사나 과정 일정",
+      "summaryKo": "고엔카 전통의 모로코 위빠사나 운영진이 마라케시에서 2027년 7월 27일부터 8월 5일까지 열리는 수행 일정을 공개했습니다.",
+      "bodyKo": [
+        "과정은 성인 대상 10일 수련으로 일정표에 올라 있습니다. 안내는 별도 표기가 없다면 영어와 프랑스어를 사용한다고 밝힙니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "MA"
+      ],
+      "topics": [
+        "수행"
+      ],
+      "sources": [
+        {
+          "publisher": "Dhamma.org · Méditation Vipassana au Maroc",
+          "titleOriginal": "Méditation Vipassana au Maroc – calendrier des cours",
+          "language": "fr",
+          "role": "official",
+          "url": "https://www.dhamma.org/fr/schedules/noncenter/ma",
+          "institution": {
+            "id": "bw-f3afbaba17",
+            "category": "buddhist_practice_center",
+            "categoryKo": "불교 수행·교육센터",
+            "baseKo": "모로코",
+            "affiliationKo": "고엔카 계통 위빠사나 모로코 운영진",
+            "activitiesKo": "마라케시 위빠사나 과정 안내",
+            "aboutUrl": "https://www.dhamma.org/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://www.dhamma.org/assets/aniwheel-a87352d07ff79e922e5afbc8775f603b.gif",
+        "sourceUrl": "https://www.dhamma.org/fr/schedules/noncenter/ma",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "event": {
+        "stage": "announced",
+        "startOn": "2027-07-27",
+        "endOn": "2027-08-05"
+      }
+    },
+    {
+      "id": "c-c290d1b10b4e1fa68b64",
+      "kind": "news",
+      "titleKo": "모리셔스 파위안 사원, 설맞이 법회에서 용기와 자비 강조",
+      "summaryKo": "퀴르피프의 파위안 불교 사원은 병오년 설을 맞아 지혜와 자비를 기원하는 신도와 방문객을 맞았습니다. 인찬 스님은 한 해의 길흉을 미리 판단하기보다 일에 대응하는 태도가 중요하다고 말했습니다.",
+      "bodyKo": [
+        "모리셔스 매체는 사원에서 인찬 스님이 기도를 이끄는 모습을 소개했습니다. 스님은 불과 말이 상징하는 역동성을 설명하면서 어려움도 꾸준히 대응하면 성장의 계기가 될 수 있다고 조언했습니다."
+      ],
+      "regions": [
+        "아프리카"
+      ],
+      "countries": [
+        "MU"
+      ],
+      "topics": [
+        "신행",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "l’express",
+          "titleOriginal": "Curepipe : Le Fah Yuan Monastery célèbre le Cheval de feu avec courage et bienveillance",
+          "language": "fr",
+          "role": "reporting",
+          "url": "https://lexpress.mu/s/le-fah-yuan-monastery-celebre-le-cheval-de-feu-avec-courage-et-bienveillance-554481",
+          "publishedOn": "2026-02-17",
+          "institution": {
+            "id": "bw-439cd5d5a9",
+            "category": "media",
+            "categoryKo": "언론·편집매체",
+            "baseKo": "모리셔스",
+            "affiliationKo": "La Sentinelle 그룹",
+            "activitiesKo": "종합지·현지 사찰·종교문화 인터뷰",
+            "aboutUrl": "https://lexpress.mu/s/le-fah-yuan-monastery-celebre-le-cheval-de-feu-avec-courage-et-bienveillance-554481"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://lexpress.mu/storage/hvSLtdY3RTk3en8RhxV0semBw30vjPr9Zije9EHw.jpg",
+        "sourceUrl": "https://lexpress.mu/s/le-fah-yuan-monastery-celebre-le-cheval-de-feu-avec-courage-et-bienveillance-554481",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      }
+    },
+    {
+      "id": "c-65f2c99c4646816d186d",
+      "kind": "book",
+      "titleKo": "룸비니불교대가 소개하는 네팔 불교 순례지 안내서",
+      "summaryKo": "룸비니불교대가 네팔의 불교 순례지를 소개하는 책을 공개 목록에 올렸습니다. 부처의 생애와 연결된 장소, 보살승 전통 관련 유적, 밀교 전통 관련 장소를 각각 한 장씩 다룹니다.",
+      "bodyKo": [
+        "대학 안내 페이지는 순례지를 세 전통에 따라 살필 수 있도록 구성한 점을 소개합니다. 수집된 자료에서 이 책의 발행일은 확인되지 않았습니다."
+      ],
+      "regions": [
+        "남아시아"
+      ],
+      "countries": [
+        "NP"
+      ],
+      "topics": [
+        "교육연구",
+        "문화·유산"
+      ],
+      "sources": [
+        {
+          "publisher": "룸비니불교대학교 · 간행물 목록",
+          "titleOriginal": "Buddhist Pilgrimage Sites in Nepal- Lumbini Buddhist University",
+          "language": "en",
+          "role": "bibliography",
+          "url": "https://lbu.edu.np/product/buddhist-pilgrimage-sites-in-nepal/",
+          "institution": {
+            "id": "bw-62ff063ca9",
+            "category": "publishing_research",
+            "categoryKo": "출판·연구기관",
+            "baseKo": "네팔",
+            "affiliationKo": "Lumbini Buddhist University / Faculty of Buddhist Studies·Research Center 등",
+            "activitiesKo": "불교 대학출판·단행본·기관 간행물·연구서",
+            "aboutUrl": "https://lbu.edu.np/publications/"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://i0.wp.com/lbu.edu.np/wp-content/uploads/2023/09/Copan-cover-page-scaled-e1725520290722.jpg?fit=859%2C1200&ssl=1",
+        "sourceUrl": "https://lbu.edu.np/product/buddhist-pilgrimage-sites-in-nepal/",
+        "altKo": "원문에 첨부된 이미지",
+        "captionKo": "원문 이미지"
+      },
+      "book": {
+        "authors": [
+          "Geshe Thubten Sherab (Tasi Thundu Sherpa)"
+        ],
+        "publisher": "Lumbini Buddhist University"
+      }
+    }
+  ]
+}

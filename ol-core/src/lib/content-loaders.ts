@@ -5,7 +5,7 @@ import { glob, type Loader } from "astro/loaders";
 import { projectPaths, normalizeContentPath, relativeContentPath } from "../../scripts/lib/paths.mjs";
 import { normalize, mediaEntries, readRegistry } from "../../scripts/lib/content.mjs";
 import { watchContent } from "../../scripts/lib/watch-content.mjs";
-import { acceptsCollectionChange, isDocumentEdit, registryPolicy, refreshMode } from "../../scripts/lib/content-refresh.mjs";
+import { acceptsCollectionChange, isDocumentEdit, isNewsContentChange, registryPolicy, refreshMode } from "../../scripts/lib/content-refresh.mjs";
 import { prepare } from "../../scripts/prepare-content.mjs";
 
 export function markdownLoader(name: string): Loader {
@@ -86,7 +86,7 @@ export const materialsLoader: Loader = {
       await update();
       policy = nextPolicy;
     }, (error: Error) => context.logger.error(error.message), {
-      accept: (change: { event: string; relative: string | null }) => !isDocumentEdit(change),
+      accept: (change: { event: string; relative: string | null }) => !isNewsContentChange(change) && !isDocumentEdit(change),
     });
   },
 };

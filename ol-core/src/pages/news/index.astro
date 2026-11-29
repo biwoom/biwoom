@@ -1,0 +1,10 @@
+---
+import { readNewsEditions } from '../../../scripts/lib/news.mjs';
+import NewsEdition from '../../components/news/NewsEdition.astro';
+import NewsPage from '../../components/news/NewsPage.astro';
+
+const [edition] = readNewsEditions();
+---
+<NewsPage view="desk">
+  {edition ? <NewsEdition {edition} /> : <p class="news-empty">준비된 주간호가 없습니다.</p>}
+</NewsPage>

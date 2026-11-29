@@ -1,0 +1,100 @@
+---
+import { type NewsItem, newsIssuePath } from '../../../scripts/lib/news.mjs';
+import { url } from '../../lib/url';
+import { newsFacets, newsKinds, newsRoles, newsTerms, newsTypeFields } from '../../lib/news-display';
+import NewsIcon from './NewsIcon.astro';
+import NewsPhoto from './NewsPhoto.astro';
+
+interface Props {
+  item: NewsItem;
+  issueId: string;
+  number: string;
+  archive: boolean;
+}
+const { item, issueId, number, archive } = Astro.props;
+const facets = newsFacets(item);
+const countries = facets.country.map(([, label]) => label).join(' · ');
+const first = item.sources[0];
+const published = first.publishedOn ? `원문 게시일 ${first.publishedOn}` : '원문 게시일 미확인';
+const activityNames = facets.activity.map(([, label]) => label);
+const schedule = [item.event?.stage && newsTerms[item.event.stage], item.event?.startOn, item.event?.endOn].filter(Boolean).join(' · ');
+const spec = item.kind === 'news' ? {} : item[item.kind] ?? {};
+const fields = item.kind === 'news' ? {} : newsTypeFields[item.kind];
+const bibliography = Object.entries(spec).length ? Object.entries(fields).flatMap(([key, label]) => {
+  const value = (spec as Record<string, string | string[]>)[key];
+  return value === undefined ? [] : [[label, Array.isArray(value) ? value.join(', ') : newsTerms[value] ?? value]];
+}) : [];
+---
+<article
+  class={archive ? 'news-archive-row' : `news-item news-item-${item.kind}`}
+  data-news-article={item.id}
+  data-news-facets={JSON.stringify(facets)}
+  aria-labelledby={item.id}
+>
+  {archive ? (
+    <div class="news-archive-row-main">
+      <span class="news-archive-ordinal" aria-hidden="true">{number}</span>
+      <div>
+        <h3 id={item.id} tabindex="-1" data-news-title><a href={`#${item.id}`}>{item.titleKo}</a></h3>
+        <p class="news-quiet">{[countries, first.publisher].filter(Boolean).join(' · ')}</p>
+      </div>
+      <div class="news-archive-record-meta">
+        <span class="news-kind"><NewsIcon name={item.kind} />{newsKinds[item.kind]}</span>
+        <span class="news-quiet">{first.publishedOn ?? '게시일 미확인'}</span>
+      </div>
+      <button type="button" class="news-bookmark" aria-label={`북마크 · ${item.titleKo}`} aria-pressed="false" data-news-bookmark hidden><NewsIcon name="bookmark" /></button>
+    </div>
+  ) : (
+    <>
+      <div class="news-item-top">
+        <span class="news-kind"><NewsIcon name={item.kind} />{newsKinds[item.kind]}</span>
+        {countries && <span class="news-location">{countries}</span>}
+        {item.regions.length > 0 && <span class="news-region-context">{item.regions.join(' · ')}</span>}
+        <span class="news-ordinal" aria-hidden="true">{number}</span>
+        <button type="button" class="news-bookmark" aria-label={`북마크 · ${item.titleKo}`} aria-pressed="false" data-news-bookmark hidden><NewsIcon name="bookmark" /></button>
+      </div>
+      <h4 id={item.id} tabindex="-1" data-news-title><a href={`#${item.id}`}>{item.titleKo}</a></h4>
+      <div class:list={['news-card-intro', { 'has-photo': item.image }]}>
+        <p class="news-summary" data-news-term>{item.summaryKo}</p>
+        {item.image && <NewsPhoto image={item.image} />}
+      </div>
+      {schedule && <p class="news-special">{schedule}</p>}
+      <p class="news-item-meta">{first.publisher} · {published} · 출처 {item.sources.length}건</p>
+      {activityNames.length > 0 && <p class="news-activity">{activityNames.join(' · ')}</p>}
+    </>
+  )}
+  <details class="news-detail">
+    <summary>기사 정보 · 근거 원문 <span aria-hidden="true">↘</span></summary>
+    <div class="news-detail-body">
+      {archive && <>
+        <p class="news-summary" data-news-term>{item.summaryKo}</p>
+        {item.image && <NewsPhoto image={item.image} />}
+      </>}
+      {item.bodyKo?.map(paragraph => <p data-news-term>{paragraph}</p>)}
+      {bibliography.length > 0 && <dl class="news-bibliography">
+        {bibliography.map(([label, value]) => <><dt>{label}</dt><dd>{value}</dd></>)}
+      </dl>}
+      {item.topics.length > 0 && <p class="news-quiet">
+        {item.topics.map((topic, index) => <>{index > 0 && ' · '}<span data-news-term>{topic}</span></>)}
+      </p>}
+      <section class="news-sources">
+        <h4>근거 원문 · {item.sources.length}건</h4>
+        {item.sources.map(source => <div class="news-source">
+          <strong><a href={source.url} lang={source.language} target="_blank" rel="noopener noreferrer" data-news-term>{source.titleOriginal}</a></strong>
+          <small><span data-news-term>{source.publisher}</span> · {newsRoles[source.role]} · {source.language} · {source.publishedOn ?? '원문 게시일 미확인'}</small>
+          {source.institution && <section class="news-institution">
+            <p>기관 소개</p>
+            <dl class="news-bibliography">
+              <dt>기관 유형</dt><dd>{source.institution.categoryKo}</dd>
+              <dt>소재지</dt><dd>{source.institution.baseKo}</dd>
+              <dt>소속·운영주체</dt><dd>{source.institution.affiliationKo}</dd>
+              <dt>주요 활동</dt><dd>{source.institution.activitiesKo}</dd>
+            </dl>
+            <a href={source.institution.aboutUrl} target="_blank" rel="noopener noreferrer">기관 안내</a>
+          </section>}
+        </div>)}
+      </section>
+      <a class="news-permalink" href={url(`${newsIssuePath(issueId)}#${item.id}`)}>기사 고정 주소</a>
+    </div>
+  </details>
+</article>

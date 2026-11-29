@@ -5,9 +5,9 @@ export const searchPaths = {
   originals: '/search/originals.json',
   pagefind: '/pagefind/pagefind.js',
 };
-export const searchSections = /** @type {const} */ (['TEXT', 'STORY', 'ARTICLE', 'BLOG', 'PAGES']);
+export const searchSections = /** @type {const} */ (['TEXT', 'STORY', 'ARTICLE', 'BLOG', 'NEWS', 'PAGES']);
 export const searchSectionLabels = {
-  TEXT: LIBRARY_LABELS.text, STORY: LIBRARY_LABELS.story, ARTICLE: ARTICLE_LABEL, BLOG: 'BLOG', PAGES: '안내문',
+  TEXT: LIBRARY_LABELS.text, STORY: LIBRARY_LABELS.story, ARTICLE: ARTICLE_LABEL, BLOG: 'BLOG', NEWS: '뉴스', PAGES: '안내문',
 };
 const han = /\p{Script=Han}/u;
 const collator = new Intl.Collator('ko');

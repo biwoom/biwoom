@@ -1,0 +1,26 @@
+---
+import { newsIssuePath, readNewsEditions } from '../../../scripts/lib/news.mjs';
+import NewsPage from '../../components/news/NewsPage.astro';
+import { url } from '../../lib/url';
+
+const [, ...pastEditions] = readNewsEditions();
+---
+<NewsPage view="archive" title="지난 호 · 세계불교뉴스">
+  <section class="news-archive-index" aria-labelledby="news.archive-title">
+    <p class="news-eyebrow" lang="en">WEEKLY ARCHIVE</p>
+    <h2 id="news.archive-title">지난 호</h2>
+    {pastEditions.length ? <ul class="news-archive-issues">
+      {pastEditions.map(({ issue, items }) => (
+        <li>
+          <a class="news-archive-issue" href={url(newsIssuePath(issue.id))}>
+            <span class="news-eyebrow">{items.length}건</span>
+            <strong class="news-archive-issue-title">{issue.titleKo}</strong>
+            <span class="news-quiet">{issue.periodStart} – {issue.periodEnd}</span>
+            <span class="news-quiet">발행 <time datetime={issue.issuedOn}>{issue.issuedOn}</time>{issue.revision > 1 && ` · 개정 ${issue.revision}`}</span>
+            <span class="news-archive-issue-link">발행호 읽기 →</span>
+          </a>
+        </li>
+      ))}
+    </ul> : <p class="news-empty">아직 지난 호가 없습니다.</p>}
+  </section>
+</NewsPage>

@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { readNewsEditions, newsIssuePath } from '../../../scripts/lib/news.mjs';
 import { storyTagPath } from '../../../scripts/lib/story-tags.mjs';
 import { getHomeArticles } from '../../lib/home-articles';
 import { getLibrary } from '../../lib/library';
@@ -53,6 +54,17 @@ export const GET: APIRoute = async () => {
       records.push({
         id: entry.id, kind: 'document', section,
         title: entry.data.title, url: entry.data.url, context: entry.data.category,
+      });
+    }
+  }
+  for (const {issue, items} of readNewsEditions()) {
+    const href = newsIssuePath(issue.id);
+    records.push({ id: `news/${issue.id}`, kind: 'work', section: 'NEWS', title: issue.titleKo, url: href });
+    for (const item of items) {
+      records.push({
+        id: `news/${issue.id}/${item.id}`, kind: 'document', section: 'NEWS',
+        title: item.titleKo, aliases: [...new Set(item.sources.map(source => source.titleOriginal))],
+        url: `${href}#${item.id}`, context: issue.titleKo,
       });
     }
   }

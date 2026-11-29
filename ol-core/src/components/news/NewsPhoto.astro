@@ -1,0 +1,14 @@
+---
+import type { NewsImage } from '../../../scripts/lib/news.mjs';
+interface Props { image: NewsImage }
+const { image } = Astro.props;
+---
+<figure class="news-photo">
+  <img src={image.url} alt={image.altKo} width="200" height="150" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  <p class="news-quiet" data-news-image-error hidden>이미지를 불러오지 못했습니다.</p>
+  <figcaption>
+    <p>{image.captionKo}</p>
+    <a href={image.sourceUrl} target="_blank" rel="noopener noreferrer">{image.credit ?? '사진 출처'}</a>
+    {image.licenseUrl ? <> · <a href={image.licenseUrl} target="_blank" rel="noopener noreferrer">{image.license ?? '이용 조건'}</a></> : image.license && <> · {image.license}</>}
+  </figcaption>
+</figure>

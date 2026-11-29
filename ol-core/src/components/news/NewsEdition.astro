@@ -1,0 +1,118 @@
+---
+import { splitFeaturedNews, type NewsEdition } from '../../../scripts/lib/news.mjs';
+import { newsFacetLabels } from '../../lib/news-display';
+import { searchPaths } from '../../lib/search.mjs';
+import { url } from '../../lib/url';
+import NewsArticle from './NewsArticle.astro';
+import NewsIcon from './NewsIcon.astro';
+
+interface Props { edition: NewsEdition; archive?: boolean }
+const { edition, archive = false } = Astro.props;
+const { issue, items } = edition;
+const week = issue.id.match(/(?:^|-)W(\d+)$/)?.[1];
+const checkedThrough = new Intl.DateTimeFormat('ko-KR', {
+  timeZone: 'Asia/Seoul', dateStyle: 'short', timeStyle: 'short',
+}).format(new Date(issue.checkedThrough));
+const { featured: featuredItems, others: otherItems } = archive
+  ? { featured: [], others: items }
+  : splitFeaturedNews(edition);
+const rows = [...featuredItems, ...otherItems].map((item, index) => ({
+  item, number: String(index + 1).padStart(2, '0'),
+}));
+const featuredRows = rows.slice(0, featuredItems.length);
+const otherRows = rows.slice(featuredItems.length);
+---
+<section class:list={['news-edition', { 'news-reading-archive': archive }]} aria-labelledby="news.edition-title"
+  data-news-edition={issue.id} data-news-catalog={url(searchPaths.catalog)}>
+  {archive && <a class="news-archive-back" href={url('/news/archive/')} data-pagefind-ignore>← 지난 호 목록</a>}
+  <div class="news-issue-heading">
+    <div>
+      <p class="news-eyebrow">{issue.id} · 개정 {issue.revision}</p>
+      <h2 id="news.edition-title">{issue.titleKo}</h2>
+    </div>
+    {week && <div class="news-edition-number" aria-hidden="true">{week}</div>}
+  </div>
+  <div class="news-edition-meta">
+    <span><small>발행</small><strong><time datetime={issue.issuedOn}>{issue.issuedOn}</time></strong></span>
+    <span><small>취재 기간</small><strong>{issue.periodStart} – {issue.periodEnd}</strong></span>
+    <span><small>확인 마감</small><strong><time datetime={issue.checkedThrough}>{checkedThrough} KST</time></strong></span>
+  </div>
+  {issue.correction && <p class="news-alert">정정 <time datetime={issue.correction.on}>{issue.correction.on}</time> · {issue.correction.reasonKo}</p>}
+  <div class="news-category-tabs" role="tablist" aria-label="기사 분류" data-news-tabs data-pagefind-ignore hidden>
+    {Object.entries(newsFacetLabels).map(([key, [label]]) => (
+      <button type="button" id={`news.tab-${key}`} role="tab" data-news-facet={key}
+        aria-selected={key === 'region' ? 'true' : 'false'} aria-controls="news.edition-panel" tabindex={key === 'region' ? 0 : -1}>{label}</button>
+    ))}
+    <button type="button" id="news.tab-bookmarks" role="tab" data-news-facet="bookmarks" aria-selected="false" aria-controls="news.bookmarks-panel" tabindex="-1">보관함</button>
+  </div>
+  <div data-news-reading>
+    <div class="news-layout">
+      <aside class="news-side" data-news-side data-pagefind-ignore>
+        <p class="news-eyebrow" lang="en">{archive ? 'IN THIS ISSUE' : 'WORLD DESK'}</p>
+        <h3 id="news.category-title" data-news-category-title>권역별로 읽기</h3>
+        <div class="news-region-list" role="group" aria-labelledby="news.category-title" data-news-categories hidden>
+          <template data-news-category-template>
+            <button type="button" class="news-region-choice" aria-pressed="false">
+              <span class="news-region-symbol" aria-hidden="true"><NewsIcon name="globe" /></span><span></span><span></span>
+            </button>
+          </template>
+        </div>
+        <details class="news-side-section" data-news-toc-disclosure>
+          <summary>
+            {archive ? '이 호의 목차' : '이번 호 목차'}
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor"
+              stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m4 6 4 4 4-4" />
+            </svg>
+          </summary>
+          <ol class="news-toc">
+            {rows.map(({item, number}) => (
+              <li data-news-toc={item.id}><a href={`#${item.id}`}><span>{number}</span><span>{item.titleKo}</span></a></li>
+            ))}
+          </ol>
+        </details>
+      </aside>
+      <section class="news-main" aria-label="기사 목록">
+        <form class="news-filter" role="search" aria-label="이 호의 기사 검색" data-news-filter data-pagefind-ignore hidden>
+          <label class="news-query"><span>검색</span><input type="search" placeholder="제목, 원제, 기관, 주제" autocomplete="off" /></label>
+          <button type="reset" class="news-outline">초기화</button>
+        </form>
+        <p class="news-result" aria-live="polite" data-news-result data-pagefind-ignore>{items.length}건 / 전체 {items.length}건</p>
+        {archive ? (
+          <div class="news-items">
+            {rows.map(({item, number}) => <NewsArticle {item} issueId={issue.id} {number} archive />)}
+          </div>
+        ) : (
+          <>
+            {featuredRows.length > 0 && <section class="news-story-group news-featured" aria-labelledby="news.featured-title" data-news-story-group="featured">
+              <h3 id="news.featured-title">주요 뉴스</h3>
+              <p class="news-quiet news-group-empty" data-news-group-empty hidden>조건에 맞는 주요 뉴스가 없습니다.</p>
+              <div class="news-items">
+                {featuredRows.map(({item, number}) => <NewsArticle {item} issueId={issue.id} {number} archive={false} />)}
+              </div>
+            </section>}
+            <section class="news-story-group" aria-labelledby="news.all-title" data-news-story-group="other">
+              <h3 id="news.all-title">전체 뉴스</h3>
+              <p class="news-quiet news-group-empty" data-news-group-empty hidden={otherRows.length > 0}>조건에 맞는 다른 뉴스가 없습니다.</p>
+              <div class="news-items">
+                {otherRows.map(({item, number}) => <NewsArticle {item} issueId={issue.id} {number} archive={false} />)}
+              </div>
+            </section>
+          </>
+        )}
+      </section>
+    </div>
+  </div>
+  <section class="news-bookmarks-view" id="news.bookmarks-panel" role="tabpanel" aria-labelledby="news.tab-bookmarks" data-news-bookmarks-view data-pagefind-ignore hidden>
+    <h2>보관함</h2>
+    <p class="news-result" aria-live="polite" data-news-bookmark-status></p>
+    <div class="news-items" data-news-bookmarked-cards></div>
+    <ul class="news-bookmark-links" data-news-bookmark-links></ul>
+  </section>
+  <p class="news-alert" role="status" data-news-status hidden></p>
+</section>
+
+<script>
+  import { initNewsEdition } from '../../lib/client/news-edition';
+  document.querySelectorAll<HTMLElement>('[data-news-edition]').forEach(initNewsEdition);
+</script>

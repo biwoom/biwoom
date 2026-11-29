@@ -2,13 +2,17 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { readHomeHtmlCards, selectTodayArticles } from '../../scripts/lib/home-html-cards.mjs';
+import { readNewsEditions } from '../../scripts/lib/news.mjs';
 import { getHomeArticles } from '../lib/home-articles';
 import OLHero from '../components/home/OLHero.astro';
 import OLPreviewTabs from '../components/home/OLPreviewTabs.astro';
 import OLHomeTodayCarousel from '../components/home/OLHomeTodayCarousel.astro';
 import OLLatestUpdates from '../components/home/OLLatestUpdates.astro';
+import OLHomeFeaturedNews from '../components/home/OLHomeFeaturedNews.astro';
 
 const [articles, entries] = await Promise.all([getHomeArticles(), getCollection('article')]);
+const newsEditions = readNewsEditions();
+const newsCount = newsEditions.reduce((count, edition) => count + edition.items.length, 0);
 const cards = readHomeHtmlCards(entries.map(entry => entry.data));
 const today = selectTodayArticles(articles, cards, { fallback: false }).map(story => ({ story, card: cards.get(story.id) }));
 ---
@@ -18,12 +22,13 @@ const today = selectTodayArticles(articles, cards, { fallback: false }).map(stor
 >
   <main>
     <OLHero />
-    <OLPreviewTabs articleCount={articles.length} />
+    <OLPreviewTabs articleCount={articles.length} {newsCount} />
     {today.length > 0 &&
       <div class="ol-section ol-container">
         <OLHomeTodayCarousel slides={today} title="오늘의 이야기카드" label="LATEST · 최근 이야기카드" wide />
       </div>
     }
     <OLLatestUpdates />
+    {newsEditions[0] && <OLHomeFeaturedNews edition={newsEditions[0]} />}
   </main>
 </BaseLayout>
