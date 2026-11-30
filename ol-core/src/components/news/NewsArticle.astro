@@ -55,8 +55,8 @@ const bibliography = Object.entries(spec).length ? Object.entries(fields).flatMa
       </div>
       <h4 id={item.id} tabindex="-1" data-news-title><a href={`#${item.id}`}>{item.titleKo}</a></h4>
       <div class:list={['news-card-intro', { 'has-photo': item.image }]}>
-        <p class="news-summary" data-news-term>{item.summaryKo}</p>
         {item.image && <NewsPhoto image={item.image} />}
+        <p class="news-summary" data-news-term>{item.summaryKo}</p>
       </div>
       {schedule && <p class="news-special">{schedule}</p>}
       <p class="news-item-meta">{first.publisher} · {published} · 출처 {item.sources.length}건</p>
