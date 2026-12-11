@@ -2,7 +2,7 @@
 
 ## Project
 
-비움(BIWOOM)은 불교의 가르침을 읽고 사유하며, 그 지혜를 오늘의 삶에서 실천하도록 돕는다. 한 출가 수행자의 불교문헌 공부·연구·번역에서 시작한 독립 프로젝트로, 운영자 개인이 개발과 유지의 책임을 맡는다. 승가 공동체의 가르침과 돌봄, 불자들의 보시를 바탕으로 쌓은 공부와 수행의 성과를 누구나 읽고 활용할 수 있는 자료로 다시 나눈다. 운영자는 보시의 사용 목적에 맞는 범위에서 여유 재원의 일부를 연구·번역·콘텐츠 제작과 웹 운영에 사용한다. [운영 및 기여](content/pages/support.md)
+비움(BIWOOM)은 불교의 가르침을 읽고 사유하며, 그 지혜를 오늘의 삶에서 실천하도록 돕는다. 불교문헌의 연구와 번역을 나누는 독립 프로젝트로, 승가공동체의 가르침과 돌봄, 불자들의 보시에 힘입어 이어 온 성과를 누구나 읽고 활용할 수 있도록 공개한다. 운영자가 자료와 사이트 관리를 맡으며, 보시의 뜻과 사용 목적에 맞는 재원의 일부를 연구·번역·콘텐츠 제작과 웹 운영에 사용한다. [운영 및 기여](content/pages/support.md)
 
 - **개방성.** 공개 자료는 가입이나 기여 여부와 관계없이 누구나 읽을 수 있게 한다. 별도 조건이 없는 비움 자체 제작 자료에 CC0 1.0을 적용하고, 제3자의 권리와 자료별 표시를 존중한다. [CC0 안내](content/pages/cc0.md)
 - **자발성.** 읽고 실천하고 나누는 일도 참여다. 오류 제보, 자료 제공, 번역·검수, 창작·교육, 기술 협력을 각자의 여건에 따라 환영한다. 제안은 정확성, 프로젝트 방향, 이용 조건과 운영 여건을 살펴 검토한다. [문의 및 제안](content/pages/contact.md)
@@ -24,10 +24,10 @@ The Astro site serves Buddhist texts, translations, research, story articles, po
 - Define filesystem paths in `ol-core/scripts/lib/paths.mjs`, anchored to the module location rather than process.cwd(). Vault-relative keys use NFC Unicode and POSIX separators: use normalizeContentPath/relativeContentPath for keys and contentFile for physical source lookup. Normalize legacy registry keys/series/category paths and aliases without changing IDs, URLs, dates, hashes or redirects; reject conflicting normalized paths. Do not rename vault files or rewrite prose to fix normalization. Load Markdown using glob() with an absolute content base. Keep registry keys relative to the vault (text/..., story/..., blog/...); a physical vault move must not change IDs, URLs, dates or hashes.
 
 - `content/` is both the content source and the user's Obsidian vault.
-- Desktop and mobile primary navigation shows 경론 and 문학. The shared visibility settings in `ol-core/src/data/nav.ts` keep cards, news, media, ebook and blog series out of public navigation. BLOG opens the post list at `/blog/`. The public library names are 불교경론 and 불전문학, with `/text/` and `/story/` as their routes and `text` and `story` as their collection keys. The BLOG link remains a separate action. `pages` holds visitor-facing permanent documents.
+- Home and the TEXT/STORY/BLOG sections share the landing header and footer. Their desktop and mobile navigation lists 경론, 문학 and 블로그. The shared visibility settings in `ol-core/src/data/nav.ts` keep cards, news, media, ebook and blog series out of public navigation. BLOG opens the post list at `/blog/`. The public library names are 불교경론 and 불전문학, with `/text/` and `/story/` as their routes and `text` and `story` as their collection keys. The other sections retain the separate BLOG action. `pages` holds visitor-facing permanent documents.
 - The 이야기카드 catalog remains available at `/articles/`. Label the `/series/` navigation and index 이야기카드 시리즈. Keep `/stories/<id>/`, `/series/`, `/topics/`, `/tags/`, `/categories/` and `/saved/` working for existing links and bookmarks. Article sources use `content/article/` and their illustrations use `content/illustration/`. Publish articles with explicit `published: true`. Keep stable article IDs and the browser bookmark storage key. Share reading controls with the libraries. Use Noto Serif KR for article titles and prose. Preserve article metadata and publish only illustrations referenced by public articles.
-- Visitor documents under `content/pages/` use the site's default Pretendard Variable sans-serif type. The footer links 문의 및 제안 and 운영 및 기여 open `/pages/contact/` and `/pages/support/` respectively.
-- The home introduction uses three responsive cards linking to 불교경론, 불전문학 and 블로그. It includes the brand statement and recent public posts. The former preview tabs remain in source.
+- Visitor documents under `content/pages/` and the 기여 및 협력 page at `/partners/` share the landing header and footer. Visitor document prose uses Pretendard Variable. The footer links 문의 및 제안 and 운영 및 기여 open `/pages/contact/` and `/pages/support/` respectively.
+- 홈 디자인 기준은 인접 저장소의 `biwoom-docs/home-sample-design/biwoom-home-a-revised.html`이다. 경론·문학 입구와 번역 과정, 최근 공개 문헌, 프로젝트 운영일지, 운영 원칙을 표시한다. 문헌 목차 주소, 문서 수, 등록일, 운영일지 목록은 공개 원고에서 가져온다.
 - Optional story-card HTML lives directly in `content/article/html/`. Match one `<article class="story-card">` per file to an existing Markdown `id` with `data-article-id` and set `data-card-date` as YYYY-MM-DD. Use the shared card CSS and publish only the extracted card and assets linked to public articles. On /articles/, 오늘의 이야기 shows up to five eligible cards by card date, to the right of the hero introduction above 760px and below it at narrower widths. Rotate every five seconds only when multiple cards are available. Keep direct reader links, pause controls for multiple cards, and visible arrows that are disabled for a single card. Without eligible HTML, show the latest public article in the card menu. When enabled, the home page shows 오늘의 이야기카드 below the preview tabs using the same five-card selection and shared controls. Show two cards from 1024px up and one below it. Rotate by one card every five seconds when more cards exist than fit on screen. Keep previous and next arrows usable when two cards are visible and disable them for one card. Omit the home section without eligible HTML. Recommended stories use the configured public IDs in `content/article/index.md`. On `/articles/`, desktop list previews open below the navigation on the right. Below 1024px on `/articles/`, insert the preview across the grid after the selected card’s row and scroll the page so the panel starts 20% down the visible viewport. Other card catalogs use the bottom dialog. See [비움 이야기카드 설계 문서](.agents/context/biwoom-story-card-specification.md).
 - 세계불교뉴스는 `content/news/json/<호-ID>.json`의 주간 승인본을 빌드에서 읽는다. 초안과 검수 표지는 공개 저장소 밖에 둔다. `/news/`는 발행일 기준 최신호, `/news/archive/`는 최신호를 제외한 발행호 목록, `/news/<호-ID>/#<기사-ID>`는 영구 열람 주소다. 기사 순서는 승인된 `items` 배열을 따른다. 홈 뉴스가 활성화되면 최근 업데이트 아래에 최신호의 주요 기사 최대 세 건을 데스크톱 3열과 모바일 1열로 표시하고, 각 카드를 `/news/#<기사-ID>`로 연결한다. [주간호 추가·정정 절차](.agents/references/biwoom-content-management-manual.md#세계불교뉴스)
 - Keep the website story-card layout and text in HTML. Use WebP for new or replacement card illustrations, preserving the original assets and any transparency. Use complete card PNGs for sharing and distribution.
@@ -55,6 +55,7 @@ The Astro site serves Buddhist texts, translations, research, story articles, po
 - Derive hierarchy and order from folders/files. Parse numeric prefixes such as `001.Name`, hide the prefix in labels, and accept numeric-only filenames when an H1 supplies the title.
 - In STORY document display titles, hide compound chapter numbers such as `01-01-2` when the H1 or filename-derived title repeats the filename prefix. Keep explicit `title` overrides and source Markdown.
 - Korean author-facing folder and document names are allowed. Keep code filenames and route implementation files ASCII.
+- 경론·문학 문헌 폴더의 `index.md`에 원제(`originalTitle`), 원제 언어(`originalTitleLang`), 한 줄 서지(`bibliography`)와 소개(`description`)를 기록한다. 상세 서지는 문단·목록으로 작성한다. 서지 표와 수동 문헌 목차를 작성하지 않는다. [문헌 작성 예시](.agents/references/biwoom-content-management-manual.md#경론문학-문헌의-서지정보)
 - `index.md` is an optional work/series introduction. Do not require one to generate a library.
 - `_drafts`, `_templates`, dotfolders, and `.obsidian` must not appear in public content or search. `assets`/`_assets` are auxiliary files, not item cards.
 - Public menu documents are public by default; preserve explicit `published: false`. A nonpublic series intro hides its descendants.
@@ -102,6 +103,14 @@ The Astro site serves Buddhist texts, translations, research, story articles, po
 - Upload requests perform only the requested push. Do not automatically add work-log commits, wait for Pages, or inspect Actions unless explicitly requested.
 
 ## 수정 변경사항
+
+### 2026-12-11 — 비움의 운영 배경 표기
+
+- 공개 안내와 블로그에서 운영자의 개인 신분과 이력 공개를 피하고, 운영 배경은 승가공동체의 가르침과 돌봄, 불자들의 도움으로 설명한다.
+
+### 2026-12-11 — 홈 랜딩 디자인
+
+- 홈의 디자인 기준과 공개 문헌·운영일지의 데이터 연결을 기록했다.
 
 ### 2026-11-29 — 세계불교뉴스
 

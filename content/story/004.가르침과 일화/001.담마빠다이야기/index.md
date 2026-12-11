@@ -1,5 +1,9 @@
 ---
 title: 담마빠다이야기
+originalTitle: Dhammapada-aṭṭhakathā
+originalTitleLang: pi-Latn
+bibliography: 빨리어 주석서 한국어 번역 · 26품
+description: 『담마빠다』 게송이 설해진 인연과 그 뜻을 전하는 주석서를 한국어로 읽습니다.
 ---
 
 # 담마빠다이야기

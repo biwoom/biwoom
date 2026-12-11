@@ -168,7 +168,7 @@ body:has(.ol-text-reader) .ol-header { position: relative; top: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .ol-text-material-group summary::before { transition: none; } }
 @media print {
-  body:has(.ol-text-reader) :is(.ol-header,.ol-footer,.ol-text-document-head,.ol-text-parts,.ol-reader-toolbar,.ol-text-document-list,.ol-text-reader-rail,.ol-text-document-next,.ol-reader-toc:not([data-text-printing])) { display: none !important; }
+  body:has(.ol-text-reader) :is([data-archive-frame],.ol-header,.ol-footer,.ol-text-document-head,.ol-text-parts,.ol-reader-toolbar,.ol-text-document-list,.ol-text-reader-rail,.ol-text-document-next,.ol-reader-toc:not([data-text-printing])) { display: none !important; }
   .ol-text-reader .ol-text-workspace-grid { display: block; }
   .ol-text-reader .ol-text-reading-column { width: 100%; max-width: none; padding: 0; }
   .ol-text-reader .ol-prose { color: #000; }
@@ -195,8 +195,8 @@ body:has(.ol-text-reader) .ol-header { position: relative; top: auto; }
   .ol-text-reader .ol-text-list-label-compact { display: inline; }
 }
 
-/* Authored index.md prose follows per-material bibliography without extraction. */
-.ol-text-work-notes { border-top: 1px solid var(--ol-border); margin-top: 24px; padding-top: 24px; scroll-margin-top: 90px; }
-.ol-text-work-notes > h3 { font-size: 13px; margin: 0 0 18px; }
+/* The work introduction supplies its own headings. */
+.ol-text-work-notes { border-top: 1px solid var(--ol-border); margin-top: 32px; padding-top: 32px; scroll-margin-top: 90px; }
 .ol-text-bibliography .ol-text-work-notes .ol-prose { font-family: var(--ol-font-ui); font-size: 13px; line-height: 1.9; }
+.ol-text-work-notes .ol-prose > :is(h2, h3, h4, h5, h6):not(:first-child) { margin-block-start: 56px; }
 .ol-text-work-notes a { color: var(--ol-accent); overflow-wrap: anywhere; }

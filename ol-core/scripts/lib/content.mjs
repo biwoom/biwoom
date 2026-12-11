@@ -109,7 +109,8 @@ export function hash(body) {
 export function shortId(value) {
   return hash(value.normalize("NFC")).slice(0, 14);
 }
-export const inputFields = new Set(["title", "description", "tags", "date", "updated", "published", "license", "licenseUrl", "rightsHolder", "copyrightNotice", "lang", "thumbnailAsset", ...storyTagInputFields]);
+const workFields = ["originalTitle", "originalTitleLang", "bibliography"];
+export const inputFields = new Set([...workFields, "title", "description", "tags", "date", "updated", "published", "license", "licenseUrl", "rightsHolder", "copyrightNotice", "lang", "thumbnailAsset", ...storyTagInputFields]);
 export function validateInput(data) {
   if (storyTagInputFields.some(field => Object.hasOwn(data, field))) readStoryTags(data);
   for (const [key, value] of Object.entries(data)) {
@@ -304,6 +305,10 @@ export function normalize(relative, source, registry = readRegistry(), root = PR
   const parts = folderParts(relative);
   const series = registry.folders[parts.seriesPath];
   const intro = isIntroduction(relative);
+  if (workFields.some(field => Object.hasOwn(data, field)) &&
+      !(["text", "story"].includes(parts.collection) && relative === `${parts.seriesPath}/index.md`)) {
+    throw new Error("originalTitle, originalTitleLang and bibliography belong in a TEXT/STORY work index.md");
+  }
   const filename = path.basename(relative);
   const fileInfo = nameInfo(filename);
   const fallbackTitle = parts.collection === "blog" && intro ? nameInfo(path.basename(path.dirname(relative))).label : fileInfo.label;
@@ -315,17 +320,21 @@ export function normalize(relative, source, registry = readRegistry(), root = PR
   if (chapterPrefix && filename.startsWith(`${chapterPrefix[1]}-`)) {
     metadata.title = metadata.title.slice(chapterPrefix[0].length);
   }
+  const updated = data.updated ?? record.updated;
   const categoryKey = collectionKey(parts);
   const categoryMeta = categoryKey ? folderMetadata(categoryKey, root) : null;
   const seriesMeta = parts.collection === "blog" && parts.seriesPath !== "blog/standalone" ? folderMetadata(parts.seriesPath, root) : null;
   return {
     ...metadata,
+    originalTitle: data.originalTitle?.trim() || undefined,
+    originalTitleLang: data.originalTitleLang?.trim() || undefined,
+    bibliography: data.bibliography?.trim() || undefined,
     tags: data.tags ?? [],
     storyTags: parts.collection === "story" && !intro ? readStoryTags(data) : [],
     published:
       data.published !== false && !ignored(relative) && !series?.hidden && isPublicSource(relative, registry, root),
     date: new Date(data.date ?? record.date ?? "1970-01-01"),
-    updated: data.updated ? new Date(data.updated) : undefined,
+    updated: updated ? new Date(updated) : undefined,
     readingTime: Math.max(1, Math.ceil(body.length / 700)),
     url: record.url,
     source: relative,

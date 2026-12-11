@@ -87,6 +87,7 @@ export function initSearchModal() {
   const bodyToggle = filters.querySelector<HTMLButtonElement>('[data-search-body]')!;
   const results = overlay.querySelector<HTMLElement>('#ol-search-results')!;
   const trigger = document.getElementById('ol-search-trigger');
+  const suggestions = overlay.querySelector<HTMLElement>('[data-search-suggestions]');
   const loadCatalog = lazy(() => fetchJson<CatalogRecord[]>(overlay.dataset.searchCatalog!));
   const loadOriginals = lazy(() => fetchJson<OriginalDocument[]>(overlay.dataset.searchOriginals!));
   const loadPagefind = lazy(async () => {
@@ -229,6 +230,10 @@ export function initSearchModal() {
     cancelPending();
     const query = input.value.trim();
     filters.hidden = !query;
+    if (suggestions) {
+      suggestions.hidden = Boolean(query);
+      results.hidden = !query;
+    }
     results.innerHTML = `<div class="ol-search-empty" role="status">${query ? '검색 중…' : '검색어를 입력하세요'}</div>`;
     if (query) timer = setTimeout(() => startSearch(query, filter), delay);
   }
@@ -340,5 +345,6 @@ export function initSearchModal() {
     }
   });
   overlay.addEventListener('click', event => { if (event.target === overlay) close(); });
+  overlay.querySelector('[data-search-close]')?.addEventListener('click', close);
   trigger?.addEventListener('click', open);
 }

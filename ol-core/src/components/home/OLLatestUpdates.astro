@@ -1,53 +1,28 @@
 ---
-import { getCollection } from "astro:content";
-import { url } from "../../lib/url";
+import type { ArchivePost } from "../../lib/home-archive";
+import HomeArrow from "./HomeArrow.astro";
 
-const recentPosts = (await getCollection("blog", (e) => e.data.published && e.data.kind === "document"))
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
-  .slice(0, 3);
-
-function formatDate(date: Date): string {
-  return date
-    .toLocaleDateString("ko-KR", {
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-    })
-    .replace(/\. /g, ".")
-    .replace(/\.$/, "");
-}
+interface Props { posts: ArchivePost[] }
+const { posts } = Astro.props;
 ---
 
-<section class="ol-section">
-  <div class="ol-container">
-    <div class="ol-row ol-latest-head">
-      <div>
-        <span class="ol-section-label">LATEST · 최근 소식</span>
-        <h2 class="ol-latest-title ol-kr">최근 업데이트</h2>
-      </div>
-      <div class="ol-spacer"></div>
-      <a href={url("/blog")} class="ol-btn ol-btn-ghost ol-btn-sm">
-        전체 보기 →
-      </a>
+<section>
+  <div class="section-heading">
+    <div>
+      <div class="kicker">03 / JOURNAL</div>
+      <h2>프로젝트 운영일지</h2>
+      <p>최근 공개 포스트</p>
     </div>
-
-    {recentPosts.length > 0 ? (
-      <div class="ol-grid-3">
-        {recentPosts.map((post) => (
-          <a href={url(post.data.url)} class="ol-card ol-card-tight ol-latest-card">
-            <span class="ol-meta-label">
-              {formatDate(post.data.date)}
-              {post.data.category ? ` · ${post.data.category}` : ""}
-            </span>
-            <h4 class="ol-latest-card-title ol-kr">{post.data.title}</h4>
-            {post.data.description && (
-              <p class="ol-latest-card-copy ol-kr">{post.data.description}</p>
-            )}
-          </a>
-        ))}
-      </div>
-    ) : (
-      <p>아직 공개된 글이 없습니다.</p>
-    )}
+    <a href="/blog/">전체 글 <HomeArrow /></a>
   </div>
+  {posts.map(post => <article class="journal">
+    <div>
+      <div class="kicker">BLOG{post.category && ` / ${post.category}`}</div>
+      <h3><a href={post.url}>{post.title}</a></h3>
+      {post.description && <p>{post.description}</p>}
+      <div class="meta"><time datetime={post.day}>{post.day.replaceAll("-", ".")}</time>{post.category && <><span>·</span><span>{post.category}</span></>}</div>
+    </div>
+    <a class="journal-arrow" href={post.url} aria-label="블로그 글 읽기"><HomeArrow diagonal /></a>
+  </article>)}
+  {!posts.length && <p>아직 공개된 글이 없습니다.</p>}
 </section>

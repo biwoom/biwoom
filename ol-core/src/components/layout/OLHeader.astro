@@ -274,19 +274,4 @@ function isActive(href: string): boolean {
       scrollHeader.removeAttribute('data-scroll-hidden');
     });
   }
-
-  const btn = document.getElementById("ol-theme-toggle");
-  btn?.setAttribute("aria-pressed", String(document.documentElement.classList.contains("dark")));
-  btn?.addEventListener("click", () => {
-    const root = document.documentElement;
-    root.classList.add("theme-switching");
-    const isDark = root.classList.toggle("dark");
-    btn.setAttribute("aria-pressed", String(isDark));
-    try { localStorage.setItem("ol-theme", isDark ? "dark" : "light"); } catch { /* Keep the theme for this page. */ }
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        root.classList.remove("theme-switching");
-      });
-    });
-  });
 </script>

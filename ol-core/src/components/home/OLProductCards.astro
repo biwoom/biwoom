@@ -1,89 +1,81 @@
 ---
-import { getDocuments } from "../../lib/library";
-import { getCollection } from "astro:content";
-import { url } from "../../lib/url";
-import { LIBRARY_LABELS } from "../../lib/site-config";
-const counts = await Promise.all([
-  getDocuments("text").then(entries => entries.filter(entry => entry.data.kind !== "series").length),
-  getDocuments("story").then(entries => entries.filter(entry => entry.data.kind !== "series").length),
-  getCollection("blog", (e) => e.data.published && e.data.kind === "document").then(entries => entries.length),
-]);
-const cards = [
-  { section: "text", name: LIBRARY_LABELS.text, href: "/text/", description: "경전과 논서의 원문, 한국어 번역과 연구" },
-  { section: "story", name: LIBRARY_LABELS.story, href: "/story/", description: "붓다와 고승의 전기, 본생담과 설화, 순례기와 게송" },
-  {
-    name: "블로그",
-    href: "/blog/",
-    description: "사유의 길에 작은 틈을 내고, 일상의 여백을 모읍니다.",
-  },
-];
+import HomeArrow from "./HomeArrow.astro";
+interface Props { textCount: number; storyCount: number }
+const { textCount, storyCount } = Astro.props;
 ---
 
-<section class="ol-section">
-  <div class="ol-container">
-    <div class="ol-section-head">
-      <span class="ol-section-label">READ · BIWOOM</span>
-      <h2 class="ol-kr">비움이 만드는 불교콘텐츠</h2>
-      <p>자료를 다시 이용할 때는 <a href={url('/pages/cc0/')}>공개 자료의 이용 조건</a>을 확인해 주세요.</p>
-    </div>
-    <div class="ol-grid-3">
-      {cards.map((card, i) => (
-        <a href={url(card.href)} class="ol-product-card" data-library-section={card.section}>
-          <h3>{card.name}</h3>
-          <p class="ol-kr">{card.description}</p>
-          <div class="ol-product-foot">
-            <span class="ol-meta-badge">
-              {counts[i]}개 자료
-            </span>
-            <span aria-hidden="true">→</span>
-          </div>
-        </a>
-      ))}
+<section class="wrap section collections" id="collections">
+  <div class="section-heading">
+    <div>
+      <div class="kicker">01 / COLLECTIONS</div>
+      <h2>읽기와 연구의 길</h2>
+      <p>경론 · 문학 · 번역과 연구 과정</p>
     </div>
   </div>
+  <div class="channels">
+    <a class="channel text" href="/text/">
+      <div class="channel-top">
+        <span class="kicker">01 / TEXT</span>
+        <HomeArrow diagonal />
+      </div>
+      <div>
+        <h2>불교경론</h2>
+        <p>경전과 논서의 원문, 한국어 번역과 연구</p>
+      </div>
+      <div class="channel-bottom">
+        <span>
+          <b>{textCount}</b>
+          개 문서
+        </span>
+        <span>
+          들어가기
+          <HomeArrow />
+        </span>
+      </div>
+    </a>
+    <a class="channel story" href="/story/">
+      <div class="channel-top">
+        <span class="kicker">02 / STORY</span>
+        <HomeArrow diagonal />
+      </div>
+      <div>
+        <h2>불전문학</h2>
+        <p>붓다와 고승의 전기, 게송과 이야기의 전승</p>
+      </div>
+      <div class="channel-bottom">
+        <span>
+          <b>{storyCount}</b>
+          개 문서
+        </span>
+        <span>
+          들어가기
+          <HomeArrow />
+        </span>
+      </div>
+    </a>
+    <section class="method">
+      <div class="kicker">HOW WE WORK</div>
+      <h2>한 편의 번역이 나오기까지</h2>
+      <div class="method-row">
+        <span>01</span>
+        <b>원전과 판본</b>
+        <p>출처 확인</p>
+      </div>
+      <div class="method-row">
+        <span>02</span>
+        <b>번역과 대조</b>
+        <p>한국어 · 원문</p>
+      </div>
+      <div class="method-row">
+        <span>03</span>
+        <b>연구와 교정</b>
+        <p>각주 · 검토</p>
+      </div>
+      <div class="method-row">
+        <span>04</span>
+        <b>공개와 나눔</b>
+        <p>열람 · 이용 조건</p>
+      </div>
+    </section>
+  </div>
 </section>
-
-<style>
-.ol-product-card {
-  border: 1px solid var(--ol-border);
-  border-radius: var(--ol-r);
-  padding: clamp(16px, 2vw, 20px);
-  text-decoration: none;
-  color: inherit;
-  display: flex;
-  flex-direction: column;
-}
-.ol-product-card:not([data-library-section]) {
-  background-color: var(--ol-surface);
-}
-.ol-product-card:is(:hover, :focus-visible) {
-  border-color: var(--ol-accent-border);
-}
-.ol-product-card h3 {
-  font-size: 22px;
-  margin: 0;
-  letter-spacing: -0.025em;
-  font-weight: 700;
-}
-.ol-product-card p {
-  margin: 6px 0 0;
-  color: var(--ol-muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-.ol-product-foot {
-  margin-top: auto;
-  padding-top: 12px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: var(--ol-ink-2);
-  font-size: 13px;
-}
-.ol-product-card[data-library-section="text"] {
-  --ol-accent: var(--ol-accent-text);
-}
-.ol-product-card[data-library-section="story"] {
-  --ol-accent: var(--ol-accent-story);
-}
-</style>

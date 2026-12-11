@@ -26,6 +26,7 @@ import {
 export function prepare(root = PROJECT_ROOT) {
   const registry = readRegistry(root),
     base = projectPaths(root).content;
+  const today = publicationDay();
   registry.aliases ??= {};
   for (const [alias, target] of Object.entries(registry.aliases)) if (alias === target) delete registry.aliases[alias];
   for (const alias of Object.keys(registry.aliases)) resolveAlias(alias, registry);
@@ -131,14 +132,18 @@ export function prepare(root = PROJECT_ROOT) {
     }
     record.seriesKey = info.seriesPath;
     if (info.collection === "blog" && info.category) record.categoryKey = `${info.seriesPath}/${info.category}`;
-    record.hash = digest;
+    const revisedLibraryFile = record.date && record.hash && record.hash !== digest &&
+      ["text", "story"].includes(info.collection) && markdownPattern.test(p) && !isLibraryCategoryIntroduction(relative);
     if (
-      !record.date &&
+      (!record.date || revisedLibraryFile) &&
       data.published !== false &&
       !registry.folders[info.seriesPath]?.hidden &&
       isPublicSource(relative, registry, root)
-    )
-      record.date = publicationDay();
+    ) {
+      if (record.date) record.updated = today;
+      else record.date = today;
+    }
+    record.hash = digest;
   }
   // Empty public series/categories are authorable even before their first post.
   for (const series of blogFolders(root)) {

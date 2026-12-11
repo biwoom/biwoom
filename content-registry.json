@@ -26,7 +26,7 @@
       "id": "pages-53dfbb7cee6fb5",
       "url": "/pages/brand/",
       "date": "2026-10-30",
-      "hash": "42d764ac98a85890428a193bb176abc058a0b48809ed307b454e61a935c980b7",
+      "hash": "a8e6ce783dfa05f43bdb5364474c37ff2e4fbd883434c7c7e9490b3fdf4a46c6",
       "seriesKey": "pages/standalone"
     },
     "text/980.참고자료/001.불교 참고 노트/001.자료/연기.md": {
@@ -2415,7 +2415,8 @@
       "url": "/text/library/d82f6271da4518/",
       "date": "2026-11-13",
       "seriesKey": "text/001.중관부/001.삼론현의",
-      "hash": "9d0e6ac90df6ad72052972499de94c8df4a8f4bce92ad6e13f1da5b3d5db64c8"
+      "hash": "24a92c508e02516e2b25de1312bad61a05ab745863435c5d15156badfb727c93",
+      "updated": "2026-12-11"
     },
     "text/001.중관부/002.대승현론/01.이제의/001.대의를 제시함.md": {
       "id": "text-7704537f117a53",
@@ -2793,7 +2794,8 @@
       "url": "/text/library/57e84aa08ef835/",
       "date": "2026-10-30",
       "seriesKey": "text/001.중관부/002.대승현론",
-      "hash": "74a403162d18f030f4a6eed5c36eff44f427a890b18f7af7b35ce0b92da673e6"
+      "hash": "c50838051d022abae191e38d0fe4396b101d9f3a9814e31d4700987bd47a8a93",
+      "updated": "2026-12-11"
     },
     "story/001.붓다전기/001.마하붓다왐사/01.서문/01-01-예경과 저술의 서원.md": {
       "id": "story-dcd8b46b83cb40",
@@ -3500,7 +3502,8 @@
       "url": "/story/library/0e519513f4c7c9/",
       "date": "2026-11-12",
       "seriesKey": "story/001.붓다전기/001.마하붓다왐사",
-      "hash": "747e22ddd54ebe26ad6959e1b16c8e69cf1bd6cf5110c9351e53fefb3f8e8907"
+      "hash": "ea6252e0e0f5e474f5d9cb15ac447dd4b0299e6d370859753ef37578dfbcbd08",
+      "updated": "2026-12-11"
     },
     "story/004.가르침과 일화/001.담마빠다이야기/01.쌍의 품(Yamakavaggo)/01-00-서문.md": {
       "id": "story-7e6738e18ac954",
@@ -6125,7 +6128,8 @@
       "url": "/story/library/2e523ea50c1cac/",
       "date": "2026-11-25",
       "seriesKey": "story/004.가르침과 일화/001.담마빠다이야기",
-      "hash": "88d76711078a86811e228d2b12a4c7c01975e5d3f535ccf79e6158b07951516f"
+      "hash": "bec626dc83913954d3ba8e9dd5031175909781cb5ac6e79d2e41ecb6873d2896",
+      "updated": "2026-12-11"
     },
     "story/001.붓다전기/001.마하붓다왐사/07.비구 전기/07-35-마하 깝삐나 장로.md": {
       "id": "story-d85bc9cf1cbca0",
@@ -7120,7 +7124,7 @@
       "url": "/pages/support/",
       "date": "2026-11-08",
       "seriesKey": "pages/standalone",
-      "hash": "d01f0619a500912ed0dcc925955534ea6b4889987fea90f78223732910e177e2"
+      "hash": "cf0aa9630eeedb73c2844777727e8ff03265f51e25abf391477136b3c5a55b27"
     },
     "pages/cc0.md": {
       "id": "pages-a439d4fc8acf85",
@@ -7134,7 +7138,7 @@
       "url": "/pages/contact/",
       "date": "2026-11-28",
       "seriesKey": "pages/standalone",
-      "hash": "2648b17cb9eff3cce1fe8adc51ad0cb14b58f87ed98363797d8208dd6f3b315f"
+      "hash": "1ccdc5f3366f13c06c24516d5005ce5a05f93ae7a253e1b977e34847f1c65c26"
     },
     "blog/005.비움제작일지/006.일지/비움의 안내 페이지를 새롭게 정리했습니다.md": {
       "id": "blog-68b92d3826ef76",
@@ -7150,7 +7154,7 @@
       "date": "2026-12-11",
       "seriesKey": "blog/005.비움제작일지",
       "categoryKey": "blog/005.비움제작일지/005.비움",
-      "hash": "1511192777bdde95b562936a80fbb9c8a755c146da15293dd0ae0cb934d14b8a"
+      "hash": "665774baf3bbd9a3c056c2c8af8d87f729fa0a99a337152da0d28949505b2cc2"
     }
   },
   "folders": {

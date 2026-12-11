@@ -13,6 +13,7 @@ import {
   normalize,
   folderParts,
   mediaEntries,
+  publicationDay,
 } from "./lib/content.mjs";
 import { prepare } from "./prepare-content.mjs";
 import { validate } from "./check-content.mjs";
@@ -48,6 +49,53 @@ test("content metadata keeps registration and optional update dates separate", (
   assert.equal(data.date.toISOString(), "2026-11-13T00:00:00.000Z");
   assert.equal(data.updated.toISOString(), "2026-12-11T00:00:00.000Z");
   assert.throws(() => normalize(rel, revised.replace("2026-12-11", "unknown"), registry, root), /invalid updated/);
+}));
+test("published library edits record a revision once and keep the registration date", () => fixture(root => {
+  const intro = "text/001.중관부/001.대승현론/index.md";
+  write(root, intro, "# 문헌 소개");
+  write(root, rel, "# 첫글");
+  const initial = prepare(root);
+  for (const file of [intro, rel]) assert.equal(initial.files[file].updated, undefined);
+
+  // A checkout or a filesystem touch is not an editorial change.
+  fs.utimesSync(path.join(root, "content", rel), new Date(), new Date());
+  assert.deepEqual(prepare(root), initial);
+  for (const file of [intro, rel]) {
+    const source = file === intro ? "# 새 문헌 소개" : "# 첫글\n\n본문 보충";
+    write(root, file, source);
+    const registry = prepare(root);
+    const record = registry.files[file];
+    assert.equal(record.date, initial.files[file].date);
+    assert.equal(record.updated, publicationDay());
+    assert.equal(publicationDay(normalize(file, source, registry, root).updated), record.updated);
+    // A later build with the same content keeps the stored revision day.
+    record.updated = "2026-11-25";
+    fs.writeFileSync(path.join(root, "content-registry.json"), JSON.stringify(registry));
+    assert.equal(prepare(root).files[file].updated, "2026-11-25");
+  }
+}));
+test("work indexes supply independent optional bibliography fields without changing document identity", () => fixture(root => {
+  for (const section of ["text", "story"]) {
+    const work = `${section}/001.분류/001.새문헌`;
+    const index = `${work}/index.md`;
+    const doc = `${work}/01.번역/001.첫글.md`;
+    write(root, doc, "# 첫글");
+    const source = "---\noriginalTitle: 書名\noriginalTitleLang: zh-Hant\nbibliography: 전2권\ndescription: 새 소개\n---\n# 새문헌";
+    write(root, index, source);
+    const registry = prepare(root);
+    const read = text => normalize(index, text, registry, root);
+    const data = read(source);
+    assert.deepEqual([data.originalTitle, data.originalTitleLang, data.bibliography, data.description],
+      ["書名", "zh-Hant", "전2권", "새 소개"]);
+    assert.equal(read("---\nbibliography: 새 판본\n---\n# 새문헌").bibliography, "새 판본");
+    const legacy = read("# 새문헌\n\n기존 소개");
+    assert.equal(legacy.originalTitle, undefined);
+    assert.equal(legacy.bibliography, undefined);
+    assert.equal(legacy.description, "기존 소개");
+    assert.equal(legacy.url, data.url);
+    assert.throws(() => normalize(doc, source, registry, root), /work index.md/);
+    assert.throws(() => read(source.replace("전2권", "[1, 2]")), /bibliography must be a string/);
+  }
 }));
 test("HTML cards follow their own date, require a public article and extract only the marked content", () =>
   fixture(root => {

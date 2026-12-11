@@ -12,6 +12,9 @@ import { storyTagTypes } from "../scripts/lib/story-tags.mjs";
 const schema = z.object({
   title: z.string().min(1),
   description: z.string(),
+  originalTitle: z.string().optional(),
+  originalTitleLang: z.string().optional(),
+  bibliography: z.string().optional(),
   tags: z.array(z.string().trim().min(1).refine((tag) => !tag.includes("/"), "Use plain tag names without prefixes"))
     .transform((tags) => [...new Set(tags)]),
   storyTags: z.array(z.object({

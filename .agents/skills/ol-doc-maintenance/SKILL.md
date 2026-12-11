@@ -15,7 +15,7 @@ description: Maintain BIWOOM manuals, brand documents, AGENTS.md, README.md, and
    - Codex local workflow: `.agents/skills/{name}/SKILL.md`.
    - Codex execution setting: `.codex/config.toml` or `.codex/rules/*.rules`.
 2. Read the current version before editing.
-3. For project descriptions, read the relevant public source in Document Placement. Use the operations guide for the ordained practitioner's independent stewardship, the role of the monastic community and lay donors, and open, voluntary and responsible participation. Use the brand definition for editorial purpose. Verify implemented service scope against the integration decision, `.agents/context/current-state.md`, and the code. Use BIWOOM (비움) as the site name.
+3. For project descriptions, read the relevant public source in Document Placement. Use the operations guide for the project's independent operation, the support of the monastic community (승가공동체) and lay donors, and open, voluntary and responsible participation. Describe the operator only by their role in public guidance. Use the brand definition for editorial purpose. Verify implemented service scope against the integration decision, `.agents/context/current-state.md`, and the code. Use BIWOOM (비움) as the site name.
 4. Keep internal operating manuals under `.agents/references/` when they are for Codex or maintainers rather than public visitors.
 5. Public manuals may omit YAML and use an H1 title. Keep any optional frontmatter within the current allowed input fields; preserve existing descriptions and rights exceptions.
 
@@ -70,6 +70,10 @@ rg "ol-home|/biwoom|base:" astro.config.mjs ol-core/public ol-core/src README.md
 ```
 
 ## 수정 변경사항
+
+### 2026-12-11 — 운영 배경 표기
+
+- 비움 안내 문서에서 승가공동체와 불자들의 도움을 설명하고 운영자의 신분 공개를 피한다.
 
 ### 2026-11-28 — 문서 변경의 검증 범위
 

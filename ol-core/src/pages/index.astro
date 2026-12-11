@@ -1,4 +1,6 @@
 ---
+import { getArchiveWorks, getArchivePosts } from '../lib/home-archive';
+import '../styles/pages/home-archive.css';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { readHomeHtmlCards, selectTodayArticles } from '../../scripts/lib/home-html-cards.mjs';
@@ -18,24 +20,31 @@ async function getTodayStories() {
   const cards = readHomeHtmlCards(entries.map(entry => entry.data));
   return selectTodayArticles(articles, cards, { fallback: false }).map(story => ({ story, card: cards.get(story.id) }));
 }
+const [{ works, counts }, posts] = await Promise.all([getArchiveWorks(), getArchivePosts()]);
+const searchSuggestions = [
+  ...works.map(work => ({ title: work.title, url: work.url, context: [work.kind, work.category].filter(Boolean).join(" · ") })),
+  ...posts.map(post => ({ title: post.title, url: post.url, context: ["블로그", post.category].filter(Boolean).join(" · ") })),
+];
 const today = sharedMenuVisibility.cards ? await getTodayStories() : [];
 const latestIssue = sharedMenuVisibility.news ? readNewsEditions()[0] : undefined;
 ---
 
-<BaseLayout
-  pagefindBody={false}
->
-  <main>
-    <OLHero />
-    <OLProductCards />
-    <OLRecentLibraryDocuments />
-    <OLManifest />
-    {today.length > 0 &&
-      <div class="ol-section ol-container">
-        <OLHomeTodayCarousel slides={today} title="오늘의 이야기카드" label="LATEST · 최근 이야기카드" wide />
+<BaseLayout {searchSuggestions} pagefindBody={false}>
+  <div class="archive-home">
+    <main>
+      <OLHero />
+      <OLProductCards textCount={counts.text} storyCount={counts.story} />
+      <OLRecentLibraryDocuments {works} />
+      <div class="wrap bottom">
+        <OLLatestUpdates {posts} />
+        <OLManifest />
       </div>
-    }
-    <OLLatestUpdates />
-    {latestIssue && <OLHomeFeaturedNews edition={latestIssue} />}
-  </main>
+      {today.length > 0 &&
+        <div class="ol-section ol-container">
+          <OLHomeTodayCarousel slides={today} title="오늘의 이야기카드" label="LATEST · 최근 이야기카드" wide />
+        </div>
+      }
+      {latestIssue && <OLHomeFeaturedNews edition={latestIssue} />}
+    </main>
+  </div>
 </BaseLayout>

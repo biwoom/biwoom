@@ -5,13 +5,13 @@ description: Create or revise BIWOOM Markdown and assets in the Obsidian vault u
 
 # BIWOOM Content Authoring
 
-Latest update: 2026-11-28.
+Latest update: 2026-12-11.
 
 BIWOOM is published from `biwoom/biwoom.github.io` at `https://biwoom.github.io/`. Use vault-relative Markdown links in authoring. The registry keeps root routes.
 
 ## Editorial purpose
 
-- 비움은 한 출가 수행자의 공부와 번역을 승가 공동체의 돌봄과 불자들의 보시에 힘입어 이어 가며, 그 성과를 누구나 읽고 사유하고 실천할 수 있는 자료로 나누는 독립 프로젝트다. 프로젝트의 배경과 책임 주체를 설명할 때 [운영 및 기여](../../../content/pages/support.md)를 기준으로 삼는다.
+- 비움은 승가공동체의 가르침과 돌봄, 불자들의 보시에 힘입어 이어 온 연구와 번역을 공개하는 독립 프로젝트다. 안내와 블로그에서 운영자의 개인 신분과 이력 공개를 피한다. 운영 배경을 설명할 때 [운영 및 기여](../../../content/pages/support.md)를 기준으로 삼는다.
 - 독자가 원문과 맥락을 찾아볼 수 있게 확인한 판본과 위치를 남긴다. 전승이나 해석이 여럿이면 그 차이를 밝히고, 번역·해설·각색의 성격을 구분한다. 처음 읽는 사람도 이해할 수 있는 문장을 쓰며 기존 자료의 오류와 깨진 출전 링크도 돌본다. [비움 소개](../../../content/pages/brand.md)
 - 별도 이용 조건이 없는 비움 자체 제작 자료에 CC0 1.0을 적용한다. 외부에서 받은 문헌과 번역·삽화는 공개 전에 출처와 재배포 조건을 확인하고 자료별 권리 표시를 보존한다. [CC0 안내](../../../content/pages/cc0.md)
 
@@ -44,6 +44,10 @@ For STORY bodies, use optional `personTags`, `placeTags`, and `topicTags` for ca
 - When changing card links or metadata, use `npm run check:content`. When changing card selection, rendered placement, or which assets are published, verify the affected home and card-menu output and article links in a fresh build. Use `npm run check:built` for changes that affect shared generated output.
 
 ## 수정 변경사항
+
+### 2026-12-11 — 운영 배경 표기
+
+- 공개 안내와 블로그의 운영 배경은 승가공동체와 불자들의 도움을 중심으로 설명한다.
 
 ### 2026-11-28 — 변경 영향별 검증
 

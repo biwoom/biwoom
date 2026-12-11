@@ -1,32 +1,71 @@
 ---
-import { url } from '../../lib/url';
+import HomeArrow from "./HomeArrow.astro";
 ---
-<section class="ol-hero ol-grid-bg ol-grid-bg--home">
-  <div class="ol-container">
-    <span class="ol-section-label">BIWOOM · 열린 불교 콘텐츠</span>
-    <h1 class="ol-kr">
-      <em>열린 불교 콘텐츠 </em><br>
-    </h1>
-    <p class="ol-lead ol-kr">
-      비움은 불교경론, 불전문학, 블로그을 통해 불교의 지혜를 읽고 사유하며 삶에서 실천하는 길을 함께 찾습니다.
-    </p>
-    <div class="ol-hero-actions">
-      <a href={url('/text')} class="ol-btn ol-btn-accent">
-        불교경론 보기
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
-        </svg>
-      </a>
-      <a href={url('/story')} class="ol-btn ol-btn-outline">불전문학 보기
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
-        </svg>
-      </a>
-      <a href={url('/blog')} class="ol-btn ol-btn-outline">블로그 보기
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
-        </svg>
-      </a>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="kicker">BIWOOM / INDEPENDENT BUDDHIST PROJECT</div>
+      <div class="hero-wordmark">
+        <h1 class="bio-word" lang="ko">비움<span class="bio-dot">.</span></h1>
+        <p class="bio-english" lang="en">B I W O O M</p>
+      </div>
+      <p class="lead">
+        열린 불교 서재. 불교경론, 불전문학을 통해 불교의 지혜를 읽고 사유하며 붓다의 지혜를 오늘의 삶으로
+        이어갑니다.
+      </p>
+      <div class="hero-actions">
+        <a class="button-link" href="#collections">
+          문헌 둘러보기
+          <HomeArrow />
+        </a>
+        <a class="text-link" href="/pages/brand/">
+          비움 소개
+          <HomeArrow diagonal />
+        </a>
+      </div>
+    </div>
+    <div class="hero-aside">
+      <div class="diagram-note">
+        <span>FIG. 01</span>
+        <span>읽음 · 사유 · 실천</span>
+      </div>
+      <svg
+        class="orbit"
+        viewBox="0 0 500 350"
+        fill="none"
+        role="img"
+        aria-label="읽음과 사유와 실천의 관계를 표현한 추상 도형"
+      >
+        <defs>
+          <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+            <circle cx="1.2" cy="1.2" r=".7" fill="currentColor" opacity=".18" />
+          </pattern>
+        </defs>
+        <rect x="0" y="0" width="500" height="350" fill="url(#dots)" />
+        <g stroke="currentColor" opacity=".3">
+          <circle cx="250" cy="175" r="145" />
+          <circle cx="250" cy="175" r="106" />
+          <circle cx="250" cy="175" r="66" />
+          <ellipse cx="250" cy="175" rx="145" ry="58" transform="rotate(-36 250 175)" />
+          <ellipse cx="250" cy="175" rx="145" ry="58" transform="rotate(36 250 175)" />
+          <path d="M35 175H465M250 10V340" stroke-dasharray="3 5" />
+        </g>
+        <circle cx="250" cy="175" r="9" fill="currentColor" />
+        <circle cx="132.7" cy="90" r="6" fill="#f0b100" />
+        <circle cx="367.3" cy="90" r="6" fill="#7ccf00" />
+        <circle cx="250" cy="320" r="6" fill="#00d3f3" />
+        <g fill="currentColor" font-size="12" font-family="system-ui,sans-serif">
+          <text x="67" y="78">READ</text>
+          <text x="384" y="78">REFLECT</text>
+          <text x="265" y="326">PRACTICE</text>
+          <text x="268" y="166" font-size="10" opacity=".65">BIWOOM</text>
+        </g>
+      </svg>
+      <div class="diagram-note">
+        <span>OPEN BUDDHIST KNOWLEDGE</span>
+        <span>BIWOOM</span>
+      </div>
     </div>
   </div>
 </section>

@@ -11,5 +11,9 @@ const hasIntro = !!intro.replace(/<[^>]*>/g, "").trim();
     {series.category && <><dt>분류</dt><dd>{series.category}</dd></>}
     <dt>공개 자료</dt><dd>{series.count}개</dd>
   </dl>
-  {hasIntro && <section class="ol-text-work-notes" id="text-intro"><h3>서지정보</h3><Fragment set:html={intro} /></section>}
+  {hasIntro && (
+    <section class="ol-text-work-notes" id="text-intro">
+      <Fragment set:html={intro} />
+    </section>
+  )}
 </aside>

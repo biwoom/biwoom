@@ -1,11 +1,15 @@
 ---
 import { searchPaths, searchSections, searchSectionLabels } from '../../lib/search.mjs';
 import { url } from '../../lib/url';
+
+export interface SearchSuggestion { title: string; url: string; context: string }
+interface Props { suggestions?: SearchSuggestion[] }
+const { suggestions } = Astro.props;
 ---
 
 <!-- 오버레이 -->
 <div
-  class="ol-search-overlay"
+  class:list={["ol-search-overlay", { "archive-search": suggestions }]}
   id="ol-search-overlay"
   hidden
   inert
@@ -21,6 +25,10 @@ import { url } from '../../lib/url';
     aria-modal="true"
     aria-label="검색"
   >
+    {suggestions && <>
+      <div class="search-top"><h2>자료 검색</h2><button type="button" class="close" data-search-close>닫기</button></div>
+      <label for="ol-search-input" class="kicker">제목 · 원제 · 분야</label>
+    </>}
     <!-- 검색 입력 -->
     <div class="ol-search-input-wrap">
       <svg
@@ -40,7 +48,7 @@ import { url } from '../../lib/url';
         class="ol-search-input"
         type="text"
         aria-label="검색어"
-        placeholder="검색어 입력..."
+        placeholder={suggestions ? "예: 중관, 담마빠다, 번역" : "검색어 입력..."}
         autocomplete="off"
       />
       <kbd class="ol-search-kbd">ESC</kbd>
@@ -58,6 +66,12 @@ import { url } from '../../lib/url';
       ))}
     </div>
 
+    {suggestions && <div data-search-suggestions>
+      <p class="search-caption">홈에 소개된 공개 자료입니다. 검색어를 입력하면 비움 전체 자료를 검색합니다.</p>
+      <ul class="search-results">
+        {suggestions.map(item => <li><a href={item.url}><small>{item.context}</small><strong>{item.title}</strong></a></li>)}
+      </ul>
+    </div>}
     <!-- 결과 영역 -->
     <div class="ol-search-results" id="ol-search-results">
       <div class="ol-search-empty" role="status">검색어를 입력하세요</div>

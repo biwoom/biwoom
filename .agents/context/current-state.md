@@ -4,16 +4,16 @@ Last updated: 2026-12-11
 
 ## Brand and Deployment
 
-- 비움은 한 출가 수행자의 연구·번역에서 시작한 독립 프로젝트다. 운영자 개인이 책임을 맡으며, 승가 공동체의 가르침과 돌봄, 불자들의 보시에 기대어 이어 온 공부와 수행의 성과를 공개 자료로 되돌려 나눈다. 개방성·자발성·책임성을 운영 원칙으로 삼는다. [운영 및 기여](../../content/pages/support.md)
+- 비움은 승가공동체의 가르침과 돌봄, 불자들의 보시에 힘입어 이어 온 불교문헌 연구와 번역을 공개하는 독립 프로젝트다. 운영자가 자료와 사이트 관리를 맡는다. 개방성·자발성·책임성을 운영 원칙으로 삼는다. [운영 및 기여](../../content/pages/support.md)
 - 독자가 출처와 맥락을 확인하면서 자료를 쉽게 찾아 읽고 가르침을 삶에 연결할 수 있게 한다. 기존 자료의 정확성, 웹 접근성, 안정적인 공개와 자료 보존을 새 콘텐츠와 함께 돌본다. 오류·권리 문제 제보와 자료 제공, 창작·기술 협력은 [문의 및 제안](../../content/pages/contact.md)에서 받는다. [비움 소개](../../content/pages/brand.md)
 - BIWOOM (비움) is the single site for Buddhist texts, translations, research, story articles, posts, media and ebooks. OL is the internal core. The header displays 비움 and 붓다의 지혜를 오늘의 삶으로. The wordmark opens the root.
 - The publication target is `https://biwoom.github.io/`, built by GitHub Actions in `biwoom/biwoom.github.io`. Astro uses `SITE_URL` with root routes. Static compatibility redirects handle previous `/hub/` addresses. Registry URLs and identities are stable. The consolidation was prepared on the `biwoom-unification` branch.
 - Existing brand symbols remain under `ol-core/public/brand/`. Use `npm run brand:assets` to regenerate icons and the social sharing image.
 - 공개 자료의 이용 조건은 `content/pages/cc0.md`의 ‘CC0 안내’에서 관리한다. 푸터와 홈의 이용 조건 링크는 `/pages/cc0/`으로 바로 연결하며, 비움 소개의 기존 절 주소에서도 안내를 찾을 수 있다.
-- 공개 콘텐츠 메뉴는 불교경론, 불전문학, 블로그 포스트다. 이전 메뉴의 주소와 원고는 유지한다.
-- 홈은 경론·문학·블로그 카드 그리드, 비움의 지향점, 최근 포스트로 구성한다. 카드·뉴스 영역과 블로그 시리즈 탐색은 숨긴다. 이전 포스트는 `content/blog/_drafts/`, 개편 전 안내 문서는 `content/pages/_drafts/2026-12-11/`에 보관한다.
+- 공개 콘텐츠 메뉴는 불교경론, 불전문학, 블로그 포스트다. 이 세 메뉴와 하위 페이지는 홈과 같은 헤더·푸터를 사용한다. 이전 메뉴의 주소와 원고는 유지한다.
+- 홈은 경론·문학 입구와 번역 과정, 최근 공개 문헌, 프로젝트 운영일지와 운영 원칙으로 구성한다. 홈 카드와 원제 검색은 각 문헌의 `index.md`에 기록한 서지를 읽는다. 문헌 목록은 화면 너비에 따라 4열·2열·1열이며 전체·경론·문학으로 좁혀 볼 수 있다. 카드·뉴스 영역과 블로그 시리즈 탐색은 숨긴다. 이전 포스트는 `content/blog/_drafts/`, 개편 전 안내 문서는 `content/pages/_drafts/2026-12-11/`에 보관한다.
 - Article sources live in `content/article/`. Publish referenced illustrations from `content/illustration/`. The article and document library readers share font and copy controls. Article titles, descriptions, prose and sources use Noto Serif KR.
-- `content/pages/`의 상설 문서는 비움 기본 고딕체인 Pretendard Variable을 사용한다. 푸터의 ‘문의 및 제안’과 ‘운영 및 기여’는 각각 `/pages/contact/`와 `/pages/support/`에 연결한다.
+- `content/pages/`의 상설 문서와 ‘기여 및 협력’ 페이지는 홈과 같은 헤더와 푸터를 사용한다. 상설 문서 본문은 Pretendard Variable을 사용한다. 푸터의 ‘문의 및 제안’과 ‘운영 및 기여’는 각각 `/pages/contact/`와 `/pages/support/`에 연결한다.
 - 세계불교뉴스는 기존 주소에서 열 수 있다. `content/news/json/`의 승인 JSON을 읽어 이번 호 카드, 지난 호 목록, 호별 펼침 열람과 뉴스 검색을 정적으로 생성한다. 첫 입력은 2026-W48 개정 2의 공개용 110건이다. 홈의 뉴스 소개와 주요 뉴스 영역은 숨긴다.
 - 선택형 HTML 카드 원본은 `content/article/html/`에 보관한다. 공개 아티클의 ID에 연결한 카드만 `/articles/`에 삽입한다. 다시 활성화하면 홈의 ‘오늘의 이야기카드’는 ‘LATEST · 최근 이야기카드’ 표기와 함께 비움프리뷰탭 아래에 1024px 이상에서 두 장, 좁은 화면에서는 한 장씩 표시한다. 표시 칸보다 카드가 많으면 5초마다 한 장씩 넘긴다. 좌우 화살표는 카드가 두 장이어도 넓은 화면에서 순서를 바꿀 수 있고, 한 장이면 비활성화한다. 대상 HTML이 없으면 홈에서는 섹션을 생략한다. 카드 메뉴의 ‘오늘의 이야기’는 히어로에 최신 HTML 카드 최대 다섯 장을 5초 간격으로 보여 주며 각 카드는 전문으로 바로 연결된다. 카드 메뉴의 좌우 화살표는 한 장일 때도 비활성 상태로 표시한다. 카드 메뉴의 목록 미리보기는 넓은 화면에서 메뉴 아래 오른쪽에 열리며, 1024px 미만에서는 선택 카드가 있는 줄 아래에 삽입된다. 열 때 패널 윗변이 보이는 화면 높이의 20% 지점에 오도록 페이지를 스크롤한다. 다른 카드 탐색 페이지의 모바일 미리보기는 화면 하단 모달을 사용한다. ‘추천 이야기’는 기존 추천 ID를 따른다. 제작·교체·공개 절차는 [비움 이야기카드 설계 문서](biwoom-story-card-specification.md)에 둔다.
 - 웹용 이야기카드는 HTML을 유지하며, 새로 추가하거나 교체하는 삽화는 WebP를 기본으로 쓴다. 기존 파일 형식도 로더에서 지원한다.
@@ -22,7 +22,7 @@ Last updated: 2026-12-11
 ## Menu Accents
 
 - HOME #00d3f3, TEXT menu/category #f0b100, STORY #7ccf00; BLOG retains its existing palette. TEXT work/document views use sample slate blue #274e65 (dark #9cbed2); document footnote emphasis alone retains gold. TEXT work/document and STORY document views selectively load Noto Serif KR 400/600 for reading; UI keeps Pretendard.
-- BaseLayout derives the menu from the route; tokens and components/menu-accents.css scope selection/button accents in both color modes. HOME and TEXT/STORY menu roots retain accent hero gradients. TEXT/STORY category-detail heroes use a 4% accent tint and compact 40px/28px padding (28px/20px at <=900px). Series/document heroes remain transparent; document padding is 20px/16px (16px/12px mobile) with 20px bottom margin. All retain 40px titles (30px at <=900px). Menu-root category cards and category-detail series rows share the 4% tint, increasing to 8% on hover/keyboard focus, with theme-aware background mixing. Category/list headings and descriptions stay left-aligned. The top header and page containers share a 1600px maximum width and responsive inline gutters. TEXT/STORY individual readers retain their existing header and workspace. BLOG posts and permanent pages keep their existing readable inner column, and story articles keep their 704px reader.
+- BaseLayout derives the menu from the route; tokens and components/menu-accents.css scope selection/button accents in both color modes. HOME uses the sample’s paper background and orbit diagram. TEXT/STORY menu roots retain accent hero gradients. TEXT/STORY category-detail heroes use a 4% accent tint and compact 40px/28px padding (28px/20px at <=900px). Series/document heroes remain transparent; document padding is 20px/16px (16px/12px mobile) with 20px bottom margin. All retain 40px titles (30px at <=900px). Menu-root category cards and category-detail series rows share the 4% tint, increasing to 8% on hover/keyboard focus, with theme-aware background mixing. Category/list headings and descriptions stay left-aligned. The top header and page containers share a 1600px maximum width and responsive inline gutters. TEXT/STORY individual readers retain their existing header and workspace. BLOG posts and permanent pages keep their existing readable inner column, and story articles keep their 704px reader.
 
 ## Current Architecture
 

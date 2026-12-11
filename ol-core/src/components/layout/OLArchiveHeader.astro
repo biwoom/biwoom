@@ -1,0 +1,63 @@
+---
+import HomeArrow from "../home/HomeArrow.astro";
+import { BRAND } from "../../lib/site-config";
+import { site } from "../../lib/site";
+import { navItems } from "../../data/nav";
+import "../../styles/layout/archive-frame.css";
+
+const primaryLinks = [...navItems.filter(item => item.visible !== false), { href: "/blog/", label: "블로그" }];
+---
+
+<header class="site-header" data-archive-frame data-pagefind-ignore>
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="비움 홈">
+      <strong>{BRAND.nameKo}<span>.</span></strong>
+      <span class="brand-sub">{BRAND.tagline}</span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      {primaryLinks.map(item => {
+        const href = item.href.replace(/\/?$/, "/");
+        return <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? "location" : undefined}>{item.label}</a>;
+      })}
+    </nav>
+    <div class="tools">
+      <button class="icon-button" id="ol-search-trigger" title="자료 검색" aria-label="자료 검색">
+        <svg
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          aria-hidden="true"
+        >
+          <circle cx="10.5" cy="10.5" r="6.5" />
+          <path d="m16 16 5 5" />
+        </svg>
+      </button>
+      <button
+        class="icon-button"
+        id="ol-theme-toggle"
+        aria-pressed="false"
+        title="테마 전환"
+        aria-label="다크모드 전환"
+      >
+        <svg
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          aria-hidden="true"
+        >
+          <path d="M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z" />
+        </svg>
+      </button>
+      <a class="github" href={site.github}>
+        GitHub
+        <HomeArrow diagonal />
+      </a>
+    </div>
+  </div>
+</header>

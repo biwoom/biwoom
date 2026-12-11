@@ -1,9 +1,11 @@
 ---
 import '../styles/global.css';
 import ReaderFonts from '../components/common/ReaderFonts.astro';
+import OLArchiveHeader from '../components/layout/OLArchiveHeader.astro';
+import OLArchiveFooter from '../components/layout/OLArchiveFooter.astro';
 import OLHeader from '../components/layout/OLHeader.astro';
 import OLFooter from '../components/layout/OLFooter.astro';
-import OLSearchModal from '../components/layout/OLSearchModal.astro';
+import OLSearchModal, { type SearchSuggestion } from '../components/layout/OLSearchModal.astro';
 import { isSearchSection } from '../lib/search.mjs';
 import { SITE_URL, BRAND } from '../lib/site-config';
 import { url } from '../lib/url';
@@ -18,6 +20,7 @@ interface Props {
   academic?: boolean;
   articlePage?: boolean;
   articleReader?: boolean;
+  searchSuggestions?: SearchSuggestion[];
 }
 
 const {
@@ -30,11 +33,12 @@ const {
   academic = false,
   articlePage = false,
   articleReader = false,
+  searchSuggestions,
 } = Astro.props;
 
 const pageTitle = title ? `${title} — ${BRAND.name}` : `${BRAND.name} — ${BRAND.tagline}`;
 const sectionPath = Astro.url.pathname;
-const siteSection = sectionPath === '/' ? 'home' : sectionPath.match(/^\/(text|story|blog)(?:\/|$)/)?.[1];
+const siteSection = sectionPath === '/' ? 'home' : sectionPath.match(/^\/(text|story|blog|pages|partners)(?:\/|$)/)?.[1];
 const hasAccentTheme = ['home', 'text', 'story'].includes(siteSection ?? '');
 
 const canonicalUrl = new URL(url(sectionPath), SITE_URL).href;
@@ -136,12 +140,28 @@ const pagefindSection = isSearchSection(pagefindMeta.section) ? pagefindMeta.sec
 </head>
 <body class="ol-kr" data-site-section={siteSection} data-accent-theme={hasAccentTheme ? true : undefined}>
   <div class="ol-app">
-    <OLHeader {articlePage} {articleReader} />
-    <OLSearchModal />
+    {siteSection ? <OLArchiveHeader /> : <OLHeader {articlePage} {articleReader} />}
+    <OLSearchModal suggestions={searchSuggestions} />
     <div data-pagefind-body={pagefindBody ? true : undefined} data-pagefind-ignore={pagefindBody ? undefined : true}>
       <slot />
     </div>
-    <OLFooter />
+    {siteSection ? <OLArchiveFooter /> : <OLFooter />}
   </div>
+<script>
+  const btn = document.getElementById("ol-theme-toggle");
+  btn?.setAttribute("aria-pressed", String(document.documentElement.classList.contains("dark")));
+  btn?.addEventListener("click", () => {
+    const root = document.documentElement;
+    root.classList.add("theme-switching");
+    const isDark = root.classList.toggle("dark");
+    btn.setAttribute("aria-pressed", String(isDark));
+    try { localStorage.setItem("ol-theme", isDark ? "dark" : "light"); } catch { /* Keep the theme for this page. */ }
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        root.classList.remove("theme-switching");
+      });
+    });
+  });
+</script>
 </body>
 </html>

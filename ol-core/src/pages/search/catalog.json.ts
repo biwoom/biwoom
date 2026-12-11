@@ -24,6 +24,8 @@ export const GET: APIRoute = async () => {
       records.push({
         id: workId, kind: 'work', section,
         title: work.label, url: work.url, context: work.category,
+        aliases: work.originalTitle ? [work.originalTitle] : undefined,
+        searchText: [section === 'TEXT' ? '경론' : '문학', work.category, work.bibliography, work.description].filter(Boolean).join(' '),
       });
       for (const entry of work.entries) {
         records.push({
@@ -54,6 +56,7 @@ export const GET: APIRoute = async () => {
       records.push({
         id: entry.id, kind: 'document', section,
         title: entry.data.title, url: entry.data.url, context: entry.data.category,
+        searchText: section === 'BLOG' ? entry.data.description : undefined,
       });
     }
   }

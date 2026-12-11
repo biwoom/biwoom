@@ -15,7 +15,7 @@ const collator = new Intl.Collator('ko');
 /** @typedef {typeof searchSections[number]} SearchSection */
 /** @typedef {SearchSection | 'ALL'} SearchFilter */
 /** @typedef {{id: string, title: string, url: string, section?: SearchSection, context?: string, workId?: string, work?: string}} SearchTarget */
-/** @typedef {SearchTarget & {kind: 'work' | 'document' | 'tag', aliases?: string[], tagType?: import('../../scripts/lib/story-tags.mjs').StoryTagType, documentCount?: number}} CatalogRecord */
+/** @typedef {SearchTarget & {kind: 'work' | 'document' | 'tag', aliases?: string[], searchText?: string, tagType?: import('../../scripts/lib/story-tags.mjs').StoryTagType, documentCount?: number}} CatalogRecord */
 /** @typedef {SearchTarget & {passages: [anchor: string, text: string][]}} OriginalDocument */
 /** @typedef {SearchTarget & {kind: CatalogRecord['kind'] | 'original', excerpt?: string, match?: [before: string, text: string, after: string]}} SearchResult */
 
@@ -66,7 +66,8 @@ export function findCatalogRecords(records, input, filter) {
     if (title === query) tiers[0].push(record);
     else if (aliases.includes(query)) tiers[1].push(record);
     else if (title.startsWith(query) || aliases.some(name => name.startsWith(query))) tiers[2].push(record);
-    else if (title.includes(query) || aliases.some(name => name.includes(query))) tiers[3].push(record);
+    else if (title.includes(query) || aliases.some(name => name.includes(query)) ||
+      (record.searchText && searchKey(record.searchText).toLowerCase().includes(query))) tiers[3].push(record);
   }
   return tiers.flatMap(tier => tier.sort((a, b) =>
     Number(b.kind === 'work') - Number(a.kind === 'work') ||
