@@ -37,6 +37,18 @@ function write(root, relative, body) {
   fs.writeFileSync(p, body);
   return p;
 }
+test("content metadata keeps registration and optional update dates separate", () => fixture(root => {
+  const original = "---\ndate: 2026-11-13\n---\n\n# 대승현론 제1권\n";
+  write(root, rel, original);
+  const registry = prepare(root);
+  assert.equal(normalize(rel, original, registry, root).updated, undefined);
+
+  const revised = original.replace("date: 2026-11-13", "date: 2026-11-13\nupdated: 2026-12-11");
+  const data = normalize(rel, revised, registry, root);
+  assert.equal(data.date.toISOString(), "2026-11-13T00:00:00.000Z");
+  assert.equal(data.updated.toISOString(), "2026-12-11T00:00:00.000Z");
+  assert.throws(() => normalize(rel, revised.replace("2026-12-11", "unknown"), registry, root), /invalid updated/);
+}));
 test("HTML cards follow their own date, require a public article and extract only the marked content", () =>
   fixture(root => {
     const articles = [

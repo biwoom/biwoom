@@ -6,6 +6,7 @@ import { readNewsEditions } from '../../scripts/lib/news.mjs';
 import { getHomeArticles } from '../lib/home-articles';
 import OLHero from '../components/home/OLHero.astro';
 import OLProductCards from '../components/home/OLProductCards.astro';
+import OLRecentLibraryDocuments from '../components/home/OLRecentLibraryDocuments.astro';
 import OLManifest from '../components/home/OLManifest.astro';
 import { sharedMenuVisibility } from '../data/nav';
 import OLHomeTodayCarousel from '../components/home/OLHomeTodayCarousel.astro';
@@ -27,6 +28,7 @@ const latestIssue = sharedMenuVisibility.news ? readNewsEditions()[0] : undefine
   <main>
     <OLHero />
     <OLProductCards />
+    <OLRecentLibraryDocuments />
     <OLManifest />
     {today.length > 0 &&
       <div class="ol-section ol-container">

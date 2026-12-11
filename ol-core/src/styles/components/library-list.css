@@ -1,12 +1,12 @@
-.ol-library-index-page {
+:is(.ol-library-index-page, .ol-product-card[data-library-section]) {
   --ol-library-tint: color-mix(in srgb, var(--ol-accent) 4%, var(--ol-bg));
   --ol-library-tint-hover: color-mix(in srgb, var(--ol-accent) 8%, var(--ol-bg));
 }
-.ol-library-index-page :is(.ol-story-library-card, .ol-library-series-row) {
+:is(.ol-library-index-page :is(.ol-story-library-card, .ol-library-series-row), .ol-product-card[data-library-section]) {
   background-color: var(--ol-library-tint);
   transition: background-color 140ms ease;
 }
-.ol-library-index-page :is(.ol-story-library-card, .ol-library-series-row):is(:hover, :focus-visible) {
+:is(.ol-library-index-page :is(.ol-story-library-card, .ol-library-series-row), .ol-product-card[data-library-section]):is(:hover, :focus-visible) {
   background-color: var(--ol-library-tint-hover);
 }
 .ol-library-hero-grid {
@@ -329,5 +329,5 @@ body[data-site-section="text"] .ol-library-index-page :is(
   .ol-library-story-grid .ol-library-story-work { grid-column: 1; min-height: 200px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ol-library-index-page :is(.ol-story-library-card, .ol-library-series-row) { transition: none; }
+  :is(.ol-library-index-page :is(.ol-story-library-card, .ol-library-series-row), .ol-product-card[data-library-section]) { transition: none; }
 }

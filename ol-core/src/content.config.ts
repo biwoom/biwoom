@@ -21,6 +21,7 @@ const schema = z.object({
   })).default([]),
   published: z.boolean(),
   date: z.coerce.date(),
+  updated: z.coerce.date().optional(),
   readingTime: z.number(),
   url: z.string(),
   source: z.string(),

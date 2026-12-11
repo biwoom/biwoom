@@ -1,5 +1,6 @@
 ---
 import OLStoryPostcard from './OLStoryPostcard.astro';
+import OLPostcardGridLayout from './OLPostcardGridLayout.astro';
 import { readHomeTopics, type HomeArticle } from '../../lib/home-articles';
 import { compareHomePublication, homeTopicTagId } from '../../../scripts/lib/home-articles.mjs';
 import { indexStoryTags } from '../../../scripts/lib/story-tags.mjs';
@@ -73,6 +74,7 @@ const label = topics ? '모든 주제' : mode === 'category' ? '수록 이야기
   <div id="ol-home-catalog-grid" class="ol-postcard-grid" data-home-catalog-grid data-view="cards" hidden={saved}>
     {cards.map(({ story, rank }, index) => <OLStoryPostcard story={story} {rank} hidden={index >= pageSize} />)}
   </div>
+  {(mode === 'home' || topics) && <OLPostcardGridLayout />}
   {cards.length > pageSize && <div class="ol-list-loadmore" data-loadmore-wrap hidden>
     <button class="ol-btn ol-btn-outline" type="button" data-loadmore-button aria-controls="ol-home-catalog-grid">
       더보기 <span data-loadmore-remaining></span>
@@ -81,35 +83,6 @@ const label = topics ? '모든 주제' : mode === 'category' ? '수록 이야기
   {!saved && cards.length > pageSize && <noscript>
     <style is:inline>.ol-story-collection [data-home-catalog-grid] .ol-postcard[hidden] { display: block; }</style>
   </noscript>}
-  {(mode === 'home' || topics) && <script is:inline>
-    (() => {
-      const catalog = document.currentScript.closest('[data-home-catalog]');
-      const grid = catalog.querySelector('[data-home-catalog-grid]');
-      const rowChoices = [];
-
-      // Keep each row's random choice for this visit, including through search and sorting.
-      function spanFor(index, count, rowSize) {
-        const row = Math.floor(index / rowSize);
-        const size = Math.min(rowSize, count - row * rowSize);
-        if (size === 1) return 12;
-        const choice = rowChoices[row] ??= Math.random();
-        const isWide = index % rowSize === Math.floor(choice * size);
-        return size === 2 ? (isWide ? 7 : 5) : (isWide ? 6 : 3);
-      }
-
-      function applyWidths() {
-        const cards = [...grid.querySelectorAll('[data-story-card]:not([hidden])')];
-        cards.forEach((card, index) => {
-          card.style.setProperty('--home-postcard-span', spanFor(index, cards.length, 3));
-          card.style.setProperty('--home-postcard-pair-span', spanFor(index, cards.length, 2));
-        });
-      }
-
-      applyWidths();
-      grid.setAttribute('data-home-random-widths', '');
-      catalog.addEventListener('home-catalog-updated', applyWidths);
-    })();
-  </script>}
   <div class="ol-story-saved-empty" data-home-catalog-empty hidden={!saved}>
     <p data-home-empty-note>{saved ? '아직 보관한 이야기가 없습니다. 이야기카드의 책갈피를 눌러 담아 보세요.' : '일치하는 이야기가 없습니다.'}</p>
     {saved && <a href={url('/articles/')}>모든 이야기 보기</a>}

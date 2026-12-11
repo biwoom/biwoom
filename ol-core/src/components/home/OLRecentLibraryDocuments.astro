@@ -1,0 +1,144 @@
+---
+import OLPostcardGridLayout from "./OLPostcardGridLayout.astro";
+import { getLibrary } from "../../lib/library";
+import { url } from "../../lib/url";
+import "../../styles/pages/home-postcards.css";
+
+const [text, story] = await Promise.all([getLibrary("text"), getLibrary("story")]);
+const works = [...text, ...story].flatMap((work) => {
+  let latest;
+  for (const entry of work.entries) {
+    if (entry.collection === "materials" || entry.data.kind !== "document") continue;
+    if (!latest || entry.data.date > latest.data.date) latest = entry;
+  }
+  return latest ? [{ work, latest }] : [];
+}).sort((a, b) =>
+  b.latest.data.date.getTime() - a.latest.data.date.getTime() ||
+  a.work.key.localeCompare(b.work.key, "ko"),
+).slice(0, 9);
+
+const publicationDay = new Intl.DateTimeFormat("en-CA", {
+  dateStyle: "short",
+  timeZone: "Asia/Seoul",
+});
+---
+
+{works.length > 0 && (
+  <section class="ol-section ol-home-library-recent" aria-labelledby="ol-home-recent-title">
+    <div class="ol-container">
+      <div class="ol-section-head">
+        <span class="ol-section-label">LATEST · BIWOOM</span>
+        <h2 class="ol-kr" id="ol-home-recent-title">최근 공개·갱신 문헌</h2>
+        <p>불교경론과 불전문학에서 새 글을 공개한 문헌을 만나보세요.</p>
+      </div>
+      <ul class="ol-postcard-grid" data-view="cards" data-random-postcard-tones role="list">
+        {works.map(({ work, latest }) => {
+          const registeredDay = publicationDay.format(latest.data.date);
+          const updatedDay = latest.data.updated && publicationDay.format(latest.data.updated);
+          return (
+            <li class="ol-postcard">
+              <a href={url(work.url)} class="ol-postcard-link">
+                <div class="ol-recent-work-meta">
+                  {work.category && <span class="ol-recent-work-category">{work.category}</span>}
+                  <span class="ol-section-label ol-recent-work-badge">{latest.collection === "text" ? "경론" : "문학"}</span>
+                </div>
+                <div class="ol-postcard-copy">
+                  <h3>{work.label}</h3>
+                  <p>{work.description || `최근 공개 문서 · ${latest.data.title}`}</p>
+                </div>
+                <div class="ol-recent-work-footer">
+                  <div class="ol-recent-work-dates">
+                    {updatedDay && <span>최신글 수정일 <time datetime={updatedDay}>{updatedDay.replaceAll("-", ".")}</time></span>}
+                    <span>최신글 등록일 <time datetime={registeredDay}>{registeredDay.replaceAll("-", ".")}</time></span>
+                  </div>
+                  <span class="ol-recent-work-arrow" aria-hidden="true">→</span>
+                </div>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+      <OLPostcardGridLayout />
+    </div>
+  </section>
+)}
+
+<style>
+  .ol-home-library-recent {
+    padding-block: clamp(40px, 5vw, 72px);
+  }
+  .ol-postcard-grid {
+    --home-postcard-default-span: 4;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ol-postcard-link {
+    justify-content: flex-start;
+    gap: clamp(16px, 1.5vw, 22px);
+    padding: clamp(13px, 1.6vw, 22px);
+  }
+  .ol-recent-work-meta {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+    color: var(--card-muted);
+    font-size: 13px;
+  }
+  .ol-recent-work-category {
+    overflow-wrap: anywhere;
+  }
+  .ol-recent-work-badge {
+    grid-column: 2;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--card-topic) 8%, var(--cover));
+    color: var(--card-topic);
+    letter-spacing: .04em;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .ol-postcard-copy {
+    gap: 8px;
+  }
+  .ol-postcard-copy h3 {
+    color: inherit;
+  }
+  .ol-postcard-copy p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+  .ol-recent-work-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    color: var(--card-muted);
+    font-size: 13px;
+  }
+  .ol-recent-work-dates {
+    display: grid;
+    gap: 2px;
+  }
+  .ol-recent-work-dates time {
+    white-space: nowrap;
+  }
+  .ol-recent-work-arrow {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid var(--card-border);
+    border-radius: 50%;
+    color: var(--card-ink);
+    font-size: 16px;
+  }
+</style>

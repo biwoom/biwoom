@@ -100,7 +100,7 @@
 .ol-home-recommended-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 15px; }
 .ol-home-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ol-postcard-grid[data-view='list'] { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-.ol-postcard-grid[data-view='cards'] .ol-postcard { grid-column: span 3; }
+.ol-postcard-grid[data-view='cards'] .ol-postcard { grid-column: span var(--home-postcard-default-span, 3); }
 .ol-postcard-grid[data-view='cards'] .ol-postcard:where(:nth-child(3n+1 of .ol-postcard:not([hidden])), :nth-child(3n+2 of .ol-postcard:not([hidden])):nth-last-child(1 of .ol-postcard:not([hidden]))) { grid-column: span 6; }
 .ol-postcard-grid[data-view='cards'] .ol-postcard:where(:nth-child(3n+1 of .ol-postcard:not([hidden])):nth-last-child(1 of .ol-postcard:not([hidden]))) { grid-column: 1 / -1; }
 .ol-postcard-grid[data-view='cards']:where([data-home-random-widths]) .ol-postcard { grid-column: span var(--home-postcard-span); }

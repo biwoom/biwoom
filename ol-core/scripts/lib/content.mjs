@@ -109,7 +109,7 @@ export function hash(body) {
 export function shortId(value) {
   return hash(value.normalize("NFC")).slice(0, 14);
 }
-export const inputFields = new Set(["title", "description", "tags", "date", "published", "license", "licenseUrl", "rightsHolder", "copyrightNotice", "lang", "thumbnailAsset", ...storyTagInputFields]);
+export const inputFields = new Set(["title", "description", "tags", "date", "updated", "published", "license", "licenseUrl", "rightsHolder", "copyrightNotice", "lang", "thumbnailAsset", ...storyTagInputFields]);
 export function validateInput(data) {
   if (storyTagInputFields.some(field => Object.hasOwn(data, field))) readStoryTags(data);
   for (const [key, value] of Object.entries(data)) {
@@ -120,8 +120,8 @@ export function validateInput(data) {
       if (value.some(t => t.includes("/"))) throw new Error("tags must use plain names without classification prefixes");
     } else if (key === "published") {
       if (typeof value !== "boolean") throw new Error("published must be boolean");
-    } else if (key === "date") {
-      if (!(typeof value === "string" || value instanceof Date) || Number.isNaN(new Date(value).valueOf())) throw new Error("invalid date");
+    } else if (key === "date" || key === "updated") {
+      if (!(typeof value === "string" || value instanceof Date) || Number.isNaN(new Date(value).valueOf())) throw new Error(`invalid ${key}`);
     } else if (typeof value !== "string") throw new Error(`${key} must be a string`);
   }
 }
@@ -325,6 +325,7 @@ export function normalize(relative, source, registry = readRegistry(), root = PR
     published:
       data.published !== false && !ignored(relative) && !series?.hidden && isPublicSource(relative, registry, root),
     date: new Date(data.date ?? record.date ?? "1970-01-01"),
+    updated: data.updated ? new Date(data.updated) : undefined,
     readingTime: Math.max(1, Math.ceil(body.length / 700)),
     url: record.url,
     source: relative,

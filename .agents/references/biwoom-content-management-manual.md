@@ -1,7 +1,7 @@
 # BIWOOM 콘텐츠 관리 매뉴얼
 
-- 문서 버전 v4.26
-- 최신 수정일 2026-11-29
+- 문서 버전 v4.27
+- 최신 수정일 2026-12-11
 - 대상 프로젝트 BIWOOM (OL 코어)
 - 배포 URL https://biwoom.github.io/
 
@@ -132,7 +132,9 @@ BLOG는 `blog/시리즈/카테고리/포스트` 구조다. 카테고리는 한 �
 
 ## 선택적 frontmatter
 
-허용 필드는 `title`, `description`, `tags`, `date`, `published`, `license`, `licenseUrl`, `rightsHolder`, `copyrightNotice`, `lang`, `thumbnailAsset`이다. 자료의 라이선스·권리·출전은 자동 추정하지 않는다.
+허용 필드는 `title`, `description`, `tags`, `date`, `updated`, `published`, `license`, `licenseUrl`, `rightsHolder`, `copyrightNotice`, `lang`, `thumbnailAsset`이다. 자료의 라이선스·권리·출전은 자동 추정하지 않는다.
+
+경론·문학 문서의 수정일을 표시하려면 원고 맨 앞 YAML에 `updated: 2026-12-11`처럼 실제 수정한 날짜를 적는다. 홈 문헌 카드에는 최신 글의 등록일과 기록된 수정일을 표시한다.
 
 `series`, `part`, `category`, `chapter`, `order`, `entities`, `relations`, `tagAliases`, `status`, `version` 등 과거 필드는 사용하지 않는다. 날짜는 자동 색인 또는 기존 값, 공개 여부는 예약 경로와 선택적 `published`로 결정한다. 태그는 선택적 단순 문자열 배열이다. `tags: [수메다, 수밋따, 아라와띠]`처럼 작성하고, `인물/수메다` 같은 분류 접두어와 단수 `tag:`는 사용하지 않는다. `prefixTags`는 사용하지 않는다.
 
@@ -315,6 +317,10 @@ npm run content:move -- "text/이전경로.md" "text/새경로.md"
 GitHub Pages는 `biwoom/biwoom.github.io`에서 루트 주소로 배포한다. 기존 레지스트리 경로를 유지하며 예전 `/hub/` 주소는 빌드 시 대응하는 루트 주소로 연결한다. 라우트 변경 시 robots·RSS·사이트맵을 함께 검사한다. 업로드 요청은 요청된 push까지 수행하고, 배포 확인은 요청에 따라 진행한다.
 
 ## 수정 변경사항
+
+### 2026-12-11 — 경론·문학 문서 수정일
+
+- 홈 문헌 카드에서 읽는 선택적 `updated` 필드를 추가했다.
 
 ### 2026-11-29 — v4.26 세계불교뉴스 주간호
 

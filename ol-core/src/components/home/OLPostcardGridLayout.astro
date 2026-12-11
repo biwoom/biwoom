@@ -1,0 +1,38 @@
+<script is:inline>
+  (() => {
+    const grid = document.currentScript.previousElementSibling;
+    const rowChoices = [];
+
+    // Keep each row's random choice for this visit, including through search and sorting.
+    function spanFor(index, count, rowSize) {
+      const row = Math.floor(index / rowSize);
+      const size = Math.min(rowSize, count - row * rowSize);
+      if (size === 1) return 12;
+      const choice = rowChoices[row] ??= Math.random();
+      const isWide = index % rowSize === Math.floor(choice * size);
+      return size === 2 ? (isWide ? 7 : 5) : (isWide ? 6 : 3);
+    }
+
+    function applyWidths() {
+      const cards = [...grid.querySelectorAll('.ol-postcard:not([hidden])')];
+      cards.forEach((card, index) => {
+        card.style.setProperty('--home-postcard-span', spanFor(index, cards.length, 3));
+        card.style.setProperty('--home-postcard-pair-span', spanFor(index, cards.length, 2));
+      });
+    }
+
+    if (grid.hasAttribute('data-random-postcard-tones')) {
+      const tones = ['practice', 'grief', 'kindness', 'presence'];
+      let previous;
+      for (const card of grid.querySelectorAll('.ol-postcard')) {
+        const available = tones.filter(tone => tone !== previous);
+        previous = available[Math.floor(Math.random() * available.length)];
+        card.dataset.tone = previous;
+      }
+    }
+
+    applyWidths();
+    grid.setAttribute('data-home-random-widths', '');
+    grid.closest('[data-home-catalog]')?.addEventListener('home-catalog-updated', applyWidths);
+  })();
+</script>
