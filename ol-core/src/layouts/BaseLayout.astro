@@ -3,6 +3,7 @@ import '../styles/global.css';
 import ReaderFonts from '../components/common/ReaderFonts.astro';
 import OLArchiveHeader from '../components/layout/OLArchiveHeader.astro';
 import OLArchiveFooter from '../components/layout/OLArchiveFooter.astro';
+import OLMobileMenu from "../components/layout/OLMobileMenu.astro";
 import OLHeader from '../components/layout/OLHeader.astro';
 import OLFooter from '../components/layout/OLFooter.astro';
 import OLSearchModal, { type SearchSuggestion } from '../components/layout/OLSearchModal.astro';
@@ -141,6 +142,7 @@ const pagefindSection = isSearchSection(pagefindMeta.section) ? pagefindMeta.sec
 <body class="ol-kr" data-site-section={siteSection} data-accent-theme={hasAccentTheme ? true : undefined}>
   <div class="ol-app">
     {siteSection ? <OLArchiveHeader /> : <OLHeader {articlePage} {articleReader} />}
+    <OLMobileMenu />
     <OLSearchModal suggestions={searchSuggestions} />
     <div data-pagefind-body={pagefindBody ? true : undefined} data-pagefind-ignore={pagefindBody ? undefined : true}>
       <slot />

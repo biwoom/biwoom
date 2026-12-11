@@ -209,3 +209,9 @@ html.theme-switching *::after {
 .ol-mobile-overlay[aria-hidden="true"] {
   visibility: hidden;
 }
+
+body:has(.ol-mobile-overlay:not([hidden]), .ol-search-overlay:not([hidden])) { overflow: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .ol-mobile-overlay:not([hidden]) .ol-mobile-sheet { animation: ol-sheet-open 200ms ease-out; }
+  @keyframes ol-sheet-open { from { transform: translateY(100%); } }
+}

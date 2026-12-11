@@ -224,7 +224,7 @@ for (const [source, record] of Object.entries(registry.files)) {
   assert.ok(html.includes('<header class="site-header" data-archive-frame'), record.url);
   assert.ok(html.includes(`href="/${collection}/" aria-current="location"`), record.url);
   assert.ok(html.includes('<footer class="site-footer" data-archive-frame'), record.url);
-  assert.ok(!html.includes('id="ol-mobile-overlay"'), record.url);
+  overlay(html, "ol-mobile-overlay", record.url);
   const isLibrary = collection === "text" || collection === "story";
   if (isLibrary) {
     const head = html.slice(0, html.indexOf('</head>'));
@@ -842,6 +842,9 @@ for (const html of [homeHtml, mediaHtml]) {
   const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? "";
   assert.ok(!header.includes(`href="${sitePath("/media/")}"`), "MEDIA must stay out of main menu");
   const sheet = html.match(/<nav[^>]*id="ol-mobile-sheet"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "";
+  assert.ok(sheet.includes('id="ol-mobile-sheet-close"'), "Mobile menu can be closed");
+  assert.ok(header.includes('aria-controls="ol-mobile-overlay"'), "Header opens the mobile menu");
+  assert.equal((html.match(/data-search-close(?:\s|>|=)/g) ?? []).length, 1, "Search has one touch close control");
   assert.ok(!sheet.includes(`href="${sitePath("/media/")}"`), "MEDIA must stay out of mobile main menu");
 }
 rule(".ol-media-masonry", /(?:column-count|columns):3/);

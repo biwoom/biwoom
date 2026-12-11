@@ -26,7 +26,7 @@ const { suggestions } = Astro.props;
     aria-label="검색"
   >
     {suggestions && <>
-      <div class="search-top"><h2>자료 검색</h2><button type="button" class="close" data-search-close>닫기</button></div>
+      <div class="search-top"><h2>자료 검색</h2><button type="button" class="close" data-search-close aria-label="검색 닫기">닫기</button></div>
       <label for="ol-search-input" class="kicker">제목 · 원제 · 분야</label>
     </>}
     <!-- 검색 입력 -->
@@ -51,7 +51,11 @@ const { suggestions } = Astro.props;
         placeholder={suggestions ? "예: 중관, 담마빠다, 번역" : "검색어 입력..."}
         autocomplete="off"
       />
-      <kbd class="ol-search-kbd">ESC</kbd>
+      {!suggestions && (
+        <button type="button" class="ol-search-dismiss" data-search-close aria-label="검색 닫기">
+          <kbd class="ol-search-kbd">ESC</kbd><span>닫기</span>
+        </button>
+      )}
     </div>
 
     <div class="ol-search-filters" data-search-filters role="group" aria-label="검색 결과 유형" hidden>

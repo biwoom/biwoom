@@ -1,4 +1,5 @@
 ---
+import OLMobileMenuTrigger from "./OLMobileMenuTrigger.astro";
 import HomeArrow from "../home/HomeArrow.astro";
 import { BRAND } from "../../lib/site-config";
 import { site } from "../../lib/site";
@@ -54,6 +55,7 @@ const primaryLinks = [...navItems.filter(item => item.visible !== false), { href
           <path d="M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z" />
         </svg>
       </button>
+      <OLMobileMenuTrigger />
       <a class="github" href={site.github}>
         GitHub
         <HomeArrow diagonal />

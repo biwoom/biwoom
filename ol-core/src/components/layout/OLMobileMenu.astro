@@ -1,0 +1,115 @@
+---
+import { navItems } from "../../data/nav";
+import { REPOSITORY_URL } from "../../lib/site-config";
+import { url } from "../../lib/url";
+
+const visibleNavItems = navItems.filter(item => item.visible !== false);
+const currentPath = Astro.url.pathname;
+---
+<!-- 모바일 하단 시트 메뉴 -->
+<div
+  class="ol-mobile-overlay"
+  id="ol-mobile-overlay"
+  role="dialog"
+  aria-modal="true"
+  aria-label="모바일 메뉴"
+  data-pagefind-ignore
+  aria-hidden="true"
+  hidden
+  inert
+>
+  <nav
+    class="ol-mobile-sheet"
+    id="ol-mobile-sheet"
+    role="navigation"
+    aria-label="모바일 메뉴"
+  >
+    <div class="ol-mobile-sheet-handle"></div>
+
+    <div class="ol-mobile-sheet-links">
+      {visibleNavItems.map((item) => (
+        <a
+          href={item.href}
+          class:list={["ol-mobile-sheet-link", { active: currentPath === item.href || currentPath.startsWith(item.href + "/") }]}
+        >
+          {item.label}
+        </a>
+      ))}
+
+      <div class="ol-mobile-sheet-divider"></div>
+
+      <a
+        href={url("/blog/")}
+        class:list={["ol-mobile-sheet-link ol-mobile-sheet-link--sub", { active: currentPath.startsWith("/blog/") }]}
+      >
+        블로그
+      </a>
+      <a
+        href={REPOSITORY_URL}
+        class="ol-mobile-sheet-link ol-mobile-sheet-link--sub"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+        <svg
+          class="ol-mobile-sheet-link-icon"
+          width="12"
+          height="12"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+    </div>
+
+    <button
+      class="ol-mobile-sheet-close"
+      id="ol-mobile-sheet-close"
+      aria-label="메뉴 닫기"
+    >
+      닫기
+    </button>
+  </nav>
+</div>
+
+<script>
+  const trigger = document.querySelector<HTMLButtonElement>('#ol-mobile-menu-trigger')!;
+  const menu = document.querySelector<HTMLElement>('#ol-mobile-overlay')!;
+  const closeButton = menu.querySelector<HTMLButtonElement>('#ol-mobile-sheet-close')!;
+  const firstLink = menu.querySelector<HTMLAnchorElement>('a[href]')!;
+  const mobile = window.matchMedia('(max-width: 900px)');
+
+  function closeMenu() {
+    if (menu.hidden) return;
+    menu.hidden = true;
+    menu.inert = true;
+    menu.setAttribute('aria-hidden', 'true');
+    trigger.setAttribute('aria-expanded', 'false');
+    if (mobile.matches) trigger.focus({ preventScroll: true });
+  }
+
+  trigger.addEventListener('click', () => {
+    menu.hidden = false;
+    menu.inert = false;
+    menu.setAttribute('aria-hidden', 'false');
+    trigger.setAttribute('aria-expanded', 'true');
+    firstLink.focus({ preventScroll: true });
+  });
+  closeButton.addEventListener('click', closeMenu);
+  menu.addEventListener('click', event => {
+    if (event.target === menu || (event.target instanceof Element && event.target.closest('a[href]'))) closeMenu();
+  });
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+    if (event.key === 'Tab' && document.activeElement === (event.shiftKey ? firstLink : closeButton)) {
+      event.preventDefault();
+      (event.shiftKey ? closeButton : firstLink).focus();
+    }
+    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') closeMenu();
+  });
+  mobile.addEventListener('change', () => { if (!mobile.matches) closeMenu(); });
+</script>

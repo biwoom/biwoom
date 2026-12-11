@@ -128,11 +128,12 @@ test('search modal loads Pagefind on selection, waits for IME, and preserves fil
     focus() { document.activeElement = this; }
   }
   const overlay = new Element(), input = new Element(), filters = new Element(), results = new Element();
-  const bodyToggle = new Element();
+  const bodyToggle = new Element(), closeButton = new Element();
   const trigger = new Element(), document = new Element();
   overlay.hidden = true;
   overlay.dataset = { searchCatalog: '/catalog', searchOriginals: '/originals', pagefindPath: '/pagefind' };
   overlay.querySelector = key => ({
+    '[data-search-close]': closeButton,
     '#ol-search-input': input, '[data-search-filters]': filters, '#ol-search-results': results,
   })[key];
   filters.querySelector = key => key === '[data-search-body]' ? bodyToggle : null;
@@ -224,4 +225,8 @@ test('search modal loads Pagefind on selection, waits for IME, and preserves fil
   assert.equal(bodyToggle.pressed, 'false');
   assert.equal(requests.length, count);
   assert.equal(importsOfPagefind, 1);
+  closeButton.fire('click');
+  assert.equal(overlay.hidden, true);
+  assert.equal(overlay.inert, true);
+  assert.equal(document.activeElement, trigger);
 });

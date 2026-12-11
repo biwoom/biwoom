@@ -240,31 +240,13 @@
     gap: 24px;
   }
 }
+@media (max-width: 900px) {
+  :where([data-archive-frame]) .nav-inner { min-height: 60px; gap: 12px; }
+  .site-header[data-archive-frame] nav, .site-header[data-archive-frame] .github { display: none; }
+  .site-header[data-archive-frame] .tools button { width: 44px; height: 44px; }
+}
 @media (max-width: 700px) {
-  :where([data-archive-frame]) .nav-inner {
-    min-height: auto;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 10px;
-    padding-block: 15px 0;
-  }
-  .site-header[data-archive-frame] nav {
-    grid-row: 2;
-    grid-column: 1/-1;
-    gap: 28px;
-    padding: 12px 0;
-    border-top: 1px solid var(--ol-border);
-  }
-  :where([data-archive-frame]) .tools {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  :where([data-archive-frame]) .brand strong {
-    font-size: 29px;
-  }
-  :where([data-archive-frame]) .github {
-    display: none;
-  }
+  :where([data-archive-frame]) .brand strong { font-size: 29px; }
   :where([data-archive-frame]) .footer-top {
     grid-template-columns: 1fr;
   }

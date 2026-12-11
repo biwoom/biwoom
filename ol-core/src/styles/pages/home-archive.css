@@ -709,3 +709,15 @@
 .archive-search .search-results a:hover { text-decoration: underline; }
 .archive-search .search-results small { display: block; font-size: 11px; color: var(--ol-muted); }
 .archive-search [hidden] { display: none !important; }
+
+@media (max-width: 900px) {
+  .archive-search.ol-search-overlay { align-items: flex-start; padding-top: env(safe-area-inset-top, 0px); }
+  .archive-search .ol-search-modal {
+    display: flex;
+    max-height: calc(100dvh - env(safe-area-inset-top, 0px));
+    overflow: hidden;
+    padding: 12px 16px;
+  }
+  .archive-search .search-top { flex: none; margin-bottom: 8px; }
+  .archive-search [data-search-suggestions] { overflow-y: auto; min-height: 0; }
+}
