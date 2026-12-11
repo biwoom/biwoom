@@ -1,4 +1,5 @@
 ---
+import { sharedMenuVisibility } from "../../data/nav";
 import { url } from "../../lib/url";
 import { SERIES_LABELS } from "../../lib/site-config";
 interface Props { active: "posts" | "series"; compact?: boolean; }
@@ -14,4 +15,4 @@ const { active, compact = false } = Astro.props;
     ))}
   </div>
 </section>
-<div class="ol-container"><nav class="ol-blog-view-nav" aria-label="블로그 보기"><a href={url("/blog/")} aria-current={active === 'posts' ? 'page' : undefined}>포스트</a><a href={url("/blog/series/")} aria-current={active === 'series' ? 'page' : undefined}>{SERIES_LABELS.blog}</a></nav></div>
+<div class="ol-container"><nav class="ol-blog-view-nav" aria-label="블로그 보기"><a href={url("/blog/")} aria-current={active === 'posts' ? 'page' : undefined}>포스트</a>{sharedMenuVisibility.blogSeries && <a href={url("/blog/series/")} aria-current={active === 'series' ? 'page' : undefined}>{SERIES_LABELS.blog}</a>}</nav></div>

@@ -1,5 +1,6 @@
 ---
 import { url } from '../../lib/url';
+import { sharedMenuVisibility } from '../../data/nav';
 import { ARTICLE_LABEL, BRAND, LIBRARY_LABELS } from "../../lib/site-config";
 import { site } from '../../lib/site';
 const currentYear = new Date().getFullYear();
@@ -37,16 +38,16 @@ const currentYear = new Date().getFullYear();
         <h4>PROJECTS</h4>
         <a href={url('/text')}>{LIBRARY_LABELS.text}</a>
         <a href={url('/story')}>{LIBRARY_LABELS.story}</a>
-        <a href={url('/media/')}>MEDIA</a>
-        <a href={url('/ebook/')}>EBOOK</a>
+        {sharedMenuVisibility.media && <a href={url('/media/')}>MEDIA</a>}
+        {sharedMenuVisibility.ebook && <a href={url('/ebook/')}>EBOOK</a>}
       </div>
 
       <!-- Read -->
       <div>
         <h4>READ</h4>
-        <a href={url('/blog/series/')}>BLOG · 시리즈</a>
-        <a href={url('/articles/')}>{ARTICLE_LABEL}</a>
-        <a href={url('/news/')}>세계불교뉴스</a>
+        <a href={url('/blog/')}>블로그</a>
+        {sharedMenuVisibility.cards && <a href={url('/articles/')}>{ARTICLE_LABEL}</a>}
+        {sharedMenuVisibility.news && <a href={url('/news/')}>세계불교뉴스</a>}
         <a href={url('/pages/brand')}>비움 소개</a>
         <a href={url('/pages/support')}>운영 및 기여</a>
       </div>

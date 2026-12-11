@@ -8,15 +8,9 @@
 
 나와 세계를 이해하는 불교의 두 가지 관점을 정리한 인포그래픽입니다.
 
-### 관련 글
-
-[불교의 세계관 인포그래픽](../../blog/003.인포그래픽/buddhist-worldview-two-perspectives/index.md)
-
 ## [람림 삼사도 — 수행체계 1쪽](lamrim-preview1.jpg)
 
 보리도차제론의 수행체계를 정리한 인포그래픽의 첫 번째 이미지입니다.
-
-[제작 기록 읽기](../../blog/003.인포그래픽/lamrim-infographic-making/index.md)
 
 ## [람림 삼사도 — 수행체계 2쪽](lamrim-preview2.jpg)
 
@@ -25,8 +19,6 @@
 ## [몸과 마음의 정화 여섯 단계 — 1쪽](six-steps-preview1.jpg)
 
 몸과 마음의 정화를 위한 여섯 단계 가운데 첫 세 단계를 정리한 이미지입니다.
-
-[인포그래픽 소개](../../blog/003.인포그래픽/body-mind-transformation-infographic/index.md)
 
 ## [몸과 마음의 정화 여섯 단계 — 2쪽](six-steps-preview2.jpg)
 

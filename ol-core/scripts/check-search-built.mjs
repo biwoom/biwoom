@@ -135,10 +135,12 @@ try {
     assert.ok(hits.some(hit => hit.url === newsIssuePath(latest.issue.id)));
     assert.ok(hits.every(hit => hit.url !== '/news/'));
   }
-  const blog = await engine.search('부처님', { filters: { section: 'BLOG' } });
+  const samplePost = catalog.find(entry => entry.section === 'BLOG' && entry.kind === 'document');
+  assert.ok(samplePost);
+  const blog = await engine.search(samplePost.title, { filters: { section: 'BLOG' } });
   const matchingPosts = await Promise.all(blog.results.map(result => result.data()));
   assert.ok(matchingPosts.every(result => result.meta.section === 'BLOG'));
-  assert.ok(matchingPosts.some(result => result.url === '/blog/anuttara-samma-sambodhi/'));
+  assert.ok(matchingPosts.some(result => result.url === samplePost.url));
   const target = '/story/read/723cff2e0fab35/';
   for (const query of ['무상한 것을 영원하다고', '"무상한 것을 영원하다고"']) {
     const match = await engine.search(query, { filters: { section: 'STORY' } });

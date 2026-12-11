@@ -1,0 +1,60 @@
+---
+---
+<section class="ol-section-tight">
+  <div class="ol-container">
+    <div class="ol-manifest">
+      <span class="ol-section-label">BIWOOM</span>
+      <h3 class="ol-kr">"붓다의 지혜를 오늘의 삶으로"</h3>
+      <div class="ol-kr">
+        <p class="ol-manifest-quote">"읽고, 사유하고, 실천하며, 다시 삶으로 돌아가는 힘을 충전하세요"</p>
+        <p>비움이란,</p>
+        • 마음을 가득 채운 집착과 익숙한 판단을 잠시 내려놓고, 삶을 새롭게 바라보는 여백과 여유
+        <br>• 공부와 경험을 지우는 일이 아니라, 배운 것에 갇히지 않고 다시 자유로워지는 삶의 태도
+        <br>• 평안하고 지혜로운 가르침을 통해 자유로워지는 삶
+        <br>• 다시 삶으로 돌아가는 힘을 얻는 콘텐츠
+        <br>• 진리에 맞게 사유하고, 실천하며, 살아가는 길
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ol-manifest {
+  --ol-manifest-fg: var(--ol-ink);
+  --ol-manifest-subtle: var(--ol-muted);
+  --ol-manifest-muted: var(--ol-ink-2);
+  --ol-manifest-mark: color-mix(in srgb, var(--ol-ink) 4%, transparent);
+  color: var(--ol-manifest-fg);
+  border-radius: var(--ol-r-lg);
+  padding: clamp(24px, 5vw, 48px);
+  background: var(--ol-surface-2);
+  position: relative;
+  overflow: hidden;
+}
+.ol-manifest::before {
+  content: "BIWOOM";
+  position: absolute;
+  font-size: 480px;
+  font-weight: 800;
+  right: -60px;
+  bottom: -180px;
+  color: var(--ol-manifest-mark);
+  line-height: 0.8;
+  pointer-events: none;
+  letter-spacing: -0.05em;
+}
+.ol-manifest .ol-section-label { color: var(--ol-manifest-subtle); }
+.ol-manifest h3 { color: var(--ol-manifest-fg); font-size: 25px; line-height: 1.3; max-width: 29ch; margin-top: 14px; font-weight: 700; letter-spacing: -0.025em; }
+.ol-manifest p { color: var(--ol-manifest-muted); margin-top: 16px; max-width: 58ch; font-size: 14.5px; line-height: 1.75; }
+.ol-manifest > .ol-kr {
+  max-width: 60ch;
+  margin-top: 16px;
+  color: var(--ol-manifest-muted);
+  line-height: 1.75;
+}
+.ol-manifest-quote {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+</style>

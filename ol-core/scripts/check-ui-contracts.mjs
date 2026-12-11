@@ -8,7 +8,6 @@ import { parse as parseHtml } from "parse5";
 import { hasOriginalBlocks } from "./lib/markdown.mjs";
 import { syncMediaGallery, getMediaCategories } from "./lib/media-gallery.mjs";
 import { readHomeArticleIndex, readHomeArticles, readHomeSeries } from "./lib/home-articles.mjs";
-import { readNewsEditions } from "./lib/news.mjs";
 import { readHomeHtmlCards, selectTodayArticles } from "./lib/home-html-cards.mjs";
 import { readBlogCatalog } from "./lib/blog.mjs";
 import { indexStoryTags, storyTagInitial, storyTagInitials, storyTagPath, storyTagsPath, storyTagsPageSize } from "./lib/story-tags.mjs";
@@ -511,7 +510,7 @@ const seriesIndex = fs.readFileSync(path.join(dist, "blog/series/index.html"), "
 assert.equal((seriesIndex.match(/data-series-card(?:\s|=|>)/g) ?? []).length, blogCatalog.filter(s => s.key !== BLOG.journalSeries).length);
 assert.ok(seriesIndex.indexOf('class="ol-blog-journal"') > seriesIndex.lastIndexOf('data-series-card'), "Journal stays below randomized covers");
 assert.ok(!seriesIndex.includes('role="tab"'), "BLOG views navigate to separate pages");
-assert.ok(seriesIndex.includes(`href="${sitePath("/blog/series/")}" aria-current="page">${SERIES_LABELS.blog}</a>`));
+assert.doesNotMatch(blog, /href="\/blog\/(?:series|category)\//);
 assert.equal(seriesIndex.match(/<h1>([^<]*)<\/h1>/)?.[1].trim(), SERIES_LABELS.blog);
 const feed = fs.readFileSync(path.join(dist, "rss.xml"), "utf8");
 assert.equal((feed.match(/<item>/g) ?? []).length, publishedBlogCategories.length, "Metadata must not enter RSS");
@@ -532,20 +531,18 @@ assert.ok(landingHeader.includes(`href="${sitePath("/")}" class="ol-brand"`), "B
 assert.ok(landingHeader.includes('class="ol-brand-name">비움</span>'), "Header displays the Korean wordmark");
 assert.ok(landingHeader.includes(`class="ol-brand-meta">${BRAND.tagline}</span>`), "Header displays the brand tagline");
 const expectedPrimaryLinks = [
-  [sitePath("/articles/"), "카드"],
   [sitePath("/text"), "경론"],
   [sitePath("/story"), "문학"],
-  [sitePath("/news/"), "뉴스"],
 ];
 const primaryLinks = html => Array.from(html.matchAll(/<a href="([^"]+)" class="ol-(?:nav-link|mobile-sheet-link)(?: active)?">([^<]+)<\/a>/g),
   ([, href, label]) => [href, label.trim()]);
 for (const menu of [landingHeader, landingMobileMenu]) {
   assert.deepEqual(primaryLinks(menu), expectedPrimaryLinks,
-    "Home desktop and mobile navigation put cards first");
+    "Home desktop and mobile navigation show 경론 and 문학");
 }
 for (const html of [blog, brandHtml, ...["text", "story"].map(section => fs.readFileSync(path.join(dist, section, "index.html"), "utf8"))]) {
   assert.deepEqual(primaryLinks(html), [...expectedPrimaryLinks, ...expectedPrimaryLinks],
-    "Desktop and mobile navigation use the same cards-first order throughout the site");
+    "Desktop and mobile navigation use the same visible items throughout the site");
 }
 for (const [source, entry] of Object.entries(registry.files)) {
   if (!source.startsWith("pages/") || !markdownPattern.test(source) || !isPublicSource(source, registry)) continue;
@@ -565,91 +562,32 @@ assert.match(footer, /href="\/pages\/support\/?">운영 및 기여<\/a>/);
 assert.ok(footer.includes(`href="${rulesPagePath}">CC0 안내</a>`), "Footer license link opens the site's guide");
 assert.deepEqual([...footer.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)]
   .map(([, href, label]) => [href, label])
-  .filter(([, label]) => ["BLOG · 시리즈", ARTICLE_LABEL, "비움 소개"].includes(label)),
-  [[sitePath("/blog/series/"), "BLOG · 시리즈"], [sitePath("/articles/"), ARTICLE_LABEL], [sitePath("/pages/brand"), "비움 소개"]],
-  "Footer links to the cards directly below BLOG series");
+  .filter(([, label]) => ["블로그", "비움 소개"].includes(label)),
+  [[sitePath("/blog/"), "블로그"], [sitePath("/pages/brand"), "비움 소개"]],
+  "Footer preserves the BLOG and brand links");
+assert.doesNotMatch(footer, /href="\/(?:articles|news)\/?"/, "Cards and news are hidden from the footer");
 assert.ok(landingHeader.includes(`href="${REPOSITORY_URL}"`), "Header GitHub link opens the site repository");
 assert.ok(homeHtml.includes(`data-pagefind-path="${sitePath("/pagefind/pagefind.js")}"`), "Search loads the site index");
 assert.ok(fs.existsSync(path.join(dist, "pagefind/pagefind.js")), "Pagefind script is published");
-const preview = homeHtml.match(/<section[^>]*data-home-preview[^>]*>[\s\S]*?<\/section>/)?.[0] ?? "";
-assert.match(preview, />READ · BIWOOM<\/span>\s*<h2 id="ol-preview-title"[^>]*>비움이 만드는 불교콘텐츠<\/h2>/);
-assert.match(preview, /<div[^>]*data-home-preview-controls[^>]*\bhidden\b/);
-assert.match(preview, /<button[^>]*data-home-preview-prev[^>]*aria-controls="ol-preview-panels"[^>]*aria-label="이전 탭"/);
-assert.match(preview, /<button[^>]*data-home-preview-next[^>]*aria-controls="ol-preview-panels"[^>]*aria-label="다음 탭"/);
-assert.doesNotMatch(preview, /자동 전환 일시정지/);
-assert.match(preview, /\bid="ol-preview-panels"/);
-assert.deepEqual([...preview.matchAll(/href="#ol-preview-(\w+)"[^>]*>\s*<svg\b[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/svg>\s*<span[^>]*>([^<]+)<\/span>\s*<\/a>/g)].map(([, id, label]) => [id, decode(label)]), [
-  ["cards", ARTICLE_LABEL], ["text", "불교경론"], ["story", "불전문학"], ["blog", "블로그"],
-  ["news", "세계불교뉴스"], ["media", "미디어&ebook"], ["about", "비움 소개"],
-], "Home preview has seven tabs with decorative icons in display order");
-const panels = new Map([...preview.matchAll(/<div id="ol-preview-(\w+)"[^>]*data-home-preview-panel[^>]*>([\s\S]*?)(?=<div id="ol-preview-|<\/section>)/g)]
-  .map(([, id, panel]) => [id, panel]));
-for (const [id, href] of [["cards", "/articles/"], ["text", "/text/"], ["story", "/story/"], ["blog", "/blog/series/"], ["news", "/news/"]]) {
-  const panel = panels.get(id);
-  assert.ok(panel?.includes(`href="${sitePath(href)}"`), `${id}: preview CTA opens the collection`);
-  assert.match(panel, /<div class="ol-preview-feature\b[\s\S]*?<h3\b[\s\S]*?<ul class="ol-preview-details\b[\s\S]*?<\/div>\s*<img\b/,
-    `${id}: title and feature details precede the thumbnail`);
-  const source = panel.match(/<img[^>]*\bsrc="([^"]+\.webp)"[^>]*>/)?.[1];
-  assert.ok(source && fs.existsSync(path.join(dist, source)), `${id}: generated WebP preview`);
+const hiddenMenuLinks = /href="\/(?:articles|news|media|ebook|blog\/series)(?:[\/#"])/;
+for (const menu of [landingHeader, landingMobileMenu, footer]) {
+  assert.doesNotMatch(menu, hiddenMenuLinks);
+  assert.ok(menu.includes('href="/blog/"'), "BLOG opens the post list");
 }
-assert.match(panels.get("blog"), new RegExp(`<strong[^>]*>${publishedBlogCategories.length}</strong>편`), "Home counts exclude BLOG metadata");
-const extraLibraries = panels.get("media");
-assert.deepEqual([...extraLibraries.matchAll(/\bhref="([^"]+)"/g)].map(([, href]) => href), [sitePath("/media/"), sitePath("/ebook/")]);
-const about = panels.get("about");
-assert.ok(about?.includes(BRAND.tagline) && about.includes('href="/pages/brand/"'), "About displays the tagline and brand CTA");
-assert.equal(about.match(/<a href="([^"]+)"[^>]*>공개 자료의 이용 조건<\/a>/)?.[1], rulesPagePath,
-  "About links to the standalone usage guide");
-assert.doesNotMatch(extraLibraries + about, /<img\b/);
-
-const newsEditions = readNewsEditions();
-const publicNewsCount = newsEditions.reduce((total, edition) => total + edition.items.length, 0);
-assert.match(panels.get("news"), new RegExp(`<strong[^>]*>${publicNewsCount}</strong>건`));
-const latestIssue = newsEditions[0];
-const featuredIds = new Set(latestIssue?.featuredIds);
-const expectedHomeNews = latestIssue?.items.filter(item => featuredIds.has(item.id)).slice(0, 3) ?? [];
-const homeNews = homeHtml.match(/<section[^>]*data-home-featured-news[^>]*>[\s\S]*?<\/section>/)?.[0] ?? "";
-if (expectedHomeNews.length) {
-  assert.ok(homeHtml.indexOf(homeNews) > homeHtml.indexOf('class="ol-row ol-latest-head"'), "Featured news follows recent posts");
-  const links = [...homeNews.matchAll(/<a href="([^"]+)"[^>]*data-home-news-article="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
-  assert.deepEqual(links.map(([, , id]) => id), expectedHomeNews.map(item => item.id));
-  assert.deepEqual(links.map(([, href]) => href), expectedHomeNews.map(item => `${sitePath("/news/")}#${item.id}`));
-  for (const [index, [, , id, card]] of links.entries()) {
-    const image = expectedHomeNews[index].image;
-    const thumbnail = card.match(/<img src="([^"]+)" alt="([^"]+)"[^>]*>/);
-    if (image) {
-      assert.equal(decode(thumbnail?.[1] ?? ""), image.url, id);
-      assert.equal(decode(thumbnail?.[2] ?? ""), image.altKo, id);
-      assert.match(thumbnail[0], /\bloading="lazy"/, id);
-    } else {
-      assert.equal(thumbnail, null, id);
-    }
-  }
-  assert.ok(
-    [...homeNews.matchAll(/<ul class="([^"]+)"/g)].some(([, value]) => {
-      const listClasses = value.split(/\s+/);
-      return listClasses.includes("ol-grid-3") && listClasses.includes("ol-home-news-list");
-    }),
-    "Home news uses the same three-column grid as recent BLOG updates",
-  );
-  rule(".ol-home-news-list", /grid-template-columns:minmax\(0,1fr\)/);
-  rule(".ol-grid-3", /grid-template-columns:repeat\(3,1fr\)/);
-} else {
-  assert.equal(homeNews, "", "Home omits the featured section when the latest issue has no featured articles");
-}
-assert.match(brandHtml, /href="\/news\/">세계불교뉴스<\/a>/);
+assert.doesNotMatch(homeHtml, hiddenMenuLinks);
+assert.doesNotMatch(homeHtml, /data-home-featured-news|data-home-today-story|data-home-preview-panel/);
+assert.match(homeHtml, /비움이 만드는 불교콘텐츠/);
+const productCards = [...homeHtml.matchAll(/<a href="([^"]+)" class="ol-product-card"[^>]*>([\s\S]*?)<\/a>/g)];
+assert.deepEqual(productCards.map(([, href]) => href), ["/text/", "/story/", "/blog/"]);
+assert.ok(productCards[2][2].includes(`${publishedBlogCategories.length}개 자료`));
+assert.match(homeHtml, /ol-latest-head/);
+assert.doesNotMatch(brandHtml, hiddenMenuLinks);
 
 const allArticles = readHomeArticles();
 const publishedArticles = allArticles.filter(({ article }) => article.published);
 const articleIds = publishedArticles.map(({ article }) => article.id).sort();
-assert.match(panels.get("cards"), new RegExp(`data-article-stat-count[^>]*>${articleIds.length}<`), "Home counts public articles");
 const articleIndexHtml = fs.readFileSync(path.join(dist, "articles/index.html"), "utf8");
-assert.deepEqual(primaryLinks(articleIndexHtml), [...expectedPrimaryLinks, ...expectedPrimaryLinks], "Catalog navigation puts cards first");
-assert.deepEqual(
-  [...articleIndexHtml.matchAll(/<a href="\/articles\/" class="(ol-nav-link|ol-mobile-sheet-link) active">\s*카드\s*<\/a>/g)]
-    .map(([, name]) => name),
-  ["ol-nav-link", "ol-mobile-sheet-link"],
-  "Both headers mark the card menu active on /articles/",
-);
+assert.deepEqual(primaryLinks(articleIndexHtml), [...expectedPrimaryLinks, ...expectedPrimaryLinks], "The article catalog also uses the shared visible navigation");
 assert.ok(articleIndexHtml.includes('class="ol-container ol-home-workspace"'), "Story card uses the page container");
 const articleNav = articleIndexHtml.match(/<nav class="ol-home-menu"[\s\S]*?<\/nav>/)?.[0] ?? "";
 assert.deepEqual([...articleNav.matchAll(/href="([^"]+)"/g)].map(([, href]) => href),
@@ -672,25 +610,6 @@ assert.deepEqual(articleCards.map(([, id]) => id).sort(), articleIds, "One card 
 const htmlCards = readHomeHtmlCards(allArticles.map(({ article }) => article));
 assert.ok(!fs.existsSync(path.join(dist, "article", "html")), "Standalone HTML sources stay in the vault");
 const todayArticles = selectTodayArticles(publishedArticles.map(({ article }) => article), htmlCards);
-const landingToday = homeHtml.match(/<section[^>]*aria-labelledby="ol-home-today-cards-title"[\s\S]*?<\/section>/)?.[0] ?? "";
-const landingStories = selectTodayArticles(publishedArticles.map(({ article }) => article), htmlCards, { fallback: false });
-assert.equal(Boolean(landingToday), landingStories.length > 0, "Home has a carousel only when eligible HTML stories exist");
-assert.deepEqual([...landingToday.matchAll(/data-home-today-story="([^"]+)"/g)].map(([, id]) => id), landingStories.map(article => article.id));
-if (landingStories.length > 0) {
-  assert.match(landingToday, />LATEST · 최근 이야기카드<\/p>\s*<div class="ol-home-today-heading">\s*<h2[^>]*>오늘의 이야기카드<\/h2>/);
-  assert.ok(homeHtml.indexOf(landingToday) > homeHtml.indexOf(preview) && homeHtml.indexOf(landingToday) < homeHtml.indexOf('class="ol-row ol-latest-head"'),
-    "Home story cards sit between preview tabs and latest updates");
-  assert.doesNotMatch(landingToday, /data-story-bookmark|data-home-detail-open|ol-home-html-card-actions/);
-  for (const story of landingStories) assert.ok(landingToday.includes(`href="/stories/${story.id}/"`));
-  assert.equal(landingToday.includes('data-slot="second"'), landingStories.length >= 2);
-  for (const direction of ['prev', 'next']) {
-    assert.match(landingToday, new RegExp(`<button[^>]*data-home-today-${direction}\\b`), "Home renders both arrow buttons");
-  }
-  rule("[data-home-today-pair-only] [data-home-today-toggle]", /display:none/);
-  assert.ok(!rules.some(([, selector, body]) => selector.includes("[data-home-today-pair-only] .ol-home-today-controls") && /display:none/.test(body)),
-    "Showing both stories on desktop must leave the arrows visible");
-  rule("[data-home-today-wide] .ol-home-today-slides", /grid-template-columns:/);
-}
 const todayHtml = articleIndexHtml.match(/<section[^>]*aria-labelledby="ol-home-today-title"[\s\S]*?<\/section>/)?.[0] ?? "";
 assert.doesNotMatch(todayHtml, /LATEST · 최근 이야기카드/);
 assert.deepEqual([...todayHtml.matchAll(/data-home-today-story="([^"]+)"/g)].map(([, id]) => id), todayArticles.map(article => article.id));
@@ -813,15 +732,9 @@ for (const series of blogCatalog) {
     assert.ok(!feed.includes(`<link>${new URL(sitePath(category.url), SITE_URL).href}</link>`), "Category metadata is excluded from RSS");
     await checkBlogThumbnails(categoryHtml, category.url);
   }
-  for (const [index, post] of series.entries.entries()) {
-    const postHtml = fs.readFileSync(path.join(dist, post.data.url, "index.html"), "utf8");
-    assert.ok(postHtml.includes('class="ol-blog-reading-context"'), `${post.data.url}: series context`);
-    const previous = postHtml.match(/<a[^>]*rel="prev"[^>]*>/)?.[0];
-    const next = postHtml.match(/<a[^>]*rel="next"[^>]*>/)?.[0];
-    assert.equal(Boolean(previous), index > 0);
-    assert.equal(Boolean(next), index < series.count - 1);
-    if (previous) assert.ok(previous.includes(`href="${sitePath(series.entries[index-1].data.url)}"`));
-    if (next) assert.ok(next.includes(`href="${sitePath(series.entries[index+1].data.url)}"`));
+  for (const post of series.entries) {
+    const html = fs.readFileSync(path.join(dist, post.data.url, "index.html"), "utf8");
+    assert.doesNotMatch(html, /class="ol-blog-reading-context"|class="ol-blog-sequence"|href="\/blog\/series\//);
   }
 }
 const thumbnailRoot = path.join(dist, "generated/blog-thumbnails");
@@ -848,10 +761,9 @@ for (const item of mediaImages) {
 const galleryCategories = [...mediaHtml.matchAll(/<button[^>]*data-media-filter="([^"]*)"[^>]*>/g)].map(([, value]) => decode(value));
 assert.deepEqual(galleryCategories.slice().sort(), ["", ...getMediaCategories(mediaImages).map((category) => category.key)].sort(), "MEDIA category filters must match the first folder keys");
 assert.deepEqual(fs.readdirSync(path.join(dist, "media")), ["index.html"], "MEDIA must not create detail pages");
-assert.match(extraLibraries, new RegExp(`data-media-stat-count[^>]*>${mediaImages.length}<`));
 for (const html of [homeHtml, mediaHtml]) {
   const footer = html.match(siteFooter)?.[0] ?? "";
-  assert.ok(footer.includes(`href="${sitePath("/media/")}"`), "Footer MEDIA link missing");
+  assert.doesNotMatch(footer, hiddenMenuLinks);
   const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? "";
   assert.ok(!header.includes(`href="${sitePath("/media/")}"`), "MEDIA must stay out of main menu");
   const sheet = html.match(/<nav[^>]*id="ol-mobile-sheet"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "";
@@ -867,7 +779,6 @@ console.log(
 // Auxiliary ebook navigation and generated package controls must agree with source packages.
 const { getEbookLibrary } = await import("./lib/ebooks.mjs");
 const { books: ebooks, categories: ebookCategories } = getEbookLibrary();
-assert.match(extraLibraries, new RegExp(`<strong[^>]*>${ebooks.length}</strong>권`));
 const ebookHtml = fs.readFileSync(path.join(dist, "ebook/index.html"), "utf8");
 const ebookCategoryControls = ebookHtml.match(/<div[^>]*aria-label="전자책 카테고리"[\s\S]*?<\/div>/)?.[0];
 assert.ok(ebookCategoryControls);
@@ -880,7 +791,7 @@ assert.equal([...ebookHtml.matchAll(/download="/g)].length, ebooks.reduce((count
 assert.ok(ebookHtml.includes('id="ebook-dialog"'));
 assert.ok(ebookHtml.includes('CC0'));
 const ebookFooter = ebookHtml.match(/<footer[\s\S]*?<\/footer>/)?.[0] ?? "";
-assert.ok(ebookFooter.replaceAll(/>\s+</g, "><").includes(`>MEDIA</a><a href="${sitePath("/ebook/")}">EBOOK</a>`));
+assert.doesNotMatch(ebookFooter, hiddenMenuLinks);
 assert.ok(!ebookHtml.split("</header>")[0].includes('>EBOOK<'));
 assert.ok(fs.readFileSync(path.join(dist, "sitemap-0.xml"), "utf8").includes('/ebook/'));
 console.log(`EBOOK controls and footer navigation verified for ${ebooks.length} books.`);

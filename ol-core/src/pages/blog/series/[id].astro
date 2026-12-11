@@ -1,4 +1,5 @@
 ---
+import { sharedMenuVisibility } from "../../../data/nav";
 import { url } from "../../../lib/url";
 import { render } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
@@ -18,7 +19,7 @@ const entries = series.entries.map(({ data }) => ({
   href: url(data.url), title: data.title, description: data.description, category: data.category, minutes: data.readingTime,
 }));
 ---
-<BaseLayout title={`${series.title} · ${SERIES_LABELS.blog}`} description={series.description} pagefindMeta={{ title: series.title, section: 'BLOG', sectionLabel: 'BLOG', breadcrumb: `${SERIES_LABELS.blog} · ${series.title}` }}>
+<BaseLayout title={`${series.title} · ${SERIES_LABELS.blog}`} description={series.description} pagefindBody={sharedMenuVisibility.blogSeries} pagefindMeta={{ title: series.title, section: 'BLOG', sectionLabel: 'BLOG', breadcrumb: `${SERIES_LABELS.blog} · ${series.title}` }}>
   <main class="ol-blog-page"><BlogNav active="series" compact />
     <section class="ol-section-tight"><div class="ol-container">
       <a class="ol-blog-breadcrumb" href={url("/blog/series/")}>← {SERIES_LABELS.blog} 목록</a>

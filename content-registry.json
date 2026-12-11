@@ -26,7 +26,7 @@
       "id": "pages-53dfbb7cee6fb5",
       "url": "/pages/brand/",
       "date": "2026-10-30",
-      "hash": "746fe2b4c1bde00a6879bbe6f973349f506e0982209e98cd68a2cf9b22bfc7ad",
+      "hash": "42d764ac98a85890428a193bb176abc058a0b48809ed307b454e61a935c980b7",
       "seriesKey": "pages/standalone"
     },
     "text/980.참고자료/001.불교 참고 노트/001.자료/연기.md": {
@@ -7120,14 +7120,14 @@
       "url": "/pages/support/",
       "date": "2026-11-08",
       "seriesKey": "pages/standalone",
-      "hash": "338fc1a09ee2a1ef5360a1c182cfa3fca5043a3dce147ba5f70dc7535988429b"
+      "hash": "d01f0619a500912ed0dcc925955534ea6b4889987fea90f78223732910e177e2"
     },
     "pages/cc0.md": {
       "id": "pages-a439d4fc8acf85",
       "url": "/pages/cc0/",
       "date": "2026-11-28",
       "seriesKey": "pages/standalone",
-      "hash": "c7c18c94fbae63c278e2de919fdeaf1f705692f8c8e49f2948fe7547aae2c6e7"
+      "hash": "03a40ecc1acb79dfea14df298cf67013fdcaf9276487317c67b48cc544c33589"
     },
     "pages/contact.md": {
       "id": "pages-1b5c06233b44b9",
@@ -7143,6 +7143,14 @@
       "seriesKey": "blog/005.비움제작일지",
       "categoryKey": "blog/005.비움제작일지/006.일지",
       "hash": "bc9fe21d49fcd6deef4011d45bb77266d9b1b45006d319412b8a727d0fbb75c5"
+    },
+    "blog/005.비움제작일지/005.비움/비움에서 처음 읽는 분께.md": {
+      "id": "blog-ba722a3d7ad66e",
+      "url": "/blog/read/ba722a3d7ad66e/",
+      "date": "2026-12-11",
+      "seriesKey": "blog/005.비움제작일지",
+      "categoryKey": "blog/005.비움제작일지/005.비움",
+      "hash": "1511192777bdde95b562936a80fbb9c8a755c146da15293dd0ae0cb934d14b8a"
     }
   },
   "folders": {

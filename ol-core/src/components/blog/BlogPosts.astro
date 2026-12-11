@@ -1,4 +1,5 @@
 ---
+import { sharedMenuVisibility } from "../../data/nav";
 import { url } from "../../lib/url";
 import { getCollection, render } from "astro:content";
 import { getBlogTags, getBlogCategories } from "../../lib/tags";
@@ -6,7 +7,7 @@ import { getBlogLibrary } from "../../lib/blog";
 import BlogPostItem from "./BlogPostItem.astro";
 const posts = (await getCollection("blog", e => e.data.published && e.data.kind === "document"))
   .sort((a,b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
-const library = await getBlogLibrary();
+const library = sharedMenuVisibility.blogSeries ? await getBlogLibrary() : [];
 const categories = library.flatMap(s => s.categories);
 const categoryCounts = getBlogCategories(posts.map(p => p.data));
 const categoryFilters = [
@@ -37,7 +38,7 @@ const archiveYears = [...new Set(posts.map(p => p.data.date.getFullYear()))].sor
     {posts.length > 6 && <div class="ol-list-loadmore" id="blog-loadmore-wrap" hidden><button id="blog-loadmore-btn" class="ol-btn ol-btn-outline">더 보기 <span id="blog-loadmore-remaining">({posts.length-6})</span></button></div>}
   </div>
   <aside class="ol-blog-sidebar">
-    <section class="ol-blog-sidebar-series"><h2>시리즈로 읽기</h2>{library.map(s => <a href={url(s.url)}>{s.title}<span>{s.count ? `${s.count}편` : '준비 중'}</span></a>)}</section>
+    {sharedMenuVisibility.blogSeries && <section class="ol-blog-sidebar-series"><h2>시리즈로 읽기</h2>{library.map(s => <a href={url(s.url)}>{s.title}<span>{s.count ? `${s.count}편` : '준비 중'}</span></a>)}</section>}
     <div class="ol-card ol-blog-archive-card"><div class="ol-meta-label">ARCHIVE</div><div class="ol-blog-archive-list" id="blog-archive">
       <button type="button" class="ol-blog-archive-btn active" data-year="all" aria-pressed="true"><span>전체</span><span class="ol-blog-archive-count">{posts.length}</span></button>
       {archiveYears.map(year => <button type="button" class="ol-blog-archive-btn" data-year={String(year)} aria-pressed="false"><span>{year}년</span><span class="ol-blog-archive-count">{posts.filter(p=>p.data.date.getFullYear()===year).length}</span></button>)}

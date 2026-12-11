@@ -1,0 +1,86 @@
+---
+import { getDocuments } from "../../lib/library";
+import { getCollection } from "astro:content";
+import { url } from "../../lib/url";
+import { LIBRARY_LABELS } from "../../lib/site-config";
+const counts = await Promise.all([
+  getDocuments("text").then(entries => entries.filter(entry => entry.data.kind !== "series").length),
+  getDocuments("story").then(entries => entries.filter(entry => entry.data.kind !== "series").length),
+  getCollection("blog", (e) => e.data.published && e.data.kind === "document").then(entries => entries.length),
+]);
+const cards = [
+  { name: LIBRARY_LABELS.text, href: "/text/", description: "경전과 논서의 원문, 한국어 번역과 연구" },
+  { name: LIBRARY_LABELS.story, href: "/story/", description: "붓다와 고승의 전기, 본생담과 설화, 순례기와 게송" },
+  {
+    name: "블로그",
+    href: "/blog/",
+    description: "사유의 길에 작은 틈을 내고, 일상의 여백을 모읍니다.",
+  },
+];
+---
+
+<section class="ol-section">
+  <div class="ol-container">
+    <div class="ol-section-head">
+      <span class="ol-section-label">READ · BIWOOM</span>
+      <h2 class="ol-kr">비움이 만드는 불교콘텐츠</h2>
+      <p>자료를 다시 이용할 때는 <a href={url('/pages/cc0/')}>공개 자료의 이용 조건</a>을 확인해 주세요.</p>
+    </div>
+    <div class="ol-grid-3">
+      {cards.map((card, i) => (
+        <a href={url(card.href)} class="ol-product-card">
+          <h3>{card.name}</h3>
+          <p class="ol-kr">{card.description}</p>
+          <div class="ol-product-foot">
+            <span class="ol-meta-badge">
+              {counts[i]}개 자료
+            </span>
+            <span>→</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+.ol-product-card {
+  position: relative;
+  background: var(--ol-surface);
+  border: 1px solid var(--ol-border);
+  border-radius: var(--ol-r-lg);
+  padding: 28px;
+  text-decoration: none;
+  color: inherit;
+  transition: border 160ms, transform 160ms, background 160ms;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 240px;
+}
+.ol-product-card:hover {
+  border-color: var(--ol-ink);
+  transform: translateY(-2px);
+}
+.ol-product-card h3 {
+  font-size: 26px;
+  margin-top: 10px;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+.ol-product-card p {
+  margin: 10px 0 0;
+  color: var(--ol-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.ol-product-foot {
+  margin-top: auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--ol-ink-2);
+  font-size: 13px;
+}
+</style>

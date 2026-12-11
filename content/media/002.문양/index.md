@@ -6,10 +6,6 @@
 
 보리수를 중심으로 다양한 생명과 상징을 원형으로 배치한 문양입니다.
 
-### 관련 글
-
-[인드라망 생명평화 문양](../../blog/004.디자인/indramang-life-peace-patterns/index.md)
-
 ## [다양성 인드라망 문양](Diversity-Indramang-1.PNG)
 
 여러 색의 선과 원을 조합한 인드라망 문양입니다.
